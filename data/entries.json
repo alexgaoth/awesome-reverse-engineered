@@ -301901,5 +301901,36 @@
    "reverse-engineering"
   ],
   "added": "2026-11-17"
+ },
+ {
+  "name": "CLI Printing Press",
+  "url": "https://github.com/mvanhorn/cli-printing-press",
+  "desc": "Claude Code plugin that captures a website's undocumented API from browser traffic and generates a Go CLI and MCP server for it",
+  "category": "RE Tooling",
+  "subcategory": "AI-assisted RE",
+  "stars": 5066,
+  "archived": false,
+  "pushed": "2026-11-30",
+  "lang": "Go",
+  "license": "MIT",
+  "topics": [
+   "ai-agents",
+   "api-client",
+   "cli",
+   "cli-app",
+   "cli-generator",
+   "code-generator",
+   "codegen",
+   "developer-experience",
+   "developer-tools",
+   "golang",
+   "golang-cli",
+   "offline-first",
+   "openapi",
+   "openapi-generator",
+   "openapi3",
+   "sdk-generator"
+  ],
+  "added": "2026-11-30"
  }
 ]
