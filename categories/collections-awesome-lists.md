@@ -14,38 +14,38 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [Awesome REA (reacher-z)](https://github.com/reacher-z/Awesome-REA) | Collection of RE tools, case studies and papers for websites, games, apps, binaries, firmware and protocols | 3,743 | 🟢 | Python |
-| [awesome-ai-reverse](https://github.com/darbra/awesome-ai-reverse) | AI-driven reverse engineering tools: MCP servers for IDA/Ghidra/Frida, skills, JS RE | 1,039 | 🟢 |  |
-| [awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) | List of AI reverse engineering and rebuild projects, noting which ones really used REA | 991 | 🟢 | Python |
-| [Awesome REA Cases](https://github.com/songshikang0111/awesome-REA-cases) | Bilingual collection of REA and other AI-assisted reverse engineering cases with source links | 478 | 🟢 | Python |
-| [awesome-rea](https://github.com/yibie/awesome-rea) | Curated list of AI-assisted reverse engineering: decompilation, recompilation and native ports | 336 | 🟢 | Python |
+| [Awesome REA (reacher-z)](https://github.com/reacher-z/Awesome-REA) | Collection of RE tools, case studies and papers for websites, games, apps, binaries, firmware and protocols | 3,805 | 🟢 | Python |
+| [awesome-ai-reverse](https://github.com/darbra/awesome-ai-reverse) | AI-driven reverse engineering tools: MCP servers for IDA/Ghidra/Frida, skills, JS RE | 1,042 | 🟢 |  |
+| [awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) | List of AI reverse engineering and rebuild projects, noting which ones really used REA | 1,023 | 🟢 | Python |
+| [Awesome REA Cases](https://github.com/songshikang0111/awesome-REA-cases) | Bilingual collection of REA and other AI-assisted reverse engineering cases with source links | 480 | 🟢 | Python |
+| [awesome-rea](https://github.com/yibie/awesome-rea) | Curated list of AI-assisted reverse engineering: decompilation, recompilation and native ports | 337 | 🟢 | Python |
+| [awesome-ai-reverse-engineering](https://github.com/zhuyansen/awesome-ai-reverse-engineering) | AI reverse engineering tools for coding agents, each with a security rating | 143 | 🟢 |  |
 | [Awesome AI Reverse (DiscoverBox)](https://github.com/DiscoverBox/awesome-ai-reverse-engineering) | Chinese list of AI-assisted RE tools: MCP servers, skills, plugins and agents | 142 | 🟢 | Python |
-| [awesome-ai-reverse-engineering](https://github.com/zhuyansen/awesome-ai-reverse-engineering) | AI reverse engineering tools for coding agents, each with a security rating | 141 | 🟢 |  |
 | [rea-engenharia-reversa](https://github.com/inematds/rea-engenharia-reversa) | Guide to REA in Portuguese, English and Spanish with cases and a test run | 109 | 🟢 | HTML |
 | [rea-research](https://github.com/ringozzt/rea-research) | Chinese technical research on REA: architecture, evidence model and trust model | 104 | 🟢 | HTML |
 | [rea-gems](https://github.com/sqwu/rea-gems) | Daily-updated gallery of reverse engineering cases built with REA | 63 | 🟢 | Python |
 | [awesome-llm-reverse-engineering](https://github.com/ram-elgov/awesome-llm-reverse-engineering) | Curated list of tools, papers and datasets that apply LLMs to reverse engineering | 53 | 🟡 |  |
 | [Reverse-Engineer-Anything (French guide)](https://github.com/valorisa/Reverse-Engineer-Anything) | Unofficial French guide to REA, including the legal framework for reverse engineering | 50 | 🟢 |  |
-| [awesome-rea (awesomerea)](https://github.com/awesomerea/awesome-rea) | Curated list of REA guides, showcases, docs and integrations | 37 | 🟢 |  |
-| [awesome-rea (git-sanbu)](https://github.com/git-sanbu/awesome-rea) | Source-backed REA case studies: games, apps, hardware and tools | 34 | 🟢 | JavaScript |
+| [awesome-rea (awesomerea)](https://github.com/awesomerea/awesome-rea) | Curated list of REA guides, showcases, docs and integrations | 38 | 🟢 |  |
+| [awesome-rea (git-sanbu)](https://github.com/git-sanbu/awesome-rea) | Source-backed REA case studies: games, apps, hardware and tools | 36 | 🟢 | JavaScript |
 
 ## APIs & Apps
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [android-security-awesome](https://github.com/ashishb/android-security-awesome) | Collection of Android security and analysis tools | 9,866 | 🟢 | Makefile |
-| [mendel5/alternative-front-ends](https://github.com/mendel5/alternative-front-ends) | Overview of open-source alternative frontends for YouTube, Twitter, Reddit and more | 9,270 | 🟡 |  |
+| [android-security-awesome](https://github.com/ashishb/android-security-awesome) | Collection of Android security and analysis tools | 9,871 | 🟢 | Makefile |
+| [mendel5/alternative-front-ends](https://github.com/mendel5/alternative-front-ends) | Overview of open-source alternative frontends for YouTube, Twitter, Reddit and more | 9,269 | 🟡 |  |
 | [LibRedirect](https://github.com/libredirect/browser_extension) | Extension whose config lists ~100 privacy frontends for popular sites | 4,120 | 🟢 | JSON |
-| [Awesome-Android-Reverse-Engineering](https://github.com/user1342/Awesome-Android-Reverse-Engineering) | Curated Android RE training, resources and tools | 2,804 | 🟡 |  |
-| [unofficial-apis](https://github.com/Rolstenhouse/unofficial-apis) | Collection of reverse-engineered unofficial APIs for popular web services | 2,754 | 🟡 |  |
-| [Discord3rdparties](https://github.com/Discord-Client-Encyclopedia-Management/Discord3rdparties) | Collection of third-party clients and mods for Discord | 2,698 | 🟢 |  |
-| [alternative-frontends](https://github.com/digitalblossom/alternative-frontends) | 🔐🌐 Privacy-respecting web frontends for popular services | 2,338 | 🟡 |  |
-| [awesome-android-security](https://github.com/saeidshirazi/awesome-android-security) | Curated list of Android security and reverse engineering resources | 2,046 | 🟢 |  |
+| [Awesome-Android-Reverse-Engineering](https://github.com/user1342/Awesome-Android-Reverse-Engineering) | Curated Android RE training, resources and tools | 2,805 | 🟡 |  |
+| [unofficial-apis](https://github.com/Rolstenhouse/unofficial-apis) | Collection of reverse-engineered unofficial APIs for popular web services | 2,755 | 🟡 |  |
+| [Discord3rdparties](https://github.com/Discord-Client-Encyclopedia-Management/Discord3rdparties) | Collection of third-party clients and mods for Discord | 2,695 | 🟢 |  |
+| [alternative-frontends](https://github.com/digitalblossom/alternative-frontends) | 🔐🌐 Privacy-respecting web frontends for popular services | 2,339 | 🟡 |  |
+| [awesome-android-security](https://github.com/saeidshirazi/awesome-android-security) | Curated list of Android security and reverse engineering resources | 2,047 | 🟢 |  |
 | [sperm](https://github.com/darbra/sperm) | Collection of Chinese app and web reverse engineering articles | 1,427 | 🟢 |  |
-| [InternalSteamWebAPI](https://github.com/Revadike/InternalSteamWebAPI) | Documentation of Steam's unofficial, internal Web API endpoints | 654 | 🟢 | HTML |
+| [InternalSteamWebAPI](https://github.com/Revadike/InternalSteamWebAPI) | Documentation of Steam's unofficial, internal Web API endpoints | 655 | 🟢 | HTML |
 | [awesome-wechat](https://github.com/fritx/awesome-wechat) | Chinese list of WeChat personal and official-account projects, including web-protocol bots and clients | 640 | 🟢 |  |
 | [awesome-steam](https://github.com/scholtzm/awesome-steam) | Packages and resources for Steam development, including reverse-engineered Steam network and game coordinator clients | 576 | 🟢 |  |
-| [bilibili-client-software-collection](https://github.com/oldsento/bilibili-client-software-collection) | Collection of open-source third-party Bilibili clients | 245 | 🟢 |  |
+| [bilibili-client-software-collection](https://github.com/oldsento/bilibili-client-software-collection) | Collection of open-source third-party Bilibili clients | 246 | 🟢 |  |
 | [reversing-unofficial-APIs](https://github.com/ropcat/reversing-unofficial-APIs) | Resources for reverse engineering “unofficial APIs”. | 120 | 🟡 |  |
 | [awesome-alternative-frontends](https://github.com/Myzel394/awesome-alternative-frontends) | A curated list of awesome alternative, privacy-friendly frontends. | 96 | 🟡 |  |
 | [APIs-by-Integuru](https://github.com/Integuru-AI/APIs-by-Integuru) | Collection of unofficial APIs built by reverse engineering web apps | 86 | 🟢 | Python |
@@ -64,42 +64,42 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [game-hacking](https://github.com/dsasmblr/game-hacking) | Tutorials, tools and resources for reverse engineering video games | 5,661 | 🟡 |  |
+| [game-hacking](https://github.com/dsasmblr/game-hacking) | Tutorials, tools and resources for reverse engineering video games | 5,662 | 🟡 |  |
 | [awesome-gbdev](https://github.com/gbdev/awesome-gbdev) | Game Boy development resources, including emulators, disassemblies, hardware research and link-cable protocols | 4,559 | 🟢 | JavaScript |
-| [awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games) | Rated list of decompiled, recompiled and reverse-engineered games | 3,246 | 🟢 | Python |
+| [awesome-decomp-games](https://github.com/SubmitGame/awesome-decomp-games) | Rated list of decompiled, recompiled and reverse-engineered games | 3,256 | 🟢 | Python |
 | [Open Source Game Clones (osgameclones)](https://github.com/opengaming/osgameclones) | YAML database of open-source remakes, reimplementations and clones of games | 3,183 | 🟢 | Python |
 | [Awesome-PlayStation-Vita](https://github.com/MuxaJlbl4/Awesome-PlayStation-Vita) | PS Vita resource list incl. RE tools, file formats and homebrew | 1,885 | 🟢 | Markdown |
-| [jsemu](https://github.com/fcambus/jsemu) | List of emulators for consoles, computers and arcade machines written in JavaScript | 1,852 | 🟢 |  |
-| [awesome-game-remakes](https://github.com/radek-sprta/awesome-game-remakes) | Actively maintained open-source game remakes and engine reimplementations | 1,629 | 🟢 |  |
+| [jsemu](https://github.com/fcambus/jsemu) | List of emulators for consoles, computers and arcade machines written in JavaScript | 1,853 | 🟢 |  |
+| [awesome-game-remakes](https://github.com/radek-sprta/awesome-game-remakes) | Actively maintained open-source game remakes and engine reimplementations | 1,630 | 🟢 |  |
 | [awesome-gbadev](https://github.com/gbadev-org/awesome-gbadev) | Game Boy Advance development resources, including open SDKs, emulators and hardware tests | 1,367 | 🟢 |  |
-| [UE-Modding-Tools](https://github.com/Buckminsterfullerene02/UE-Modding-Tools) | Databank of Unreal Engine modding and reverse engineering tools | 1,273 | 🟢 |  |
+| [UE-Modding-Tools](https://github.com/Buckminsterfullerene02/UE-Modding-Tools) | Databank of Unreal Engine modding and reverse engineering tools | 1,274 | 🟢 |  |
 | [awesome-unofficial-pc-ports](https://github.com/Sebastrion/awesome-unofficial-pc-ports) | Curated list of fan-made PC ports of console games via decompilation/recompilation | 1,038 | 🟢 |  |
-| [Greates Games Decompilations List](https://github.com/Carter54git/Greates-Games-Decompilations-List) | List of 1200+ game decompilations, disassemblies and static recompilations grouped by platform | 960 | 🟢 |  |
+| [Greates Games Decompilations List](https://github.com/Carter54git/Greates-Games-Decompilations-List) | List of 1200+ game decompilations, disassemblies and static recompilations grouped by platform | 976 | 🟢 |  |
 | [Game-Decompilations](https://github.com/SamidyFR/Game-Decompilations) | List of video game decompilation projects gathered from around the internet | 888 | 🟢 | HTML |
-| [awesome-game-decompilations](https://github.com/CharlotteCross1998/awesome-game-decompilations) | Curated list of game decompilations, recompilations and disassemblies | 873 | 🟢 |  |
-| [awesome-emulators](https://github.com/DerekTurtleRoe/awesome-emulators) | Awesome list of emulators | 782 | 🟢 |  |
+| [awesome-game-decompilations](https://github.com/CharlotteCross1998/awesome-game-decompilations) | Curated list of game decompilations, recompilations and disassemblies | 875 | 🟢 |  |
+| [awesome-emulators](https://github.com/DerekTurtleRoe/awesome-emulators) | Awesome list of emulators | 783 | 🟢 |  |
 | [RetroReversing](https://github.com/RetroReversing/retroReversing) | Website/repo on reverse engineering retro games, consoles and dev kits | 736 | 🟢 | JavaScript |
-| [decomp.me](https://github.com/decompme/decomp.me) | Collaborative website for matching decompilation of functions | 663 | 🟢 | TypeScript |
+| [decomp.me](https://github.com/decompme/decomp.me) | Collaborative website for matching decompilation of functions | 667 | 🟢 | TypeScript |
 | [awesome-n64-development](https://github.com/command-tab/awesome-n64-development) | Nintendo 64 development resources: open SDKs, emulators, decomp tooling, format tools and flashcart hardware | 589 | 🟢 | Python |
 | [awesome-emulators](https://github.com/alnacle/awesome-emulators) | Curated list of open-source emulators for consoles, handhelds and arcade systems | 495 | 🔴 |  |
-| [awesome-privateserver](https://github.com/fishiatee/awesome-privateserver) | A non-exhaustive list of free custom server backend implementations for various games | 287 | 🟢 |  |
+| [awesome-privateserver](https://github.com/fishiatee/awesome-privateserver) | A non-exhaustive list of free custom server backend implementations for various games | 290 | 🟢 |  |
 | [awesome-game-file-format-reversing](https://github.com/VelocityRa/awesome-game-file-format-reversing) | Docs, tools and resources for reverse engineering video game file formats | 251 | 🟢 | Python |
 | [awesome-emulators-simulators](https://github.com/mcicolella/awesome-emulators-simulators) | Software emulators and simulators of PCs, home computers, consoles and devices | 219 | 🟡 |  |
 | [awesome-emu-resources](https://github.com/marethyu/awesome-emu-resources) | Emulator development resources, reference emulators and hardware test ROMs | 164 | 🟡 |  |
-| [awesome-game-mashups](https://github.com/bailo167/awesome-game-mashups) | List of games rebuilt inside other games: cross-game mashups, engine ports and playable ports | 144 | 🟢 | Python |
+| [awesome-game-mashups](https://github.com/bailo167/awesome-game-mashups) | List of games rebuilt inside other games: cross-game mashups, engine ports and playable ports | 145 | 🟢 | Python |
+| [awesome-ps2](https://github.com/terremoth/awesome-ps2) | PlayStation 2 apps, homebrew SDKs, emulators and file tools | 127 | 🟢 |  |
 | [awesome-dreamcast](https://github.com/dreamcastdevs/awesome-dreamcast) | Sega Dreamcast development links and tools, including VMU emulation and Maple Bus interfaces | 126 | 🟢 | C |
-| [awesome-ps2](https://github.com/terremoth/awesome-ps2) | PlayStation 2 apps, homebrew SDKs, emulators and file tools | 126 | 🟢 |  |
-| [Gametoolkit](https://github.com/Little-Data/Gametoolkit) | Collection of game unpacking tools | 107 | 🟢 | JavaScript |
+| [Gametoolkit](https://github.com/Little-Data/Gametoolkit) | Collection of game unpacking tools | 108 | 🟢 | JavaScript |
 | [android-emulator](https://github.com/WuFengXue/android-emulator) | Collection of open-source Android game emulator projects | 105 | 🔴 |  |
-| [awesome-decomp-games-ru](https://github.com/justxor/awesome-decomp-games-ru) | Russian-language catalog of game decompilations, recompilations and native ports | 100 | 🟢 | Python |
-| [awesome-ai-game-dev-tools](https://github.com/SubmitGame/awesome-ai-game-dev-tools) | List of open-source AI tools for making, decompiling and remixing games | 95 | 🟢 | Python |
+| [awesome-decomp-games-ru](https://github.com/justxor/awesome-decomp-games-ru) | Russian-language catalog of game decompilations, recompilations and native ports | 101 | 🟢 | Python |
+| [awesome-ai-game-dev-tools](https://github.com/SubmitGame/awesome-ai-game-dev-tools) | List of open-source AI tools for making, decompiling and remixing games | 96 | 🟢 | Python |
 | [retrore](https://github.com/realdmx/retrore) | Curated list of original and reverse engineered 6502 game source code | 80 | 🟢 |  |
+| [Awesome REA/Decompiled Games](https://github.com/HaozheH3/awesome-rea-games) | List of game decompilations, reconstructions, recompilations and native ports, grouped by game | 75 | 🟢 |  |
 | [XeNTaX Backup](https://github.com/XeNTaXBackup/XeNTaXBackup.github.io) | Public backup of the XeNTaX game file format reverse engineering forum and wiki | 75 | 🟡 | Jupyter Notebook |
-| [Awesome REA/Decompiled Games](https://github.com/HaozheH3/awesome-rea-games) | List of game decompilations, reconstructions, recompilations and native ports, grouped by game | 74 | 🟢 |  |
-| [AVP Ports Index](https://github.com/edgytoast/avp-ports-index) | Link-only index of community game ports (decomps, recomps) running natively on Apple Vision Pro | 69 | 🟢 | Python |
+| [AVP Ports Index](https://github.com/edgytoast/avp-ports-index) | Link-only index of community game ports (decomps, recomps) running natively on Apple Vision Pro | 71 | 🟢 | Python |
 | [rac-modding-resources](https://github.com/RatchetModding/rac-modding-resources) | Links for Ratchet and Clank modding and reverse engineering | 66 | 🟡 |  |
 | [awesome-recompilations](https://github.com/BlueInterlude/awesome-recompilations) | Recompiled N64 and Xbox 360 ROMs using N64Recomp and XenonRecomp. | 59 | 🟢 |  |
-| [awesome-xbox-development](https://github.com/command-tab/awesome-xbox-development) | Original Xbox development resources: XBE format tools, open SDKs, emulators and hardware docs | 55 | 🟡 |  |
+| [awesome-xbox-development](https://github.com/command-tab/awesome-xbox-development) | Original Xbox development resources: XBE format tools, open SDKs, emulators and hardware docs | 56 | 🟡 |  |
 | [awesome-wow-rust](https://github.com/arlyon/awesome-wow-rust) | Excellent resources for world of warcraft private servers in rust | 51 | 🟢 |  |
 | [awesome-reverse-engineered-games](https://github.com/heaven-hm/awesome-reverse-engineered-games) | List of reverse-engineered, decompiled and AI-rebuilt games | 36 | 🟢 |  |
 | [awesome-nds](https://github.com/ninjaraven/awesome-nds) | Nintendo DS ROM hacking resources: file format libraries, game editors, decompilation references and debuggers | 19 | 🔴 |  |
@@ -117,19 +117,19 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [Corkami pics](https://github.com/corkami/pics) | Visual dissections and posters of binary file formats | 11,519 | 🟡 | Assembly |
-| [awesome reverse-engineering (wtsxDev)](https://github.com/wtsxDev/reverse-engineering) | Most-starred list of reverse engineering tools and resources | 10,837 | 🔴 |  |
-| [Z0FCourse Reverse Engineering](https://github.com/0xZ0F/Z0FCourse_ReverseEngineering) | Free reverse engineering course focused on x64 Windows binaries | 6,015 | 🟢 | C++ |
-| [retoolkit](https://github.com/mentebinaria/retoolkit) | Reverse Engineer's Toolkit installer bundling Windows RE tools | 5,340 | 🟢 | Inno Setup |
-| [awesome-reverse-engineering (alphaSeclab)](https://github.com/alphaSeclab/awesome-reverse-engineering) | Huge RE resource list for all platforms: 3500+ open source tools and 2300+ posts/videos | 5,233 | 🔴 |  |
+| [Corkami pics](https://github.com/corkami/pics) | Visual dissections and posters of binary file formats | 11,520 | 🟡 | Assembly |
+| [awesome reverse-engineering (wtsxDev)](https://github.com/wtsxDev/reverse-engineering) | Most-starred list of reverse engineering tools and resources | 10,839 | 🔴 |  |
+| [Z0FCourse Reverse Engineering](https://github.com/0xZ0F/Z0FCourse_ReverseEngineering) | Free reverse engineering course focused on x64 Windows binaries | 6,016 | 🟢 | C++ |
+| [retoolkit](https://github.com/mentebinaria/retoolkit) | Reverse Engineer's Toolkit installer bundling Windows RE tools | 5,344 | 🟢 | Inno Setup |
+| [awesome-reverse-engineering (alphaSeclab)](https://github.com/alphaSeclab/awesome-reverse-engineering) | Huge RE resource list for all platforms: 3500+ open source tools and 2300+ posts/videos | 5,236 | 🔴 |  |
 | [awesome-reversing (tylerha97)](https://github.com/tylerha97/awesome-reversing) | Curated list of reversing resources: books, courses, tools, practice targets | 4,527 | 🔴 |  |
-| [iOS App Reverse Engineering](https://github.com/iosre/iOSAppReverseEngineering) | Free book on iOS app reverse engineering techniques | 4,487 | 🔴 |  |
+| [iOS App Reverse Engineering](https://github.com/iosre/iOSAppReverseEngineering) | Free book on iOS app reverse engineering techniques | 4,489 | 🔴 |  |
 | [idaplugins-list](https://github.com/onethawt/idaplugins-list) | List of IDA Pro plugins | 3,857 | 🟡 |  |
-| [awesome-frida](https://github.com/dweinstein/awesome-frida) | Curated list of Frida resources | 3,572 | 🟢 |  |
-| [reverseengineering-reading-list](https://github.com/onethawt/reverseengineering-reading-list) | List of reverse engineering articles, books and papers | 2,767 | 🔴 |  |
-| [awesome-reverse-engineering (morluto)](https://github.com/morluto/awesome-reverse-engineering) | Curated RE tools and learning resources for binaries, apps, firmware, formats and protocols | 2,385 | 🟢 | Python |
+| [awesome-frida](https://github.com/dweinstein/awesome-frida) | Curated list of Frida resources | 3,573 | 🟢 |  |
+| [reverseengineering-reading-list](https://github.com/onethawt/reverseengineering-reading-list) | List of reverse engineering articles, books and papers | 2,766 | 🔴 |  |
+| [awesome-reverse-engineering (morluto)](https://github.com/morluto/awesome-reverse-engineering) | Curated RE tools and learning resources for binaries, apps, firmware, formats and protocols | 2,397 | 🟢 | Python |
 | [linux-re-101](https://github.com/michalmalik/linux-re-101) | Collection of resources for Linux reverse engineering | 2,085 | 🔴 |  |
-| [android-reverse](https://github.com/WuFengXue/android-reverse) | Curated list of Android reverse engineering tools (Chinese) | 2,044 | 🟡 |  |
+| [android-reverse](https://github.com/WuFengXue/android-reverse) | Curated list of Android reverse engineering tools (Chinese) | 2,045 | 🟡 |  |
 | [droidReverse](https://github.com/Juude/droidReverse) | Collection of Android reverse engineering tools | 2,029 | 🔴 | Shell |
 | [osx-re-101](https://github.com/michalmalik/osx-re-101) | Collection of resources for macOS and iOS reverse engineering | 1,732 | 🔴 |  |
 | [awesome-executable-packing](https://github.com/packing-box/awesome-executable-packing) | Curated list of resources on executable packing and unpacking | 1,648 | 🟢 |  |
@@ -143,7 +143,7 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [awesome-decompilation](https://github.com/nforest/awesome-decompilation) | Curated list of decompilation resources, papers and projects (incl. AI decompilers) | 682 | 🔴 |  |
 | [ida-plugins](https://github.com/vmallet/ida-plugins) | Interactive list of IDA Pro plugins | 493 | 🟡 | JavaScript |
 | [RE-Thing](https://github.com/ret42/RE-Thing) | Collection of reverse engineering tools (deobfuscators, decompilers) | 350 | 🟡 |  |
-| [remade](https://github.com/replicraft/remade) | Community directory of open-source software reimplementations | 279 | 🟢 | TypeScript |
+| [remade](https://github.com/replicraft/remade) | Community directory of open-source software reimplementations | 281 | 🟢 | TypeScript |
 | [re-list](https://github.com/extremecoders-re/re-list) | List of open-source reverse engineering tools focused on binary analysis | 266 | 🟡 |  |
 | [decompilation-wiki](https://github.com/mahaloz/decompilation-wiki) | The Decompilation Wiki covering decompilers and research | 255 | 🟢 |  |
 | [PRE-list](https://github.com/techge/PRE-list) | List of automatic network protocol reverse engineering tools | 188 | 🟡 | Python |
@@ -159,22 +159,22 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [awesome-home-assistant](https://github.com/frenck/awesome-home-assistant) | Curated list of Home Assistant resources and integrations | 8,726 | 🟢 | Python |
-| [awesome-reMarkable](https://github.com/reHackable/awesome-reMarkable) | Curated list of projects related to the reMarkable tablet | 7,832 | 🟢 |  |
-| [awesome-vehicle-security](https://github.com/jaredthecoder/awesome-vehicle-security) | Curated resources on vehicle security and car hacking | 4,805 | 🟢 |  |
-| [awesome-canbus](https://github.com/iDoka/awesome-canbus) | Curated CAN bus tools, hardware and resources for reverse engineers | 3,591 | 🟢 |  |
-| [awesome-embedded-and-iot-security](https://github.com/fkie-cad/awesome-embedded-and-iot-security) | Curated resources about embedded and IoT security | 2,543 | 🔴 |  |
-| [awesome-opensource-hardware](https://github.com/aolofsson/awesome-opensource-hardware) | List of open-source hardware projects | 2,470 | 🟢 | Python |
-| [awesome-iot-hacks](https://github.com/nebgnahz/awesome-iot-hacks) | Collection of IoT device hacks and teardown write-ups | 2,449 | 🔴 |  |
+| [awesome-home-assistant](https://github.com/frenck/awesome-home-assistant) | Curated list of Home Assistant resources and integrations | 8,729 | 🟢 | Python |
+| [awesome-reMarkable](https://github.com/reHackable/awesome-reMarkable) | Curated list of projects related to the reMarkable tablet | 7,835 | 🟢 |  |
+| [awesome-vehicle-security](https://github.com/jaredthecoder/awesome-vehicle-security) | Curated resources on vehicle security and car hacking | 4,803 | 🟢 |  |
+| [awesome-canbus](https://github.com/iDoka/awesome-canbus) | Curated CAN bus tools, hardware and resources for reverse engineers | 3,593 | 🟢 |  |
+| [awesome-embedded-and-iot-security](https://github.com/fkie-cad/awesome-embedded-and-iot-security) | Curated resources about embedded and IoT security | 2,544 | 🔴 |  |
+| [awesome-opensource-hardware](https://github.com/aolofsson/awesome-opensource-hardware) | List of open-source hardware projects | 2,471 | 🟢 | Python |
+| [awesome-iot-hacks](https://github.com/nebgnahz/awesome-iot-hacks) | Collection of IoT device hacks and teardown write-ups | 2,450 | 🔴 |  |
 | [awesome-industrial-protocols](https://github.com/Orange-Cyberdefense/awesome-industrial-protocols) | Security-oriented list of resources about industrial network protocols | 786 | 🟢 |  |
 | [c64ref](https://github.com/mist64/c64ref) | Commodore 64 reference: commented ROM disassembly, memory map and more | 566 | 🟢 | Python |
 | [Awesome Embedded Systems Vulnerability Research](https://github.com/IamAlch3mist/Awesome-Embedded-Systems-Vulnerability-Research) | Resources for vulnerability research on embedded devices | 527 | 🟢 |  |
 | [Awesome-Hardware-and-IoT-Hacking](https://github.com/JoasASantos/Awesome-Hardware-and-IoT-Hacking) | Curated hardware, firmware and IoT hacking resources and tools | 410 | 🟡 |  |
-| [awesome-garmin](https://github.com/bombsimon/awesome-garmin) | Garmin apps and tools, including unofficial Garmin Connect API clients and Connect IQ binary tools | 396 | 🟢 | Rust |
+| [awesome-garmin](https://github.com/bombsimon/awesome-garmin) | Garmin apps and tools, including unofficial Garmin Connect API clients and Connect IQ binary tools | 397 | 🟢 | Rust |
 | [ESP32-reversing](https://github.com/BlackVS/ESP32-reversing) | Curated list of ESP32 reversing resources | 329 | 🟢 |  |
 | [awesome-linbus](https://github.com/iDoka/awesome-linbus) | Awesome list of LIN bus tools and resources for reverse engineering LIN devices | 251 | 🔴 |  |
 | [awesome-esphome-components](https://github.com/solarkennedy/awesome-esphome-components) | Curated ESPHome external components, many speaking reverse-engineered appliance, inverter and BLE protocols | 144 | 🟢 |  |
-| [awesome-fm-1](https://github.com/cicloid/awesome-fm-1) | Curated list of M-VAVE FM-1 custom firmware, reverse engineering and tools | 107 | 🟢 |  |
+| [awesome-fm-1](https://github.com/cicloid/awesome-fm-1) | Curated list of M-VAVE FM-1 custom firmware, reverse engineering and tools | 108 | 🟢 |  |
 | [awesome-fpga-boards](https://github.com/iDoka/awesome-fpga-boards) | Commercial FPGA boards (LED cards, miners, network gear) reverse engineered and repurposed for hobby use | 106 | 🔴 |  |
 | [awesome-embedded-security](https://github.com/hexsecs/awesome-embedded-security) | Curated list of embedded security tools: firmware analysis and hardware RE | 83 | 🟢 | JavaScript |
 | [OpenDeviceDB](https://github.com/opendevicedb/opendevicedb) | Directory of 21,000+ devices whose protocols or firmware are already open, with an MCP server | 51 | 🟢 | TypeScript |

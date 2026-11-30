@@ -1018,5 +1018,23 @@
   "name": "Infantry-Online-Server",
   "removed": "2026-11-28",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/yodaxtah/jakx-c-kernel-decompiled",
+  "name": "C kernel of Jak X: Combat Racing decomp",
+  "removed": "2026-11-30",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Player124413/Sonic-Generations-recomp-android-and-pc-edition",
+  "name": "Sonic Generations (Sonic-Generations-recomp-android-and-pc-edition)",
+  "removed": "2026-11-30",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Player124413/Sonic-Generations-Recomp",
+  "name": "Sonic-Generations-Recomp",
+  "removed": "2026-11-30",
+  "reason": "not found on GitHub"
  }
 ]

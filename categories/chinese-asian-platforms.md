@@ -18,71 +18,71 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [Bilibili-Evolved](https://github.com/the1812/Bilibili-Evolved) | Userscript that extends the Bilibili web client using its internal APIs | 31,251 | 🟢 | TypeScript |
-| [downkyi](https://github.com/leiurayer/downkyi) | DownKyi: Windows Bilibili video downloader using reverse-engineered Bilibili APIs | 24,318 | 🟢 |  |
-| [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) | PiliPlus | 21,566 | 🟢 | Dart |
-| [BBLL](https://github.com/xiaye13579/BBLL) | 一个第三方哔哩哔哩客户端，A third-party bilibili client。 | 17,524 | 🟡 |  |
-| [BBDown](https://github.com/nilaoda/BBDown) | Command-line Bilibili downloader built on the site's private web and app APIs | 13,815 | 🗄️ | C# |
-| [pilipala](https://github.com/guozhigq/pilipala) | PiliPala 是使用Flutter开发的BiliBili第三方客户端，感谢使用。 | 13,704 | 🗄️ | Dart |
-| [BiliRoaming](https://github.com/yujincheng08/BiliRoaming) | Xposed module that patches the Bilibili Android app to remove region locks and add features | 11,520 | 🗄️ | Kotlin |
-| [Bili23-Downloader](https://github.com/ScottSloan/Bili23-Downloader) | Cross-platform Bilibili video downloader with danmaku and metadata support | 9,498 | 🟢 | Python |
-| [BiliBiliToolPro](https://github.com/RayWangQvQ/BiliBiliToolPro) | Bilibili daily-task automation built on the site's private APIs | 9,247 | 🟢 | C# |
+| [Bilibili-Evolved](https://github.com/the1812/Bilibili-Evolved) | Userscript that extends the Bilibili web client using its internal APIs | 31,261 | 🟢 | TypeScript |
+| [downkyi](https://github.com/leiurayer/downkyi) | DownKyi: Windows Bilibili video downloader using reverse-engineered Bilibili APIs | 24,317 | 🟢 |  |
+| [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) | PiliPlus | 21,595 | 🟢 | Dart |
+| [BBLL](https://github.com/xiaye13579/BBLL) | 一个第三方哔哩哔哩客户端，A third-party bilibili client。 | 17,528 | 🟡 |  |
+| [BBDown](https://github.com/nilaoda/BBDown) | Command-line Bilibili downloader built on the site's private web and app APIs | 13,813 | 🗄️ | C# |
+| [pilipala](https://github.com/guozhigq/pilipala) | PiliPala 是使用Flutter开发的BiliBili第三方客户端，感谢使用。 | 13,703 | 🗄️ | Dart |
+| [BiliRoaming](https://github.com/yujincheng08/BiliRoaming) | Xposed module that patches the Bilibili Android app to remove region locks and add features | 11,519 | 🗄️ | Kotlin |
+| [Bili23-Downloader](https://github.com/ScottSloan/Bili23-Downloader) | Cross-platform Bilibili video downloader with danmaku and metadata support | 9,521 | 🟢 | Python |
+| [BiliBiliToolPro](https://github.com/RayWangQvQ/BiliBiliToolPro) | Bilibili daily-task automation built on the site's private APIs | 9,245 | 🟢 | C# |
 | [Bili.Uwp](https://github.com/Richasy/Bili.Uwp) | 适用于新系统UI的哔哩 | 8,050 | 🗄️ | C# |
-| [downkyicore](https://github.com/yaobiao131/downkyicore) | Cross-platform port of the downkyi Bilibili video downloader | 7,484 | 🟢 |  |
-| [wiliwili](https://github.com/xfangfang/wiliwili) | 第三方B站客户端，目前可以运行在PC全平台、PSVita、PS4 、Xbox 和 Nintendo Switch上 | 5,787 | 🟢 | C++ |
-| [biliup](https://github.com/biliup/biliup) | Live stream recorder and command-line uploader for Bilibili | 5,683 | 🟢 | Rust |
-| [BiliPai](https://github.com/jay3-yy/BiliPai) | 原生、纯净、可扩展 —— 重新定义你的 B 站体验 | 5,473 | 🟢 | Kotlin |
+| [downkyicore](https://github.com/yaobiao131/downkyicore) | Cross-platform port of the downkyi Bilibili video downloader | 7,481 | 🟢 |  |
+| [wiliwili](https://github.com/xfangfang/wiliwili) | 第三方B站客户端，目前可以运行在PC全平台、PSVita、PS4 、Xbox 和 Nintendo Switch上 | 5,793 | 🟢 | C++ |
+| [biliup](https://github.com/biliup/biliup) | Live stream recorder and command-line uploader for Bilibili | 5,681 | 🟢 | Rust |
+| [BiliPai](https://github.com/jay3-yy/BiliPai) | 原生、纯净、可扩展 —— 重新定义你的 B 站体验 | 5,497 | 🟢 | Kotlin |
 | [BilibiliDown](https://github.com/nICEnnnnnnnLee/BilibiliDown) | GUI Bilibili video downloader for favorites, watch-later lists and uploaders | 5,389 | 🟢 | Java |
-| [Bili.Copilot](https://github.com/Richasy/Bili.Copilot) | B站第三方 Windows 桌面客户端，使用 Windows App SDK 构建的原生应用 | 5,219 | 🟢 | GLSL |
-| [JKVideo](https://github.com/tiajinsha/JKVideo) | 高颜值第三方 B 站 React Native 客户端 | 5,001 | 🟢 | TypeScript |
-| [BiliTools](https://github.com/btjawa/BiliTools) | Cross-platform Bilibili toolbox for downloading video, audio and danmaku via private APIs | 4,973 | 🗄️ |  |
+| [Bili.Copilot](https://github.com/Richasy/Bili.Copilot) | B站第三方 Windows 桌面客户端，使用 Windows App SDK 构建的原生应用 | 5,218 | 🟢 | GLSL |
+| [JKVideo](https://github.com/tiajinsha/JKVideo) | 高颜值第三方 B 站 React Native 客户端 | 5,004 | 🟢 | TypeScript |
+| [BiliTools](https://github.com/btjawa/BiliTools) | Cross-platform Bilibili toolbox for downloading video, audio and danmaku via private APIs | 4,970 | 🗄️ |  |
 | [BililiveRecorder](https://github.com/BililiveRecorder/BililiveRecorder) | Bilibili live stream recorder | 4,922 | 🟢 | C# |
-| [bilibili-android-client](https://github.com/HotBitmapGG/bilibili-android-client) | Unofficial Bilibili Android client | 4,456 | 🔴 | Java |
-| [bv](https://github.com/aaa1115910/bv) | 哔哩哔哩 的第三方 Android 应用。A third-party Android app for Bilibili. | 3,950 | 🟢 | Kotlin |
-| [BiliRoamingX](https://github.com/BiliRoamingX/BiliRoamingX) | ReVanced-based patches and integrations for the Bilibili Android app | 3,946 | 🟢 | Kotlin |
+| [bilibili-android-client](https://github.com/HotBitmapGG/bilibili-android-client) | Unofficial Bilibili Android client | 4,455 | 🔴 | Java |
+| [BiliRoamingX](https://github.com/BiliRoamingX/BiliRoamingX) | ReVanced-based patches and integrations for the Bilibili Android app | 3,949 | 🟢 | Kotlin |
+| [bv](https://github.com/aaa1115910/bv) | 哔哩哔哩 的第三方 Android 应用。A third-party Android app for Bilibili. | 3,949 | 🟢 | Kotlin |
 | [bilibili-mac-client](https://github.com/typcn/bilibili-mac-client) | Unofficial Bilibili client for macOS | 3,833 | 🔴 | Objective-C |
 | [Bilibili_video_download](https://github.com/Henryhaohao/Bilibili_video_download) | Python Bilibili video downloader | 3,676 | 🔴 | Python |
-| [BilibiliVideoDownload](https://github.com/BilibiliVideoDownload/BilibiliVideoDownload) | Cross-platform desktop Bilibili video downloader | 3,552 | 🟡 | TypeScript |
+| [BilibiliVideoDownload](https://github.com/BilibiliVideoDownload/BilibiliVideoDownload) | Cross-platform desktop Bilibili video downloader | 3,551 | 🟡 | TypeScript |
 | [PiliPalaX](https://github.com/orz12/PiliPalaX) | PiliPalaX 是使用Flutter开发的BiliBili第三方客户端，感谢使用，欢迎Star。 | 3,389 | 🗄️ | Dart |
-| [bilive](https://github.com/timerring/bilive) | Bilibili live recorder with auto clipping, danmaku rendering and upload | 3,328 | 🟢 | Python |
-| [ATV-Bilibili-demo](https://github.com/yichengchen/ATV-Bilibili-demo) | BiliBili Client Demo for Apple TV (tvOS) | 3,197 | 🟢 | Swift |
+| [bilive](https://github.com/timerring/bilive) | Bilibili live recorder with auto clipping, danmaku rendering and upload | 3,327 | 🟢 | Python |
+| [ATV-Bilibili-demo](https://github.com/yichengchen/ATV-Bilibili-demo) | BiliBili Client Demo for Apple TV (tvOS) | 3,199 | 🟢 | Swift |
 | [bilibili-user](https://github.com/airingursb/bilibili-user) | Bilibili user profile crawler | 3,094 | 🔴 | Python |
-| [bilimiao2](https://github.com/10miaomiao/bilimiao2) | bilimiao 2.x | 3,038 | 🟢 | Kotlin |
-| [blbl](https://github.com/cat3399/blbl) | 一个使用原生Android开发的哔哩哔哩安卓客户端，支持触摸、遥控，以及安卓5 | 2,963 | 🟢 | Kotlin |
-| [BT](https://github.com/chinasoul/BT) | bilibili TV client | 2,910 | 🟢 |  |
+| [bilimiao2](https://github.com/10miaomiao/bilimiao2) | bilimiao 2.x | 3,043 | 🟢 | Kotlin |
+| [blbl](https://github.com/cat3399/blbl) | 一个使用原生Android开发的哔哩哔哩安卓客户端，支持触摸、遥控，以及安卓5 | 2,967 | 🟢 | Kotlin |
+| [BT](https://github.com/chinasoul/BT) | bilibili TV client | 2,921 | 🟢 |  |
 | [biu](https://github.com/wood3n/biu) | Desktop music player that streams audio from Bilibili | 2,832 | 🟢 | TypeScript |
-| [blivechat](https://github.com/xfgryujk/blivechat) | YouTube-style Bilibili live chat overlay for OBS using the danmaku protocol | 2,766 | 🟢 | JavaScript |
+| [blivechat](https://github.com/xfgryujk/blivechat) | YouTube-style Bilibili live chat overlay for OBS using the danmaku protocol | 2,769 | 🟢 | JavaScript |
 | [bili_you](https://github.com/lucinhu/bili_you) | 一个用flutter制作的第三方B站客户端. | 2,730 | 🗄️ | Dart |
-| [bili-sync](https://github.com/amtoaer/bili-sync) | Rust tool that syncs Bilibili favorites and collections to local storage | 2,678 | 🟢 | Rust |
-| [BilibiliAPIDocs](https://github.com/fython/BilibiliAPIDocs) | Third-party documentation of Bilibili HTTP APIs | 2,527 | 🗄️ |  |
-| [BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | PotPlayer plugin that plays Bilibili videos, live streams and music | 2,474 | 🟡 | AngelScript |
-| [bilibili-video-downloader (lanyeeee)](https://github.com/lanyeeee/bilibili-video-downloader) | GUI Bilibili downloader with NFO scraping, subtitles and danmaku | 2,428 | 🟢 | Rust |
+| [bili-sync](https://github.com/amtoaer/bili-sync) | Rust tool that syncs Bilibili favorites and collections to local storage | 2,679 | 🟢 | Rust |
+| [BilibiliAPIDocs](https://github.com/fython/BilibiliAPIDocs) | Third-party documentation of Bilibili HTTP APIs | 2,526 | 🗄️ |  |
+| [BilibiliPotPlayer](https://github.com/chen310/BilibiliPotPlayer) | PotPlayer plugin that plays Bilibili videos, live streams and music | 2,475 | 🟡 | AngelScript |
+| [bilibili-video-downloader (lanyeeee)](https://github.com/lanyeeee/bilibili-video-downloader) | GUI Bilibili downloader with NFO scraping, subtitles and danmaku | 2,431 | 🟢 | Rust |
 | [B23Downloader](https://github.com/vooidzero/B23Downloader) | Bilibili video, live and manga downloader (unmaintained) | 2,416 | 🔴 | C++ |
 | [yutto](https://github.com/yutto-dev/yutto) | Command-line Bilibili video downloader | 2,182 | 🟢 | Python |
 | [bilibilias](https://github.com/1250422131/bilibilias) | Bilibili video parsing and download tool for Android | 1,813 | 🗄️ |  |
 | [bilix (HFrost0)](https://github.com/HFrost0/bilix) | Fast async downloader for Bilibili and other sites | 1,778 | 🟡 | Python |
-| [biliLive-tools](https://github.com/renmu123/biliLive-tools) | Live recording, video processing, danmaku rendering and upload toolkit for Bilibili and others | 1,748 | 🟢 | TypeScript |
+| [biliLive-tools](https://github.com/renmu123/biliLive-tools) | Live recording, video processing, danmaku rendering and upload toolkit for Bilibili and others | 1,752 | 🟢 | TypeScript |
 | [BBLLV5](https://github.com/swyefun/BBLLV5) | 一个第三方哔哩哔哩客户端修复 | 1,549 | 🟢 |  |
-| [DDTV](https://github.com/CHKZL/DDTV) | Cross-platform Bilibili live viewer, notifier and recorder | 1,501 | 🟢 | C# |
-| [BBPlayer](https://github.com/bbplayer-app/BBPlayer) | Bilibili music player app | 1,481 | 🟢 | TypeScript |
+| [DDTV](https://github.com/CHKZL/DDTV) | Cross-platform Bilibili live viewer, notifier and recorder | 1,499 | 🟢 | C# |
+| [BBPlayer](https://github.com/bbplayer-app/BBPlayer) | Bilibili music player app | 1,483 | 🟢 | TypeScript |
 | [BiliBili-UWP](https://github.com/Richasy/BiliBili-UWP) | BiliBili的UWP客户端，当然，是第三方的了 | 1,465 | 🗄️ | C# |
-| [biliup-app](https://github.com/biliup/biliup-app) | Desktop upload client for Bilibili with multi-part submissions | 1,423 | 🗄️ | Rust |
+| [biliup-app](https://github.com/biliup/biliup-app) | Desktop upload client for Bilibili with multi-part submissions | 1,422 | 🗄️ | Rust |
 | [blivedm](https://github.com/xfgryujk/blivedm) | Python client for the Bilibili live danmaku WebSocket protocol | 1,420 | 🟢 | Python |
-| [bililive_dm](https://github.com/copyliu/bililive_dm) | Bilibili live danmaku viewer that speaks the live-chat protocol | 1,409 | 🟢 | C# |
+| [bililive_dm](https://github.com/copyliu/bililive_dm) | Bilibili live danmaku viewer that speaks the live-chat protocol | 1,408 | 🟢 | C# |
 | [azusa-player-mobile](https://github.com/lovegaoshi/azusa-player-mobile) | Mobile audio player for Bilibili videos | 1,403 | 🟢 | TypeScript |
-| [iina-plus](https://github.com/xjbeta/iina-plus) | Adds Bilibili, Douyu and Huya live and danmaku support to the IINA player | 1,395 | 🟢 | Swift |
-| [bilibili-linux](https://github.com/msojocs/bilibili-linux) | Linux port of the official Bilibili desktop client | 1,388 | 🟢 | TypeScript |
+| [iina-plus](https://github.com/xjbeta/iina-plus) | Adds Bilibili, Douyu and Huya live and danmaku support to the IINA player | 1,396 | 🟢 | Swift |
+| [bilibili-linux](https://github.com/msojocs/bilibili-linux) | Linux port of the official Bilibili desktop client | 1,390 | 🟢 | TypeScript |
 | [biliuwp-lite](https://github.com/xiaoyaocz/biliuwp-lite) | 哔哩哔哩UWP Lite | 1,371 | 🗄️ | C# |
 | [bilibili-api](https://github.com/Vespa314/bilibili-api) | Early collection and documentation of Bilibili APIs (unmaintained) | 1,358 | 🔴 | Python |
 | [Bilibili-Live-API](https://github.com/lovelyyoshino/Bilibili-Live-API) | Documentation of Bilibili live and bangumi private APIs | 1,337 | 🟢 |  |
 | [pure-live-core](https://github.com/iyear/pure-live-core) | Ad-free core for watching Bilibili, Douyu and Huya live streams with danmaku | 1,211 | 🔴 | Go |
+| [bilibili-cli](https://github.com/jackwener/bilibili-cli) | Terminal client for browsing Bilibili videos, users, search and feeds | 1,174 | 🟢 | Python |
 | [bilili](https://github.com/yutto-dev/bilili) | Bilibili video and danmaku downloader (predecessor of yutto) | 1,174 | 🗄️ | Python |
-| [bilibili-cli](https://github.com/public-clis/bilibili-cli) | Terminal client for browsing Bilibili videos, users, search and feeds | 1,173 | 🟢 | Python |
 | [bili-shadowreplay](https://github.com/powerlive-io/bili-shadowreplay) | Real-time clipping tool for Bilibili live streams | 1,156 | 🟢 | Rust |
-| [bilimini](https://github.com/chitosai/bilimini) | 藏起来！哔哩哔哩 | 1,074 | 🔴 | JavaScript |
+| [bilimini](https://github.com/chitosai/bilimini) | 藏起来！哔哩哔哩 | 1,075 | 🔴 | JavaScript |
 | [biliup-rs](https://github.com/biliup/biliup-rs) | Rust command-line Bilibili uploader and downloader | 1,069 | 🗄️ | Rust |
-| [Bilibili_Danmuji](https://github.com/BanqiJane/Bilibili_Danmuji) | Bilibili live danmaku bot (thank-you, auto-reply) over the live WebSocket protocol | 956 | 🟢 | Java |
-| [BiliDownloader (Majjcom)](https://github.com/Majjcom/BiliDownloader) | GUI Bilibili video downloader | 933 | 🟢 | Python |
+| [Bilibili_Danmuji](https://github.com/BanqiJane/Bilibili_Danmuji) | Bilibili live danmaku bot (thank-you, auto-reply) over the live WebSocket protocol | 957 | 🟢 | Java |
+| [BiliDownloader (Majjcom)](https://github.com/Majjcom/BiliDownloader) | GUI Bilibili video downloader | 942 | 🟢 | Python |
 | [Comen](https://github.com/3Shain/Comen) | Live danmaku overlay for Bilibili streams (formerly bilichat) | 901 | 🔴 | TypeScript |
 | [BiliDuang](https://github.com/kengwang/BiliDuang) | C# GUI Bilibili downloader with 4K, interactive video and danmaku support | 894 | 🔴 | C# |
 | [bilibili_live_stream_code](https://github.com/ChaceQC/bilibili_live_stream_code) | Gets Bilibili live RTMP stream keys and manages titles and live state | 865 | 🟢 | Python |
@@ -92,50 +92,50 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [BilibiliLiveRecorder](https://github.com/nICEnnnnnnnLee/BilibiliLiveRecorder) | Pure-Java live recorder for Bilibili, AcFun, Douyu, Huya, Kuaishou and Douyin | 854 | 🟡 | Java |
 | [BilibiliLiveRecordDownLoader](https://github.com/HMBSbige/BilibiliLiveRecordDownLoader) | Bilibili live recording and replay downloader | 837 | 🟢 | C# |
 | [biliscope](https://github.com/gaogaotiantian/biliscope) | Chrome extension that shows Bilibili uploader statistics | 825 | 🟡 | JavaScript |
-| [BiliDesk](https://github.com/ABING1111/BiliDesk) | Third-party Bilibili desktop client for Windows (WPF, .NET 8) | 799 | 🟢 | C# |
+| [BiliDesk](https://github.com/ABING1111/BiliDesk) | Third-party Bilibili desktop client for Windows (WPF, .NET 8) | 804 | 🟢 | C# |
 | [FastestBilibiliDownloader](https://github.com/sodaling/FastestBilibiliDownloader) | Fast batch Bilibili video downloader written in Go | 757 | 🔴 | Go |
-| [m4s-converter](https://github.com/mzky/m4s-converter) | Converts Bilibili cached .m4s audio/video files into MP4 | 735 | 🟢 | Go |
+| [m4s-converter](https://github.com/mzky/m4s-converter) | Converts Bilibili cached .m4s audio/video files into MP4 | 737 | 🟢 | Go |
 | [BiliOB](https://github.com/Jannchie/BiliOB) | Web app that tracks Bilibili uploader and video statistics over time | 722 | 🟢 |  |
-| [mybili](https://github.com/ellermister/mybili) | Backs up Bilibili favorites folders | 716 | 🟢 | Go |
+| [mybili](https://github.com/ellermister/mybili) | Backs up Bilibili favorites folders | 717 | 🟢 | Go |
 | [bili-spider](https://github.com/chenjiandongx/bili-spider) | Site-wide Bilibili video metadata crawler | 704 | 🔴 | Python |
 | [Bilibili-Old](https://github.com/MotooriKashin/Bilibili-Old) | Userscript that restores old Bilibili page layouts | 690 | 🟢 | TypeScript |
 | [blrec](https://github.com/acgnhiki/blrec) | Bilibili live stream recorder (unmaintained) | 679 | 🗄️ | Python |
 | [danmaku2ass](https://github.com/m13253/danmaku2ass) | Converts Niconico, AcFun and Bilibili danmaku comments to ASS subtitles | 623 | 🟡 | Python |
-| [azusa-player](https://github.com/kenmingwang/azusa-player) | Third-party Bilibili audio player | 621 | 🟢 | TypeScript |
+| [azusa-player](https://github.com/kenmingwang/azusa-player) | Third-party Bilibili audio player | 622 | 🟢 | TypeScript |
 | [MD-BiliBili](https://github.com/Qixingchen/MD-BiliBili) | Material Design third-party Bilibili Android client | 621 | 🔴 | Java |
-| [obs-bilibili-stream](https://github.com/Zarosmm/obs-bilibili-stream) | OBS Studio plugin for QR login and starting Bilibili live streams | 619 | 🟢 | C++ |
+| [obs-bilibili-stream](https://github.com/Zarosmm/obs-bilibili-stream) | OBS Studio plugin for QR login and starting Bilibili live streams | 620 | 🟢 | C++ |
 | [BiliDownload](https://github.com/KafuuNeko/BiliDownload) | Android Bilibili video downloader | 614 | 🟢 | Kotlin |
 | [bilibili-downloader](https://github.com/stevenjoezhang/bilibili-downloader) | Electron Bilibili video downloader | 592 | 🟢 | TypeScript |
+| [BiliBiliMApp](https://github.com/TouchFriend/BiliBiliMApp) | 一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。 | 580 | 🟢 | Objective-C |
 | [bilibili-backup](https://github.com/hzhilong/bilibili-backup) | Backs up and restores Bilibili account data (follows, favorites, history) | 579 | 🟢 | Java |
-| [BiliBiliMApp](https://github.com/TouchFriend/BiliBiliMApp) | 一个通过 iOS 逆向分析实现的 无广告版哔哩哔哩 客户端，感谢使用，欢迎Star。 | 579 | 🟢 | Objective-C |
-| [bilibili-live-helper](https://github.com/pandaGao/bilibili-live-helper) | Bilibili live danmaku library and viewer for Mac, Windows and Linux | 565 | 🔴 | Vue |
+| [bilibili-live-helper](https://github.com/pandaGao/bilibili-live-helper) | Bilibili live danmaku library and viewer for Mac, Windows and Linux | 564 | 🔴 | Vue |
 | [bili-music](https://github.com/AprDeci/bili-music) | Cross-platform music app that uses Bilibili as its source | 554 | 🟢 | Dart |
-| [BiliMusic](https://github.com/HanversionOvO/BiliMusic) | Turns Bilibili into a music player | 544 | 🟢 | TypeScript |
+| [BiliMusic](https://github.com/HanversionOvO/BiliMusic) | Turns Bilibili into a music player | 546 | 🟢 | TypeScript |
 | [bilibili-comment-analyzer](https://github.com/sansan0/bilibili-comment-analyzer) | Collects and visualizes Bilibili comment data | 539 | 🟡 | Python |
 | [bilibili-api](https://github.com/czp3009/bilibili-api) | Kotlin library for the Bilibili app API, including signing of requests | 523 | 🔴 | Kotlin |
 | [BiliHistoryFrontend](https://github.com/LifeArchiveProject/BiliHistoryFrontend) | Fetches Bilibili watch history and bulk downloads videos, posts and favorites | 509 | 🟢 | Vue |
+| [bdl](https://github.com/Yuelioi/bdl) | Rust Bilibili downloader for Windows, macOS, Linux and Android | 508 | 🟢 | Rust |
 | [BiliDan](https://github.com/m13253/BiliDan) | Plays Bilibili videos in MPV with danmaku | 508 | 🔴 | Python |
-| [bdl](https://github.com/Yuelioi/bdl) | Rust Bilibili downloader for Windows, macOS, Linux and Android | 507 | 🟢 | Rust |
 | [BilibiliCommentScraper](https://github.com/Ghauster/BilibiliCommentScraper) | Scrapes full Bilibili comment threads | 486 | 🟡 | Python |
 | [BiliSpider (uupers)](https://github.com/uupers/BiliSpider) | Bilibili site crawler for data analysis | 465 | 🔴 | Jupyter Notebook |
-| [MiniBili-WEB](https://github.com/ResistanceTo/MiniBili-WEB) | Third-party Bilibili client for iOS, iPadOS, watchOS, macOS (tvOS, visionOS) | 463 | 🟢 | TypeScript |
-| [hlbmerge](https://github.com/molihuan/hlbmerge_flutter) | Merges Bilibili app cache files into MP4 on Android, Windows, Linux and macOS | 462 | 🟢 | Dart |
-| [DDRecorder](https://github.com/AsaChiri/DDRecorder) | Headless Bilibili live recorder, clipper and uploader | 457 | 🟢 | Python |
+| [MiniBili-WEB](https://github.com/ResistanceTo/MiniBili-WEB) | Third-party Bilibili client for iOS, iPadOS, watchOS, macOS (tvOS, visionOS) | 464 | 🟢 | TypeScript |
+| [hlbmerge](https://github.com/molihuan/hlbmerge_flutter) | Merges Bilibili app cache files into MP4 on Android, Windows, Linux and macOS | 463 | 🟢 | Dart |
+| [DDRecorder](https://github.com/AsaChiri/DDRecorder) | Headless Bilibili live recorder, clipper and uploader | 456 | 🟢 | Python |
 | [bilive_client](https://github.com/bilive/bilive_client) | Node.js Bilibili account activity client implementing the live-stream protocol | 447 | 🔴 | TypeScript |
 | [bilisoleil](https://github.com/yoyiyi/bilisoleil) | Unofficial Bilibili Android client | 434 | 🔴 | Java |
-| [BilibiliLiveTools](https://github.com/withsalt/BilibiliLiveTools) | Unattended Bilibili live streaming tool with auto login and stream URL retrieval | 421 | 🟢 | C# |
 | [biliroku](https://github.com/zyzsdy/biliroku) | Bilibili live stream recorder | 421 | 🔴 | C# |
+| [BilibiliLiveTools](https://github.com/withsalt/BilibiliLiveTools) | Unattended Bilibili live streaming tool with auto login and stream URL retrieval | 420 | 🟢 | C# |
 | [pilipro](https://github.com/naaammme/pilipro) | 使用Flutter开发的BiliBili第三方安卓客户端，对piliplus做了最小化修改，增加一些自用功能——自动记录评论和弹幕，应用内小窗。小字：pro是PeRsOnal的缩写，非professional（由于种种原因此项目已不再... | 406 | 🗄️ | Dart |
 | [bili-down-out](https://github.com/10miaomiao/bili-down-out) | Exports Bilibili app cached videos | 394 | 🟢 | Kotlin |
 | [bilitwin](https://github.com/liqi0816/bilitwin) | Bilibili userscript for FLV/MP4 download, FLV merging and danmaku ASS export | 372 | 🟢 | TypeScript |
 | [bili (lifegpc)](https://github.com/lifegpc/bili) | Downloader for Bilibili and AcFun videos and danmaku | 367 | 🟡 | Python |
-| [auto-bilibili-recorder](https://github.com/valkjsaaa/auto-bilibili-recorder) | Records Bilibili live streams, burns in danmaku and transcodes | 365 | 🟢 | Python |
+| [auto-bilibili-recorder](https://github.com/valkjsaaa/auto-bilibili-recorder) | Records Bilibili live streams, burns in danmaku and transcodes | 366 | 🟢 | Python |
 | [bilidown-reborn](https://github.com/MLChinoo/bilidown-reborn) | Revived Bilidown Bilibili video downloader | 354 | 🗄️ |  |
 | [BiliReveal](https://github.com/maxchang3/BiliReveal) | Shows commenter IP location on the Bilibili web site | 351 | 🟢 | TypeScript |
-| [FocuBili](https://github.com/L1Xu4n/FocuBili) | Distraction-free third-party Bilibili client | 338 | 🟢 | Dart |
+| [FocuBili](https://github.com/L1Xu4n/FocuBili) | Distraction-free third-party Bilibili client | 340 | 🟢 | Dart |
 | [BilibiliCacheVideoMerge](https://github.com/molihuan/BilibiliCacheVideoMerge) | Android app that merges Bilibili cache files into MP4 | 333 | 🗄️ | Java |
 | [StartLive](https://github.com/Radekyspec/StartLive) | Gets Bilibili live RTMP stream URLs without the official Live Studio app | 325 | 🟢 | Python |
-| [abts](https://github.com/fengqiao57/abts) | Third-party Bilibili audiobook player without login or ads | 310 | 🟢 | Dart |
+| [abts](https://github.com/fengqiao57/abts) | Third-party Bilibili audiobook player without login or ads | 313 | 🟢 | Dart |
 | [bbspace](https://github.com/naaammme/bbspace) | Native third-party Bilibili client | 300 | 🟢 | Kotlin |
 | [BLiveWeb](https://github.com/ProgramRipper/BLiveWeb) | Starts Bilibili live streams from the web site | 289 | 🟡 | TypeScript |
 | [bilibili-download](https://github.com/lecepin/bilibili-download) | Simple Bilibili video download tool | 287 | 🔴 | JavaScript |
@@ -148,8 +148,8 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [BilibiliCacheVideoMergePython](https://github.com/molihuan/BilibiliCacheVideoMergePython) | Python tool that merges Bilibili cache files into MP4 | 236 | 🗄️ |  |
 | [bilibili_danmu](https://github.com/lyyyuna/bilibili_danmu) | Python Bilibili live danmaku client | 234 | 🗄️ | Python |
 | [bilibili-report](https://github.com/airingursb/bilibili-report) | Bilibili user data report web app | 228 | 🟡 | JavaScript |
-| [cilicili](https://github.com/Rone89/cilicili) | A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku. | 215 | 🟢 | Swift |
-| [biliup-app-new](https://github.com/biliup/biliup-app-new) | Rewrite of the biliup Bilibili upload desktop client | 212 | 🟢 | Vue |
+| [cilicili](https://github.com/Rone89/cilicili) | A SwiftUI third-party iOS client experiment for Bilibili browsing, dynamics, video playback, and danmaku. | 216 | 🟢 | Swift |
+| [biliup-app-new](https://github.com/biliup/biliup-app-new) | Rewrite of the biliup Bilibili upload desktop client | 213 | 🟢 | Vue |
 | [BACNext](https://github.com/BACNext/BACNext) | Bilibili API Collect Next: community continuation of Bilibili API documentation | 205 | 🟢 | Python |
 | [bilibili-comment-crawler](https://github.com/1dyer/bilibili-comment-crawler) | Bilibili video comment crawler | 203 | 🟢 | Python |
 | [blive-message-listener](https://github.com/ddiu8081/blive-message-listener) | Typed Bilibili live danmaku message listener for Node.js | 197 | 🟢 | TypeScript |
@@ -158,13 +158,13 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [bili_danmu](https://github.com/qydysky/bili_danmu) | Go Bilibili live and danmaku recorder and replayer | 169 | 🟢 | Go |
 | [BiliBiliLive (Unity)](https://github.com/a820715049/BiliBiliLive) | Unity library for Bilibili live danmaku, Super Chats, guards and gifts | 166 | 🔴 | C# |
 | [bilix](https://github.com/Koril33/bilix) | Bilibili video, bangumi and movie downloader | 160 | 🟢 | Python |
-| [bilibili-downloader](https://github.com/foamzou/bilibili-downloader) | Script to download Bilibili audio and video via its APIs | 158 | 🟢 | JavaScript |
+| [bilibili-downloader](https://github.com/foamzou/bilibili-downloader) | Script to download Bilibili audio and video via its APIs | 157 | 🟢 | JavaScript |
 | [BiliDownloader (Harlan-H)](https://github.com/Harlan-H/BiliDownloader) | Simple fast Bilibili downloader | 154 | 🟡 | C# |
 | [BiliShareMall](https://github.com/mikumifa/BiliShareMall) | Finds the lowest prices on the Bilibili marketplace | 153 | 🟡 | TypeScript |
 | [BiliNeo](https://github.com/Predidit/BiliNeo) | Third-party Bilibili client for Android, Windows and Linux | 152 | 🗄️ | Dart |
 | [BilibiliHD2](https://github.com/duzhaokun123/BilibiliHD2) | Unofficial Bilibili Android client for tablets | 150 | 🗄️ | Kotlin |
 | [blblcd](https://github.com/WShihan/blblcd) | Command-line tool that downloads Bilibili video comments | 149 | 🟢 | Go |
-| [BBDownT](https://github.com/LOVAHE/BBDownT) | Maintained continuation of BBDown, a CLI Bilibili downloader | 147 | 🟢 | C# |
+| [BBDownT](https://github.com/LOVAHE/BBDownT) | Maintained continuation of BBDown, a CLI Bilibili downloader | 148 | 🟢 | C# |
 | [bilibili_member_crawler](https://github.com/cwjokaka/bilibili_member_crawler) | Bilibili user crawler | 144 | 🔴 | Python |
 | [BiliScape](https://github.com/EZ118/BiliChrome) | Third-party Bilibili client as a browser extension | 142 | 🟢 | JavaScript |
 | [WristBilibili](https://github.com/luern0313/WristBilibili) | Bilibili client for smartwatches | 142 | 🔴 | Java |
@@ -182,43 +182,43 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [alist](https://github.com/AlistGo/alist) | AList: file list and WebDAV server that mounts many cloud drives through their private APIs | 50,498 | 🟢 | Go |
-| [LinkSwift](https://github.com/hmjz100/LinkSwift) | Userscript that obtains direct download links from Baidu, Aliyun, Quark, Tianyi and other drives | 41,758 | 🟢 | JavaScript |
-| [OpenList](https://github.com/OpenListTeam/OpenList) | OpenList: community fork of AList for mounting cloud drives | 25,909 | 🟢 | Go |
+| [alist](https://github.com/AlistGo/alist) | AList: file list and WebDAV server that mounts many cloud drives through their private APIs | 50,508 | 🟢 | Go |
+| [LinkSwift](https://github.com/hmjz100/LinkSwift) | Userscript that obtains direct download links from Baidu, Aliyun, Quark, Tianyi and other drives | 41,885 | 🟢 | JavaScript |
+| [OpenList](https://github.com/OpenListTeam/OpenList) | OpenList: community fork of AList for mounting cloud drives | 25,931 | 🟢 | Go |
 | [aliyunpan](https://github.com/liupan1890/aliyunpan) | Xiaobaiyang: third-party Aliyun Drive desktop client | 11,762 | 🔴 | TypeScript |
-| [aliyundrive-webdav](https://github.com/messense/aliyundrive-webdav) | WebDAV server for Aliyun Drive | 9,694 | 🗄️ | Rust |
-| [bypy](https://github.com/houtianze/bypy) | Python command-line client for Baidu Netdisk (Baidu Yun) | 8,587 | 🟡 | Python |
-| [BaiduPCS-Go](https://github.com/qjfoidnh/BaiduPCS-Go) | Baidu Netdisk command-line client with share-link and rapid-upload transfer | 6,027 | 🟢 | Go |
-| [aliyunpan](https://github.com/tickstep/aliyunpan) | Aliyun Drive (Alipan) command-line client with sync and JavaScript plugins | 5,144 | 🟢 | Go |
+| [aliyundrive-webdav](https://github.com/messense/aliyundrive-webdav) | WebDAV server for Aliyun Drive | 9,691 | 🗄️ | Rust |
+| [bypy](https://github.com/houtianze/bypy) | Python command-line client for Baidu Netdisk (Baidu Yun) | 8,585 | 🟡 | Python |
+| [BaiduPCS-Go](https://github.com/qjfoidnh/BaiduPCS-Go) | Baidu Netdisk command-line client with share-link and rapid-upload transfer | 6,033 | 🟢 | Go |
+| [aliyunpan](https://github.com/tickstep/aliyunpan) | Aliyun Drive (Alipan) command-line client with sync and JavaScript plugins | 5,145 | 🟢 | Go |
 | [iScript](https://github.com/PeterDing/iScript) | Scripts for Baidu Netdisk, 115, Xiami and NetEase Music private APIs | 5,137 | 🔴 | Python |
+| [netdisk-fast-download](https://github.com/qaiu/netdisk-fast-download) | Direct-link resolver for many Chinese cloud drives (Quark, UC, Lanzou, 123pan) | 3,539 | 🟢 | Java |
 | [BaiduPCS](https://github.com/GangZhuo/BaiduPCS) | Command-line tool for Baidu Netdisk | 3,538 | 🗄️ | Roff |
-| [netdisk-fast-download](https://github.com/qaiu/netdisk-fast-download) | Direct-link resolver for many Chinese cloud drives (Quark, UC, Lanzou, 123pan) | 3,535 | 🟢 | Java |
 | [BaiduPanFilesTransfers](https://github.com/hxz393/BaiduPanFilesTransfers) | Batch save, share and link-check tool for Baidu Netdisk | 2,022 | 🟡 | Python |
 | [xunlei-lixian](https://github.com/iambus/xunlei-lixian) | Command-line client for Xunlei (Thunder) offline download | 1,969 | 🗄️ | Python |
 | [bcloud](https://github.com/XuShaohua/bcloud) | Linux desktop client for Baidu Netdisk | 1,893 | 🗄️ | Python |
-| [lanzouyun-disk](https://github.com/chenhb23/lanzouyun-disk) | Third-party Lanzou Cloud desktop client | 1,884 | 🟢 | TypeScript |
+| [lanzouyun-disk](https://github.com/chenhb23/lanzouyun-disk) | Third-party Lanzou Cloud desktop client | 1,885 | 🟢 | TypeScript |
 | [QuarkPanTool](https://github.com/ihmily/QuarkPanTool) | Batch transfer, share and download tool for Quark cloud drive | 1,493 | 🟢 | Python |
 | [baidupcsapi](https://github.com/ly0/baidupcsapi) | Unofficial Baidu Netdisk API for Python | 1,244 | 🗄️ | Python |
 | [aliyundrive-fuse](https://github.com/messense/aliyundrive-fuse) | FUSE filesystem for Aliyun Drive | 928 | 🗄️ | Rust |
 | [aligo](https://github.com/foyoux/aligo) | Simple, extensible Python Aliyun Drive API library | 926 | 🟢 | Python |
 | [BaiduPCS-Py](https://github.com/PeterDing/BaiduPCS-Py) | Baidu Netdisk API and command-line client in Python | 878 | 🟡 | Python |
-| [BaiduPCS-Rust](https://github.com/komorebiCarry/BaiduPCS-Rust) | 一个使用 Rust 和 Vue 3 构建的 百度网盘第三方客户端，提供多线程下载、多账号管理、自动备份与本地侧加密上传能力，并支持 Web 管理、访问密码与 TOTP 双因素认证。 | 872 | 🟢 | Rust |
+| [BaiduPCS-Rust](https://github.com/komorebiCarry/BaiduPCS-Rust) | 一个使用 Rust 和 Vue 3 构建的 百度网盘第三方客户端，提供多线程下载、多账号管理、自动备份与本地侧加密上传能力，并支持 Web 管理、访问密码与 TOTP 双因素认证。 | 875 | 🟢 | Rust |
 | [fakeThunder](https://github.com/MartianZ/fakeThunder) | Unofficial Xunlei (Thunder) offline download client for OS X | 812 | 🔴 | Objective-C |
 | [LanZouCloud-API](https://github.com/zaxtyson/LanZouCloud-API) | Third-party Lanzou Cloud API for Python | 809 | 🟡 | Python |
 | [BaiduYunToAliYun](https://github.com/yaronzz/BaiduYunToAliYun) | Syncs Baidu Netdisk files to Aliyun Drive | 757 | 🔴 | Python |
 | [aliyunpan](https://github.com/PingKuNet/aliyunpan) | 小白羊 阿里云盘小白羊版 阿里云盘PC版 小白羊v3 aliyundriver | 747 | 🟡 | TypeScript |
 | [cloudpan189-go](https://github.com/tickstep/cloudpan189-go) | China Telecom Tianyi Cloud (189) command-line client in Go | 653 | 🗄️ | Go |
 | [115drive-webdav](https://github.com/gaoyb7/115drive-webdav) | WebDAV server for 115 cloud drive | 633 | 🟡 | Go |
-| [123pan](https://github.com/123panNextGen/123pan) | Third-party 123pan cloud drive client | 613 | 🟢 | Python |
+| [123pan](https://github.com/123panNextGen/123pan) | Third-party 123pan cloud drive client | 621 | 🟢 | Python |
 | [cloud189](https://github.com/Aruelius/cloud189) | Tianyi Cloud (189) command-line client in Python | 573 | 🔴 | Python |
 | [rclone (115)](https://github.com/gaoyb7/rclone-release) | Modified rclone with 115 cloud drive support | 558 | 🟡 |  |
 | [SplitLanzou](https://github.com/Yu2002s/SplitLanzou) | Third-party dual-pane client for Lanzou cloud storage | 485 | 🟢 | Java |
-| [XiaomiAlbumSyncer](https://github.com/Coooolfan/XiaomiAlbumSyncer) | Downloads photos and recordings from Xiaomi Cloud to local storage, full or incremental | 478 | 🟢 | Kotlin |
+| [XiaomiAlbumSyncer](https://github.com/Coooolfan/XiaomiAlbumSyncer) | Downloads photos and recordings from Xiaomi Cloud to local storage, full or incremental | 482 | 🟢 | Kotlin |
 | [aliyunpan (wxy1343)](https://github.com/wxy1343/aliyunpan) | Command-line client for Aliyun Drive | 472 | 🔴 | Python |
 | [pan-baidu-download](https://github.com/sdvcrx/pan-baidu-download) | Baidu Netdisk download script | 435 | 🗄️ | Python |
 | [go-aliyundrive-webdav](https://github.com/LinkLeong/go-aliyundrive-webdav) | WebDAV server for Aliyun Drive | 432 | 🟡 | Go |
 | [JustList](https://github.com/txperl/JustList) | File listing tool for Tianyi Cloud, Aliyun Drive and OneDrive | 410 | 🟡 | Python |
-| [quarkdrive-webdav](https://github.com/chenqimiao/quarkdrive-webdav) | WebDAV server for Quark cloud drive | 389 | 🟢 | Rust |
+| [quarkdrive-webdav](https://github.com/chenqimiao/quarkdrive-webdav) | WebDAV server for Quark cloud drive | 390 | 🟢 | Rust |
 | [fake115uploader](https://github.com/orzogc/fake115uploader) | Emulates the 115 cloud drive client upload protocol | 387 | 🟢 | Go |
 | [kuake_cli](https://github.com/zhangjingwei/kuake_cli) | Command-line file manager for Quark cloud drive | 371 | 🟢 | Go |
 | [alidrive-uploader](https://github.com/aoaostar/alidrive-uploader) | Upload tool for Aliyun Drive | 349 | 🔴 | Go |
@@ -231,10 +231,10 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [AliPCS-Py](https://github.com/PeterDing/AliPCS-Py) | Aliyun Drive API and command-line client | 174 | 🟡 | Python |
 | [115push](https://github.com/user1121114685/115push) | Imports files to 115 cloud by SHA1 without uploading | 171 | 🔴 | Go |
 | [go-micloud](https://github.com/wangbjun/go-micloud) | Go command-line client for Xiaomi Cloud drive | 168 | 🔴 | Go |
-| [QuarkPan](https://github.com/lich0821/QuarkPan) | Python client for Quark cloud drive | 163 | 🟢 | Python |
+| [QuarkPan](https://github.com/lich0821/QuarkPan) | Python client for Quark cloud drive | 163 | 🟡 | Python |
 | [115-for-kodi](https://github.com/feelfar/115-for-kodi) | Kodi add-on for 115 cloud drive | 161 | 🟡 | Python |
 | [falco-docker](https://github.com/goodmangll/falco-docker) | Direct-link proxy for 115 and Aliyun Drive used with Jellyfin and Emby | 158 | 🟡 |  |
-| [115-strm](https://github.com/suixing8/115-strm) | Generates directory trees and STRM files from 115 cloud for media servers | 154 | 🟡 | Shell |
+| [115-strm](https://github.com/suixing8/115-strm) | Generates directory trees and STRM files from 115 cloud for media servers | 155 | 🟡 | Shell |
 | [fnOS-quark](https://github.com/ElyDemiurge/fnOS-quark) | Quark cloud drive downloader for fnOS | 151 | 🟢 |  |
 | [115fullspeed](https://github.com/gameclamp/115fullspeed) | Batch gets 115 cloud download links and streams originals to PotPlayer or aria2 | 144 | 🔴 | JavaScript |
 | [gopeed-extension-quark](https://github.com/muyan556/gopeed-extension-quark) | Gopeed extension that resolves and downloads Quark cloud share links | 136 | 🟢 | JavaScript |
@@ -253,35 +253,35 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [TikTokDownloader](https://github.com/JoeanAmier/TikTokDownloader) | Douyin and TikTok downloader and data collector using reverse-engineered web APIs | 17,778 | 🟢 | JavaScript |
-| [dart_simple_live](https://github.com/xiaoyaocz/dart_simple_live) | 简简单单的看直播 | 16,282 | 🟢 | Dart |
-| [douyin-downloader](https://github.com/jiji262/douyin-downloader) | Douyin video downloader for single posts and whole profiles | 12,715 | 🟢 | Python |
-| [DouyinLiveRecorder](https://github.com/ihmily/DouyinLiveRecorder) | Live recorder for Douyin, TikTok, Kuaishou, Huya, Douyu, Bilibili and more via their stream APIs | 11,309 | 🟢 | Python |
+| [TikTokDownloader](https://github.com/JoeanAmier/TikTokDownloader) | Douyin and TikTok downloader and data collector using reverse-engineered web APIs | 17,806 | 🟢 | JavaScript |
+| [dart_simple_live](https://github.com/xiaoyaocz/dart_simple_live) | 简简单单的看直播 | 16,286 | 🟢 | Dart |
+| [douyin-downloader](https://github.com/jiji262/douyin-downloader) | Douyin video downloader for single posts and whole profiles | 12,721 | 🟢 | Python |
+| [DouyinLiveRecorder](https://github.com/ihmily/DouyinLiveRecorder) | Live recorder for Douyin, TikTok, Kuaishou, Huya, Douyu, Bilibili and more via their stream APIs | 11,314 | 🟢 | Python |
 | [TikTokDownload](https://github.com/Johnserf-Seed/TikTokDownload) | Douyin watermark-free batch downloader for user posts, likes and collections | 8,904 | 🟡 | Python |
-| [real-url](https://github.com/wbt5/real-url) | Extracts real stream URLs and danmaku from 58 Chinese live platforms (Douyu, Huya, Bilibili, Douyin) | 7,829 | 🟡 | Python |
-| [DouYin_Spider](https://github.com/cv-cat/DouYin_Spider) | Douyin reverse-engineered API client: posts, DMs and live-room listening | 3,760 | 🟢 | Python |
-| [video_spider](https://github.com/5ime/video_spider) | Watermark remover and parser for Douyin, Kuaishou, Weibo and many Chinese short-video apps | 3,003 | 🟢 | PHP |
-| [f2](https://github.com/Johnserf-Seed/f2) | F2: high-speed multi-platform downloader with Douyin/TikTok signature (X-Bogus, a_bogus) support | 2,762 | 🟢 | Python |
+| [real-url](https://github.com/wbt5/real-url) | Extracts real stream URLs and danmaku from 58 Chinese live platforms (Douyu, Huya, Bilibili, Douyin) | 7,828 | 🟡 | Python |
+| [DouYin_Spider](https://github.com/cv-cat/DouYin_Spider) | Douyin reverse-engineered API client: posts, DMs and live-room listening | 3,769 | 🟢 | Python |
+| [video_spider](https://github.com/5ime/video_spider) | Watermark remover and parser for Douyin, Kuaishou, Weibo and many Chinese short-video apps | 3,002 | 🟢 | PHP |
+| [f2](https://github.com/Johnserf-Seed/f2) | F2: high-speed multi-platform downloader with Douyin/TikTok signature (X-Bogus, a_bogus) support | 2,763 | 🟢 | Python |
 | [amemv-crawler](https://github.com/loadchange/amemv-crawler) | Downloads all videos from a given Douyin account | 2,677 | 🔴 | Python |
-| [DTV](https://github.com/chen-zeong/DTV) | Lightweight desktop client for Douyin, Bilibili, Douyu and Huya live streams | 2,085 | 🟢 | TypeScript |
-| [DouyinLiveWebFetcher](https://github.com/saermart/DouyinLiveWebFetcher) | Fetches Douyin live-room danmaku from the web protocol | 1,909 | 🟢 | Python |
-| [DouyinBarrageGrab](https://github.com/ape-byte/DouyinBarrageGrab) | Captures Douyin live danmaku WebSocket traffic through a system proxy | 1,717 | 🟢 | C# |
-| [douyin](https://github.com/erma0/douyin) | Douyin crawler for profiles, likes, music, topics and search results | 1,626 | 🟢 |  |
-| [DY-Data](https://github.com/VideoData/DY-Data) | Douyin search, comment, live and danmaku data API collection | 1,596 | 🔴 | JavaScript |
+| [DTV](https://github.com/chen-zeong/DTV) | Lightweight desktop client for Douyin, Bilibili, Douyu and Huya live streams | 2,087 | 🟢 | TypeScript |
+| [DouyinLiveWebFetcher](https://github.com/saermart/DouyinLiveWebFetcher) | Fetches Douyin live-room danmaku from the web protocol | 1,911 | 🟢 | Python |
+| [DouyinBarrageGrab](https://github.com/ape-byte/DouyinBarrageGrab) | Captures Douyin live danmaku WebSocket traffic through a system proxy | 1,719 | 🟢 | C# |
+| [douyin](https://github.com/erma0/douyin) | Douyin crawler for profiles, likes, music, topics and search results | 1,628 | 🟢 |  |
+| [DY-Data](https://github.com/VideoData/DY-Data) | Douyin search, comment, live and danmaku data API collection | 1,599 | 🔴 | JavaScript |
 | [Crawler](https://github.com/ShilongLee/Crawler) | Crawler API server for Douyin (a_bogus), Kuaishou, Bilibili, Xiaohongshu, Taobao, JD and Weibo | 1,494 | 🟢 | JavaScript |
 | [douyin (cnbattle)](https://github.com/cnbattle/douyin) | Douyin recommendation and search feed crawler driving the app over adb (Go) | 1,234 | 🟢 | Go |
-| [better-douyin](https://github.com/anYuJia/better-douyin) | Alternative Douyin desktop client with downloads, playback, likes and DMs via private API | 1,091 | 🟢 | TypeScript |
-| [DouyinLiveRecorder](https://github.com/LyzenX/DouyinLiveRecorder) | Monitors and records Douyin live streams and danmaku | 937 | 🟡 | Python |
-| [pure_live](https://github.com/liuchuancong/pure_live_TV) | Live stream app for Bilibili, Huya, Douyu, Kuaishou, Douyin and NetEase CC | 929 | 🟢 | Dart |
+| [better-douyin](https://github.com/anYuJia/better-douyin) | Alternative Douyin desktop client with downloads, playback, likes and DMs via private API | 1,101 | 🟢 | TypeScript |
+| [DouyinLiveRecorder](https://github.com/LyzenX/DouyinLiveRecorder) | Monitors and records Douyin live streams and danmaku | 938 | 🟡 | Python |
+| [pure_live](https://github.com/liuchuancong/pure_live_TV) | Live stream app for Bilibili, Huya, Douyu, Kuaishou, Douyin and NetEase CC | 930 | 🟢 | Dart |
 | [KS-Downloader](https://github.com/JoeanAmier/KS-Downloader) | Kuaishou video and image downloader using its web API | 911 | 🟢 | Python |
 | [dycast](https://github.com/skmcj/dycast) | Douyin live danmaku client that relays live-room messages | 867 | 🟢 | TypeScript |
-| [douyin-favorite-MyLike](https://github.com/Hannah2227/douyin-favorite-MyLike) | Windows app to organize, search and replay Douyin likes and favorites | 831 | 🟢 | TypeScript |
+| [douyin-favorite-MyLike](https://github.com/Hannah2227/douyin-favorite-MyLike) | Windows app to organize, search and replay Douyin likes and favorites | 838 | 🟢 | TypeScript |
 | [douyin-live](https://github.com/Sjj1024/douyin-live) | Douyin live stream tool for stream URLs and danmaku (Python) | 823 | 🟡 | Python |
 | [HuYaTv](https://github.com/jayjd/HuYaTv) | 聚合直播（FUSE）,支持虎牙/抖音/快手/哔哩哔哩/斗鱼/YY/网易CC/电视直播，支持手机/平板/电视/车机 | 814 | 🟢 |  |
-| [TikTok](https://github.com/SyntaxSparkk/TikTok) | Documentation of TikTok reverse engineering | 751 | 🟡 | Python |
-| [douyin_parse](https://github.com/DLWangSan/douyin_parse) | Douyin short video URL parser | 638 | 🟢 | Python |
+| [TikTok](https://github.com/SyntaxSparkk/TikTok) | Documentation of TikTok reverse engineering | 752 | 🟡 | Python |
+| [douyin_parse](https://github.com/DLWangSan/douyin_parse) | Douyin short video URL parser | 640 | 🟢 | Python |
 | [douyin-downloader (fly-studio)](https://github.com/fly-studio/douyin-downloader) | Downloads Douyin videos without watermark | 593 | 🗄️ | Java |
-| [douyinLive](https://github.com/jwwsjlm/douyinLive) | Douyin live danmaku capture | 568 | 🟢 | Go |
+| [douyinLive](https://github.com/jwwsjlm/douyinLive) | Douyin live danmaku capture | 570 | 🟢 | Go |
 | [douyin-downloader (lecepin)](https://github.com/lecepin/douyin-downloader) | Douyin video downloader for single posts or whole accounts | 565 | 🔴 | Rust |
 | [X-Bogus](https://github.com/B1gM8c/X-Bogus) | Douyin X-Bogus signature generation service | 554 | 🔴 | JavaScript |
 | [douyin stream key tool](https://github.com/wwengg/douyin) | Gets Douyin live companion stream keys and danmaku via WebSocket | 527 | 🔴 | Go |
@@ -291,25 +291,25 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [Douyin_spider](https://github.com/AmazingUU/Douyin_spider) | Douyin crawler | 485 | 🔴 | Python |
 | [douyin_downloader (renyijiu)](https://github.com/renyijiu/douyin_downloader) | Downloads all Douyin videos and favorites of a user | 481 | 🗄️ | Python |
 | [BarrageGrab (wushuaihua520)](https://github.com/wushuaihua520/BarrageGrab) | Direct WebSocket danmaku capture for Douyin, Kuaishou and Bilibili live | 432 | 🟢 | C# |
-| [dYm](https://github.com/Everless321/dYm) | Douyin video downloader and AI analysis manager | 414 | 🟢 | TypeScript |
+| [dYm](https://github.com/Everless321/dYm) | Douyin video downloader and AI analysis manager | 416 | 🟢 | TypeScript |
 | [douyinVd](https://github.com/pwh-pwh/douyinVd) | Deno-based Douyin video and image downloader deployable to Cloudflare Workers or Vercel | 378 | 🟢 | TypeScript |
-| [tiktok-api](https://github.com/armxe/tiktok-api) | Overview of TikTok anti-bot values (X-Argus, X-Bogus) and their encryption algorithms | 368 | 🟢 | Python |
+| [tiktok-api](https://github.com/armxe/tiktok-api) | Overview of TikTok anti-bot values (X-Argus, X-Bogus) and their encryption algorithms | 369 | 🟢 | Python |
 | [douyinhelper](https://github.com/kun775/douyinhelper) | Douyin batch download helper | 367 | 🔴 | Python |
-| [douyin-chat-export](https://github.com/TeamBreakerr/douyin-chat-export) | Exports full Douyin web DM chat history to a local viewer | 359 | 🟢 | Python |
+| [douyin-chat-export](https://github.com/TeamBreakerr/douyin-chat-export) | Exports full Douyin web DM chat history to a local viewer | 360 | 🟢 | Python |
 | [TikTok-Scheme](https://github.com/Oct1a/TikTok-Scheme) | Collection of Douyin, Douyin Lite and TikTok app URL schemes | 336 | 🔴 |  |
 | [douyin-rtmp](https://github.com/heplex/douyin-rtmp) | GUI tool that gets Douyin live RTMP push URLs | 334 | 🟢 | Python |
 | [Tiktok_Signature](https://github.com/5ime/Tiktok_Signature) | Generates Douyin X-Bogus, msToken and ttwid values | 319 | 🔴 | JavaScript |
 | [DySpider](https://github.com/zhonghangAlex/DySpider) | Douyin live danmaku crawler using WebSocket, protobuf and JS reverse engineering | 312 | 🟡 | Python |
 | [Douyin_Spider (cvv-cat)](https://github.com/cvv-cat/Douyin_Spider) | Reverse-engineered Douyin API crawler with live room monitoring | 291 | 🟢 | JavaScript |
+| [douyin-api-1](https://github.com/jackspeng/douyin-api-1) | Douyin data, live and video API wrappers | 240 | 🔴 |  |
 | [douyin-sign](https://github.com/HackAppSign/douyin-sign) | Douyin as/cp/mas request signing algorithms and API protocol | 240 | 🔴 | Python |
-| [douyin-api-1](https://github.com/jackspeng/douyin-api-1) | Douyin data, live and video API wrappers | 239 | 🔴 |  |
 | [DouyinComments](https://github.com/alphaply/DouyinComments) | Fetches Douyin comments and replies | 221 | 🟡 | Python |
 | [douyin_downloader (HeLiangHIT)](https://github.com/HeLiangHIT/douyin_downloader) | Batch downloads liked and uploaded Douyin videos | 190 | 🔴 | Python |
 | [tiktok-reverse-engineering](https://github.com/notemrovsky/tiktok-reverse-engineering) | Reverse engineering of the TikTok JavaScript VM: opcodes, string deobfuscation, disassembly | 179 | 🟢 | JavaScript |
-| [ReaCut](https://github.com/Xiangyu-CAS/ReaCut) | Independent video editor built from REA-assisted study of Jianying/CapCut behavior | 175 | 🟢 | TypeScript |
+| [ReaCut](https://github.com/Xiangyu-CAS/ReaCut) | Independent video editor built from REA-assisted study of Jianying/CapCut behavior | 176 | 🟢 | TypeScript |
 | [douyin_spider (raindrop-hb)](https://github.com/raindrop-hb/douyin_spider) | Douyin crawler | 168 | 🟡 | Python |
 | [douyin-live-go](https://github.com/XiaoMiku01/douyin-live-go) | Douyin web live danmaku crawler in Go | 153 | 🔴 | Go |
-| [KuaiShou-Spider](https://github.com/cv-cat/KuaiShou-Spider) | Kuaishou reverse engineering: full API and live-room listener | 87 | 🟢 | Python |
+| [KuaiShou-Spider](https://github.com/cv-cat/KuaiShou-Spider) | Kuaishou reverse engineering: full API and live-room listener | 88 | 🟢 | Python |
 | [douyin_sign](https://github.com/ylcangel/douyin_sign) | Implementations of Douyin web a_bogus, X-Bogus and msToken algorithms | 83 | 🟢 | JavaScript |
 | [acfunsdk](https://github.com/dolacmeo/acfunsdk) | Unofficial Python SDK for the AcFun video site | 14 | 🟢 | Python |
 
@@ -317,24 +317,24 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [Grasscutter](https://github.com/Grasscutters/Grasscutter) | Server reimplementation for Genshin Impact | 16,811 | 🟢 | Java |
+| [Grasscutter](https://github.com/Grasscutters/Grasscutter) | Server reimplementation for Genshin Impact | 16,808 | 🟢 | Java |
 | [Starward](https://github.com/Scighost/Starward) | Third-party game launcher for miHoYo games | 4,610 | 🟢 | C# |
-| [genshin-wish-export](https://github.com/biuuu/genshin-wish-export) | Exports Genshin Impact wish history from game logs and APIs | 3,824 | 🟢 | JavaScript |
-| [AssetStudioMod](https://github.com/aelurum/AssetStudioMod) | Modified AssetStudio for exploring and extracting Unity game assets | 2,227 | 🟢 | C# |
+| [genshin-wish-export](https://github.com/biuuu/genshin-wish-export) | Exports Genshin Impact wish history from game logs and APIs | 3,825 | 🟢 | JavaScript |
+| [AssetStudioMod](https://github.com/aelurum/AssetStudioMod) | Modified AssetStudio for exploring and extracting Unity game assets | 2,229 | 🟢 | C# |
 | [ArknightsGameData](https://github.com/Kengxxiao/ArknightsGameData) | Arknights game data extracted from the client | 1,918 | 🟢 | Lua |
 | [AssetStudio](https://github.com/zhangjiequan/AssetStudio) | Maintained continuation of Perfare's AssetStudio Unity asset extractor | 1,861 | 🟡 | C# |
 | [UnityPy](https://github.com/K0lb3/UnityPy) | Python module to extract, unpack and edit Unity assets | 1,558 | 🟢 | Python |
-| [MihoyoBBSTools](https://github.com/Womsxd/MihoyoBBSTools) | miHoYo BBS (Miyoushe) automation scripts using its private APIs | 1,396 | 🟢 | Python |
+| [MihoyoBBSTools](https://github.com/Womsxd/MihoyoBBSTools) | miHoYo BBS (Miyoushe) automation scripts using its private APIs | 1,397 | 🟢 | Python |
 | [GenshinUID](https://github.com/KimigaiiWuyi/GenshinUID) | Multi-platform chat bot plugin that queries Genshin Impact account data via miHoYo APIs | 875 | 🟢 | Python |
 | [genshin-gacha-export](https://github.com/sunfkny/genshin-gacha-export) | Genshin Impact gacha record exporter | 870 | 🟡 | Python |
 | [Ark-Unpacker](https://github.com/isHarryh/Ark-Unpacker) | Batch unpacker for Arknights asset bundles | 728 | 🟢 | Python |
-| [HoYo.Gacha](https://github.com/lgou2w/HoYo.Gacha) | Unofficial tool that fetches and analyzes miHoYo gacha records (Genshin, Star Rail, ZZZ) | 568 | 🟢 | TypeScript |
+| [HoYo.Gacha](https://github.com/lgou2w/HoYo.Gacha) | Unofficial tool that fetches and analyzes miHoYo gacha records (Genshin, Star Rail, ZZZ) | 570 | 🟢 | TypeScript |
 | [genshinhelper2](https://github.com/y1ndan/genshinhelper2) | Python library for miHoYo BBS and HoYoLAB check-ins and data | 533 | 🔴 | Python |
-| [hoyolab-auto-sign](https://github.com/canaria3406/hoyolab-auto-sign) | Script that collects HoYoLAB daily check-in rewards | 522 | 🟡 | JavaScript |
+| [hoyolab-auto-sign](https://github.com/canaria3406/hoyolab-auto-sign) | Script that collects HoYoLAB daily check-in rewards | 521 | 🟡 | JavaScript |
 | [genshin.py](https://github.com/seriaati/genshin.py) | Async API wrapper for the HoYoLAB and Miyoushe APIs | 486 | 🟢 | Python |
 | [mihoyo-api-collect](https://github.com/UIGF-org/mihoyo-api-collect) | Collection of APIs used by miHoYo games and apps | 483 | 🗄️ |  |
-| [Shittim-Server](https://github.com/Neoexm/Shittim-Server) | Private server reimplementation for Blue Archive (Steam) | 451 | 🟢 | C# |
-| [Ark-Studio](https://github.com/isHarryh/Ark-Studio) | Integrated Arknights asset management and extraction platform | 248 | 🟢 | Python |
+| [Shittim-Server](https://github.com/Neoexm/Shittim-Server) | Private server reimplementation for Blue Archive (Steam) | 453 | 🟢 | C# |
+| [Ark-Studio](https://github.com/isHarryh/Ark-Studio) | Integrated Arknights asset management and extraction platform | 249 | 🟢 | Python |
 | [blue-archive-viewer](https://github.com/respectZ/blue-archive-viewer) | Blue Archive resource viewer | 204 | 🟢 | Rust |
 | [MiHOYO-MiXED-Launcher](https://github.com/HoraceHuang-ui/MiHOYO-MiXED-Launcher) | Unified launcher for Genshin, Star Rail, Honkai 3rd and ZZZ | 203 | 🟡 | Vue |
 | [BA-AD](https://github.com/Deathemonic/BA-AD) | Tool and library that downloads the latest Blue Archive assets | 196 | 🟢 | Rust |
@@ -353,44 +353,44 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [pixez-flutter](https://github.com/Notsfsssf/pixez-flutter) | Third-party Pixiv Flutter client using the Pixiv app API | 13,504 | 🟢 | Dart |
-| [Pixiv-Shaft](https://github.com/CeuiLiSA/Pixiv-Shaft) | Third-party Pixiv Android client | 8,463 | 🟢 | Kotlin |
-| [Bangumi](https://github.com/czy0729/Bangumi) | Unofficial bgm.tv (Bangumi) anime tracking client for Android and iOS, built with React Native | 6,289 | 🟢 | TypeScript |
-| [PixivBatchDownloader](https://github.com/xuejianxianzun/PixivBatchDownloader) | Browser extension for batch downloading Pixiv artworks and novels | 5,845 | 🟢 | TypeScript |
-| [Pixeval](https://github.com/Pixeval/Pixeval) | Third-party Pixiv desktop client for Windows | 3,211 | 🟢 | C# |
+| [pixez-flutter](https://github.com/Notsfsssf/pixez-flutter) | Third-party Pixiv Flutter client using the Pixiv app API | 13,515 | 🟢 | Dart |
+| [Pixiv-Shaft](https://github.com/CeuiLiSA/Pixiv-Shaft) | Third-party Pixiv Android client | 8,472 | 🟢 | Kotlin |
+| [Bangumi](https://github.com/czy0729/Bangumi) | Unofficial bgm.tv (Bangumi) anime tracking client for Android and iOS, built with React Native | 6,292 | 🟢 | TypeScript |
+| [PixivBatchDownloader](https://github.com/xuejianxianzun/PixivBatchDownloader) | Browser extension for batch downloading Pixiv artworks and novels | 5,850 | 🟢 | TypeScript |
+| [Pixeval](https://github.com/Pixeval/Pixeval) | Third-party Pixiv desktop client for Windows | 3,210 | 🟢 | C# |
 | [PixivUtil2](https://github.com/Nandaka/PixivUtil2) | Downloader for Pixiv, Fanbox and related sites | 2,702 | 🟢 | Python |
 | [Pix-EzViewer](https://github.com/Notsfsssf/Pix-EzViewer) | Third-party Pixiv Android client | 2,650 | 🔴 | Java |
-| [pixiv-toolkit](https://github.com/leoding86/webextension-pixiv-toolkit) | Browser extension for downloading Pixiv illustrations, ugoira and novels | 1,790 | 🟡 | JavaScript |
+| [pixiv-toolkit](https://github.com/leoding86/webextension-pixiv-toolkit) | Browser extension for downloading Pixiv illustrations, ugoira and novels | 1,792 | 🟡 | JavaScript |
 | [PixivBiu](https://github.com/txperl/PixivBiu) | A Pixiv client. Easy to search, browse, and download artworks. | 1,500 | 🟢 | Go |
 | [Pix-EzViewer](https://github.com/ultranity/Pix-EzViewer) | 一个支持免代理直连+多种额外特性功能优化的第三方 Pixiv android 客户端 \| A third-party Pixiv Android client with modern design and many other enh... | 1,313 | 🟢 | Kotlin |
 | [PixivUserBatchDownload](https://github.com/Mapaler/PixivUserBatchDownload) | Userscript plus aria2 batch downloader for Pixiv artists | 1,204 | 🟡 | JavaScript |
-| [PixivFanboxDownloader](https://github.com/xuejianxianzun/PixivFanboxDownloader) | Browser extension for batch downloading Pixiv Fanbox files | 1,135 | 🟢 | TypeScript |
+| [PixivFanboxDownloader](https://github.com/xuejianxianzun/PixivFanboxDownloader) | Browser extension for batch downloading Pixiv Fanbox files | 1,137 | 🟢 | TypeScript |
 | [Pxer](https://github.com/pea3nut/Pxer) | Pixiv crawler and batch downloader in the browser | 1,009 | 🟡 | JavaScript |
 | [PxView](https://github.com/alphasp/pxview) | Unofficial Pixiv client for Android and iOS, built with React Native | 840 | 🟡 | JavaScript |
 | [KiwiTalk](https://github.com/KiwiTalk/KiwiTalk) | Unofficial cross-platform KakaoTalk client (TypeScript and Rust) | 764 | 🟢 | Rust |
 | [pixiv-viewer-app](https://github.com/asadahimeka/pixiv-viewer-app) | Third-party Pixiv app for browsing illustrations without login | 675 | 🟢 | JavaScript |
 | [KakaoTalkAdBlock](https://github.com/blurfx/KakaoTalkAdBlock) | Ad blocker patch for the KakaoTalk Windows desktop client | 647 | 🟢 | Go |
 | [pixivfs-uwp](https://github.com/sovetskyfish/pixivfs-uwp) | Pixiv client for Windows UWP | 464 | 🗄️ | C# |
-| [pansy](https://github.com/niuhuan/pansy) | Pixiv illustration client built with Flutter and Rust | 454 | 🟢 | Dart |
+| [pansy](https://github.com/niuhuan/pansy) | Pixiv illustration client built with Flutter and Rust | 453 | 🟢 | Dart |
 | [PixivDeck](https://github.com/akameco/PixivDeck) | TweetDeck-style desktop Pixiv client | 449 | 🔴 | JavaScript |
 | [pixiv-viewer](https://github.com/journey-ad/pixiv-viewer) | Pixiv browsing web app | 360 | 🟡 | Vue |
 | [py-hanspell](https://github.com/ssut/py-hanspell) | Python Korean spell checker using Naver's spell check web service | 359 | 🟡 | Python |
 | [XZPixivDownloader](https://github.com/xuejianxianzun/XZPixivDownloader) | Feature-rich Pixiv batch downloader browser extension | 333 | 🗄️ | JavaScript |
 | [nndownload](https://github.com/AlexAplin/nndownload) | Downloads and processes links from Niconico (nicovideo.jp) | 320 | 🟢 | Python |
-| [pixes](https://github.com/pixes-app/pixes) | Unofficial pixiv app | 320 | 🟢 | Dart |
-| [pixiv-omina](https://github.com/leoding86/pixiv-omina) | Desktop downloader for Pixiv artworks and comics | 312 | 🔴 | JavaScript |
-| [PiPixiv](https://github.com/darriousliu/PiPixiv) | 一个使用Compose Multiplatform开发的第三方Pixiv客户端，支持国内直连 | 300 | 🟢 | Kotlin |
-| [kmsg](https://github.com/channprj/kmsg) | Unofficial KakaoTalk CLI and MCP server for macOS | 291 | 🟢 | Swift |
+| [pixes](https://github.com/pixes-app/pixes) | Unofficial pixiv app | 319 | 🟢 | Dart |
+| [pixiv-omina](https://github.com/leoding86/pixiv-omina) | Desktop downloader for Pixiv artworks and comics | 313 | 🔴 | JavaScript |
+| [PiPixiv](https://github.com/darriousliu/PiPixiv) | 一个使用Compose Multiplatform开发的第三方Pixiv客户端，支持国内直连 | 299 | 🟢 | Kotlin |
+| [kmsg](https://github.com/channprj/kmsg) | Unofficial KakaoTalk CLI and MCP server for macOS | 292 | 🟢 | Swift |
 | [PixivNow](https://github.com/FreeNowOrg/PixivNow) | Serverless Pixiv backend proxy and frontend | 286 | 🟢 | Vue |
 | [Pixiv-MultiPlatform](https://github.com/kagg886/Pixiv-MultiPlatform-Legacy) | Cross-platform third-party Pixiv client | 273 | 🟡 | Kotlin |
-| [fanbox-dl](https://github.com/hareku/fanbox-dl) | Pixiv Fanbox downloader | 271 | 🟢 | Go |
+| [fanbox-dl](https://github.com/hareku/fanbox-dl) | Pixiv Fanbox downloader | 272 | 🟢 | Go |
 | [line-py](https://github.com/fadhiilrachman/line-py) | Python library for LINE Messenger's private API | 265 | 🔴 | Python |
 | [TVerRec](https://github.com/dongaba/TVerRec) | Download tool for saving TVer programs | 247 | 🟢 | PowerShell |
 | [radigo](https://github.com/yyoshiki41/radigo) | Recorder for radiko Japanese internet radio | 226 | 🟢 | Go |
 | [pixiv-app-api](https://github.com/akameco/pixiv-app-api) | Promise-based client for the Pixiv app API | 225 | 🔴 | TypeScript |
-| [N2H4](https://github.com/forkonlp/N2H4) | R package for scraping Naver News articles and comments | 219 | 🟢 | R |
+| [N2H4](https://github.com/forkonlp/N2H4) | R package for scraping Naver News articles and comments | 218 | 🟢 | R |
 | [chzzk](https://github.com/kimcore/chzzk) | Unofficial API library for Naver's Chzzk live streaming service | 211 | 🟡 | TypeScript |
-| [pixiv-artvier](https://github.com/kerrinz/pixiv-artvier) | Third-party Pixiv app | 206 | 🟢 | Dart |
+| [pixiv-artvier](https://github.com/kerrinz/pixiv-artvier) | Third-party Pixiv app | 205 | 🟢 | Dart |
 | [revanced-patches](https://github.com/AmpleReVanced/revanced-patches) | Patches for KakaoTalk and DCInside Android apps | 204 | 🟢 | Kotlin |
 | [get-pixivpy-token](https://github.com/eggplants/get-pixivpy-token) | Gets a Pixiv OAuth refresh token for the pixivpy app API | 199 | 🟢 | Python |
 | [xeit](https://github.com/tomyun/xeit) | Opens Korean encrypted secure emails without ActiveX | 199 | 🔴 | HTML |
@@ -412,7 +412,7 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [LINE-instant-messenger-protocol](https://github.com/ruyaoyao/LINE-instant-messenger-protocol) | It is work of Matti Virkkunen, link to http://altrepo.eu/git/line-protocol.git for latest update. | 114 | 🔴 | Thrift |
 | [pixivcat-backend](https://github.com/pixiv-cat/pixivcat-backend) | Backend of the Pixiv.cat image proxy | 105 | 🟢 | JavaScript |
 | [FANBOX Viewer](https://github.com/matsumo0922/PixiView-KMP) | Unofficial Android and iOS client for pixivFANBOX | 102 | 🟢 | Kotlin |
-| [canrevan](https://github.com/affjljoo3581/canrevan) | Library for bulk collecting Naver News articles | 96 | 🔴 | Python |
+| [canrevan](https://github.com/affjljoo3581/canrevan) | Library for bulk collecting Naver News articles | 95 | 🔴 | Python |
 | [mercari-python-api](https://github.com/philipperemy/mercari-python-api) | Python API for the Mercari marketplace | 94 | 🗄️ | Python |
 | [NCOverlay](https://github.com/Midra429/NCOverlay) | Browser extension that overlays Niconico comments on other streaming services | 93 | 🟢 | TypeScript |
 | [linepy-modified](https://github.com/crash-override404/linepy-modified) | Python library for LINE's unofficial messaging API | 90 | 🔴 | Python |
@@ -422,13 +422,13 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [kakao-auto](https://github.com/AidanKR/kakao-auto) | Collects and archives KakaoTalk Windows chats into SQLite by cycling rooms | 61 | 🟢 | Python |
 | [LINE-Source](https://github.com/BroNils/LINE-Source) | Extracted and readable LINE client-side Thrift protocol definitions | 58 | 🔴 | Thrift |
 | [obs-rtmp-nicolive](https://github.com/raccy/obs-rtmp-nicolive) | OBS Studio plugin for streaming to Niconico Live | 57 | 🔴 | C |
-| [dcinside-python3-api](https://github.com/eunchuldev/dcinside-python3-api) | Unofficial Python API for the DCInside Korean forum | 56 | 🟡 | Python |
+| [dcinside-python3-api](https://github.com/eunchuldev/dcinside-python3-api) | Unofficial Python API for the DCInside Korean forum | 55 | 🟡 | Python |
 | [materixiv](https://github.com/onlymash/materixiv) | Material Design Pixiv app | 55 | 🔴 | Kotlin |
 | [pixiv-ajax-api-docs](https://github.com/daydreamer-json/pixiv-ajax-api-docs) | Documentation of the Pixiv web Ajax API | 52 | 🟡 | HTML |
-| [line-cli](https://github.com/kongesque/line-cli) | Unofficial LINE CLI for personal accounts: send messages, share files, automate with JSON | 51 | 🟢 | Go |
+| [line-cli](https://github.com/kongesque/line-cli) | Unofficial LINE CLI for personal accounts: send messages, share files, automate with JSON | 50 | 🟢 | Go |
 | [line-protocol](https://github.com/fadhiilrachman/line-protocol) | Documentation of LINE's private Thrift messaging protocol | 49 | 🔴 | Thrift |
 | [Hanairo](https://github.com/youshen2/Hanairo) | 一款使用 SwiftUI 构建的，为 iOS 原生开发的第三方 Pixiv 客户端 | 47 | 🟢 | Swift |
-| [soop](https://github.com/reindeer002/soop) | Unofficial API library for the SOOP (AfreecaTV) live streaming platform | 37 | 🟢 | TypeScript |
+| [soop](https://github.com/reindeer002/soop) | Unofficial API library for the SOOP (AfreecaTV) live streaming platform | 36 | 🟢 | TypeScript |
 | [LineApiGo](https://github.com/sakura-rip/LineApiGo) | Unofficial LINE API in Go | 26 | 🔴 | Go |
 | [pixivts](https://github.com/book000/pixivts) | Unofficial TypeScript library for the pixiv app API | 19 | 🟢 | TypeScript |
 | [jsline-api](https://github.com/CYBAI/jsline-api) | Unofficial Naver LINE API for JavaScript (deprecated) | 14 | 🗄️ | JavaScript |
@@ -444,37 +444,37 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | LX Music: desktop music player aggregating Chinese music platform sources | 55,804 | 🟢 | TypeScript |
-| [YesPlayMusic](https://github.com/qier222/YesPlayMusic) | Third-party NetEase Cloud Music desktop player built on the unofficial API | 33,804 | 🟢 | C |
-| [AlgerMusicPlayer](https://github.com/algerkong/AlgerMusicPlayer) | Third-party desktop music player built on the NetEase Cloud Music API | 17,987 | 🟢 | TypeScript |
-| [listen1_chrome_extension](https://github.com/listen1/listen1_chrome_extension) | Browser extension that plays music from NetEase, QQ Music, Kugou, Kuwo, Bilibili and Migu | 12,123 | 🟡 | JavaScript |
-| [musicbox](https://github.com/darknessomi/musicbox) | Command-line client for NetEase Cloud Music | 9,873 | 🟢 | Python |
-| [ieaseMusic](https://github.com/trazyn/ieaseMusic) | Third-party desktop client for NetEase Cloud Music (Electron) | 8,728 | 🗄️ | JavaScript |
+| [lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | LX Music: desktop music player aggregating Chinese music platform sources | 55,852 | 🟢 | TypeScript |
+| [YesPlayMusic](https://github.com/qier222/YesPlayMusic) | Third-party NetEase Cloud Music desktop player built on the unofficial API | 33,819 | 🟢 | C |
+| [AlgerMusicPlayer](https://github.com/algerkong/AlgerMusicPlayer) | Third-party desktop music player built on the NetEase Cloud Music API | 18,026 | 🟢 | TypeScript |
+| [listen1_chrome_extension](https://github.com/listen1/listen1_chrome_extension) | Browser extension that plays music from NetEase, QQ Music, Kugou, Kuwo, Bilibili and Migu | 12,122 | 🟡 | JavaScript |
+| [musicbox](https://github.com/darknessomi/musicbox) | Command-line client for NetEase Cloud Music | 9,870 | 🟢 | Python |
+| [ieaseMusic](https://github.com/trazyn/ieaseMusic) | Third-party desktop client for NetEase Cloud Music (Electron) | 8,727 | 🗄️ | JavaScript |
 | [server](https://github.com/UnblockNeteaseMusic/server) | Refactored UnblockNeteaseMusic proxy that replaces unavailable NetEase songs with other sources | 7,874 | 🟢 | JavaScript |
-| [SPlayer](https://github.com/SPlayer-Dev/SPlayer) | 🎵 A cross-platform music player with Jellyfin / Navidrome / Emby media server support, word-by-word lyrics, desktop &... | 7,353 | 🗄️ | TypeScript |
-| [MoeKoeMusic](https://github.com/MoeKoeMusic/MoeKoeMusic) | 一款开源简洁高颜值的酷狗第三方客户端 An open-source, concise, and aesthetically pleasing third-party client for KuGou that supports Win... | 7,319 | 🟢 | Vue |
-| [musicdl](https://github.com/CharlesPikachu/musicdl) | Python music downloader for dozens of Chinese music and audio platforms | 7,201 | 🟢 | Python |
-| [163MusicLyrics](https://github.com/jitwxs/163MusicLyrics) | Tool that fetches and converts lyrics from NetEase Cloud Music and QQ Music | 4,255 | 🟢 | C# |
-| [EchoMusic](https://github.com/hoowhoami/EchoMusic) | 🎉 一个简约的第三方酷狗概念版音乐播放器 | 4,063 | 🟢 | TypeScript |
-| [go-musicfox](https://github.com/go-musicfox/go-musicfox) | Terminal client for NetEase Cloud Music written in Go | 2,666 | 🟢 | Go |
-| [GoMusic](https://github.com/Bistutu/GoMusic) | Migrates NetEase, Qishui and QQ Music playlists to Apple Music, YouTube Music or Spotify | 2,568 | 🟢 | Go |
+| [SPlayer](https://github.com/SPlayer-Dev/SPlayer) | 🎵 A cross-platform music player with Jellyfin / Navidrome / Emby media server support, word-by-word lyrics, desktop &... | 7,355 | 🗄️ | TypeScript |
+| [MoeKoeMusic](https://github.com/MoeKoeMusic/MoeKoeMusic) | 一款开源简洁高颜值的酷狗第三方客户端 An open-source, concise, and aesthetically pleasing third-party client for KuGou that supports Win... | 7,328 | 🟢 | Vue |
+| [musicdl](https://github.com/CharlesPikachu/musicdl) | Python music downloader for dozens of Chinese music and audio platforms | 7,231 | 🟢 | Python |
+| [163MusicLyrics](https://github.com/jitwxs/163MusicLyrics) | Tool that fetches and converts lyrics from NetEase Cloud Music and QQ Music | 4,260 | 🟢 | C# |
+| [EchoMusic](https://github.com/hoowhoami/EchoMusic) | 🎉 一个简约的第三方酷狗概念版音乐播放器 | 4,069 | 🟢 | TypeScript |
+| [go-musicfox](https://github.com/go-musicfox/go-musicfox) | Terminal client for NetEase Cloud Music written in Go | 2,669 | 🟢 | Go |
+| [GoMusic](https://github.com/Bistutu/GoMusic) | Migrates NetEase, Qishui and QQ Music playlists to Apple Music, YouTube Music or Spotify | 2,567 | 🟢 | Go |
 | [MusicDownload](https://github.com/QiuChenlyOpenSource/MusicDownload) | Song downloader for Chinese music platforms (archived) | 2,437 | 🗄️ |  |
 | [netease-cloud-music-gtk](https://github.com/gmg137/netease-cloud-music-gtk) | Linux NetEase Cloud Music player written in Rust and GTK | 2,419 | 🟢 | Rust |
-| [api-enhanced](https://github.com/NeteaseCloudMusicApiEnhanced/api-enhanced) | Enhanced fork of the NetEase Cloud Music Node.js API | 2,321 | 🟢 | JavaScript |
+| [api-enhanced](https://github.com/NeteaseCloudMusicApiEnhanced/api-enhanced) | Enhanced fork of the NetEase Cloud Music Node.js API | 2,326 | 🟢 | JavaScript |
 | [Meting](https://github.com/metowolf/Meting) | Music API framework for NetEase, QQ Music, Kugou, Kuwo and Baidu | 2,228 | 🟢 | JavaScript |
 | [netease-cloud](https://github.com/ZainCheung/netease-cloud) | Automated NetEase Cloud Music daily check-in and play-count tasks | 1,785 | 🟡 | Python |
-| [VutronMusic](https://github.com/stark81/VutronMusic) | Third-party NetEase Cloud Music desktop player with plugin support for other sources | 1,662 | 🟢 | Vue |
-| [md3Music](https://github.com/zzyoxml/md3Music) | Third-party Kugou Concept music player (Flutter and Rust) | 1,604 | 🟢 | Dart |
+| [VutronMusic](https://github.com/stark81/VutronMusic) | Third-party NetEase Cloud Music desktop player with plugin support for other sources | 1,661 | 🟢 | Vue |
+| [md3Music](https://github.com/zzyoxml/md3Music) | Third-party Kugou Concept music player (Flutter and Rust) | 1,612 | 🟢 | Dart |
 | [bujuan](https://github.com/2697a/bujuan) | Third-party NetEase Cloud Music player for mobile and desktop (Flutter) | 1,555 | 🟢 | Dart |
-| [DsoMusic](https://github.com/Moriafly/DsoMusic) | Android music player using NetEase, QQ Music, Kuwo and Bilibili as sources | 1,464 | 🗄️ | Kotlin |
-| [HyPlayer](https://github.com/HyPlayer/HyPlayer) | Third-party NetEase Cloud Music player for Windows (UWP) | 1,450 | 🟢 | C# |
+| [DsoMusic](https://github.com/Moriafly/DsoMusic) | Android music player using NetEase, QQ Music, Kuwo and Bilibili as sources | 1,463 | 🗄️ | Kotlin |
+| [HyPlayer](https://github.com/HyPlayer/HyPlayer) | Third-party NetEase Cloud Music player for Windows (UWP) | 1,453 | 🟢 | C# |
 | [MusicBox (HuberTRoy)](https://github.com/HuberTRoy/MusicBox) | Cross-platform player for NetEase, Xiami and QQ Music streams | 1,345 | 🔴 | Python |
 | [qq-music-api](https://github.com/Rain120/qq-music-api) | QQ Music API implemented with Koa2 | 1,144 | 🟢 | TypeScript |
-| [KuGouMusicApi](https://github.com/MakcRe/KuGouMusicApi) | Kugou Music Node.js API service | 1,121 | 🟢 | JavaScript |
+| [KuGouMusicApi](https://github.com/MakcRe/KuGouMusicApi) | Kugou Music Node.js API service | 1,123 | 🟢 | JavaScript |
 | [KugouMusic.NET](https://github.com/Linsxyx/KugouMusic.NET) | Cross-platform Kugou Music client built on .NET and Avalonia | 1,004 | 🟢 | C# |
 | [NetEase-MusicBox](https://github.com/bluetomlee/NetEase-MusicBox) | Command-line NetEase Cloud Music client | 824 | 🔴 | Python |
-| [MyGo CloudMusic](https://github.com/egoist/mygo-cloudmusic) | Native third-party NetEase Cloud Music client | 814 | 🗄️ |  |
-| [kgka_Music_hl](https://github.com/umr-xiaomai/kgka_Music_hl) | Flutter Kugou Music client | 784 | 🟢 | Dart |
+| [MyGo CloudMusic](https://github.com/egoist/mygo-cloudmusic) | Native third-party NetEase Cloud Music client | 813 | 🗄️ |  |
+| [kgka_Music_hl](https://github.com/umr-xiaomai/kgka_Music_hl) | Flutter Kugou Music client | 785 | 🟢 | Dart |
 | [Netease-to-Youtube-or-Spotify](https://github.com/yueyericardo/Netease-to-Youtube-or-Spotify) | Transfers NetEase Cloud Music playlists to Apple Music, YouTube or Spotify | 756 | 🟡 | JavaScript |
 | [QtUnblockNeteaseMusic](https://github.com/FrzMtrsprt/QtUnblockNeteaseMusic) | Qt desktop client for UnblockNeteaseMusic | 709 | 🟡 | C++ |
 | [music (Sherlockouo)](https://github.com/Sherlockouo/music) | Third-party NetEase Cloud Music desktop player based on YesPlayMusic | 700 | 🟢 | TypeScript |
@@ -482,11 +482,11 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [cloud-uploader](https://github.com/lulu-ls/cloud-uploader) | macOS uploader for the NetEase Cloud Music cloud drive | 637 | 🟡 | JavaScript |
 | [netmusic-node](https://github.com/sqaiyan/netmusic-node) | Node.js NetEase Cloud Music API | 583 | 🔴 | JavaScript |
 | [spider163](https://github.com/chengyumeng/spider163) | Crawler for NetEase Cloud Music hot comments | 575 | 🔴 | Python |
-| [Melodia](https://github.com/rinchao0721/Melodia) | Lightweight third-party NetEase Cloud Music client with a Spotify-like UI | 551 | 🟢 | Kotlin |
+| [Melodia](https://github.com/rinchao0721/Melodia) | Lightweight third-party NetEase Cloud Music client with a Spotify-like UI | 558 | 🟢 | Kotlin |
 | [QQMusicApi](https://github.com/L-1124/QQMusicApi) | Python QQ Music API wrapper | 546 | 🟢 | Python |
 | [UnblockNeteaseMusic](https://github.com/cnsilvan/UnblockNeteaseMusic) | Go implementation of UnblockNeteaseMusic | 516 | 🟡 | Go |
-| [Meting-Fixed](https://github.com/ELDment/meting) | Music API framework for NetEase, QQ Music, Kugou and Kuwo | 483 | 🟢 | PHP |
-| [MeloX](https://github.com/youshen2/MeloX) | 专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 / MacOS 26.6 版 Apple Music 的 UI 并提供特色功能。 / A native th... | 481 | 🟢 | Swift |
+| [MeloX](https://github.com/youshen2/MeloX) | 专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 / MacOS 26.6 版 Apple Music 的 UI 并提供特色功能。 / A native th... | 499 | 🟢 | Swift |
+| [Meting-Fixed](https://github.com/ELDment/meting) | Music API framework for NetEase, QQ Music, Kugou and Kuwo | 482 | 🟢 | PHP |
 | [electron-netease-cloud-music](https://github.com/Rocket1184/electron-netease-cloud-music) | Unofficial Electron desktop client for NetEase Cloud Music | 476 | 🟡 | Vue |
 | [LocalMusicHelper](https://github.com/Winnie0408/LocalMusicHelper) | Converts NetEase and QQ Music playlists for local music servers | 429 | 🟢 | Kotlin |
 | [netease-cloud-music](https://github.com/chaunsin/netease-cloud-music) | Golang NetEase Cloud Music API client and CLI | 427 | 🟢 | Go |
@@ -512,49 +512,49 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [netease-music-cloud-uploader](https://github.com/ovnrain/netease-music-cloud-uploader) | Uploads songs to the NetEase Cloud Music cloud drive from macOS | 240 | 🗄️ | TypeScript |
 | [TS3AudioBot NetEase plugin](https://github.com/ZHANGTIANYAO1/TS3AudioBot-NetEaseCloudmusic-plugin) | TS3AudioBot plugin that plays NetEase Cloud Music in TeamSpeak | 234 | 🗄️ | C# |
 | [LrcHelper](https://github.com/ludoux/LrcHelper) | Downloads translated lyrics from NetEase Cloud Music for Walkman players | 229 | 🔴 | C# |
-| [NeteaseCloudMusic_PythonSDK](https://github.com/2061360308/NeteaseCloudMusic_PythonSDK) | Multi-language bindings for the NetEase Cloud Music API | 207 | 🟢 | Python |
-| [teamspeak-music-bot](https://github.com/ZHANGTIANYAO1/teamspeak-music-bot) | TeamSpeak 3 music bot for NetEase Cloud Music and QQ Music | 207 | 🟢 | TypeScript |
+| [teamspeak-music-bot](https://github.com/ZHANGTIANYAO1/teamspeak-music-bot) | TeamSpeak 3 music bot for NetEase Cloud Music and QQ Music | 208 | 🟢 | TypeScript |
+| [NeteaseCloudMusic_PythonSDK](https://github.com/2061360308/NeteaseCloudMusic_PythonSDK) | Multi-language bindings for the NetEase Cloud Music API | 206 | 🟢 | Python |
 | [NeteaseCloudMusicApi](https://github.com/metowolf/NeteaseCloudMusicApi) | PHP NetEase Cloud Music API (merged into Meting) | 206 | 🔴 | PHP |
 | [NetEase-Cloud-Music-DiscordRPC](https://github.com/Kxnrl/NetEase-Cloud-Music-DiscordRPC) | Discord Rich Presence for the NetEase Cloud Music and QQ Music desktop clients | 200 | 🟢 | C# |
 | [MusicAPI (javaswing)](https://github.com/javaswing/MusicAPI) | NetEase Cloud Music web API interfaces | 192 | 🔴 | C# |
 | [qq_music_aum](https://github.com/LightAPIs/qq_music_aum) | Synology Audio Station lyrics plugin using QQ Music | 185 | 🟡 | PHP |
-| [inflink-rs](https://github.com/apoint123/inflink-rs) | Adds Windows SMTC and Discord RPC support to NetEase Cloud Music | 179 | 🟢 | TypeScript |
+| [inflink-rs](https://github.com/apoint123/inflink-rs) | Adds Windows SMTC and Discord RPC support to NetEase Cloud Music | 183 | 🟢 | TypeScript |
 | [NLyric](https://github.com/wwh1004/NLyric) | Automatically searches and downloads lyrics from NetEase Cloud Music | 162 | 🔴 | C# |
 | [CloudMusicApi (MiChongGET)](https://github.com/MiChongGET/CloudMusicApi) | Analysis and retrieval of NetEase Cloud Music API endpoints | 159 | 🔴 | JavaScript |
-| [Mooic](https://github.com/kid-depress/Mooic) | Native Android third-party NetEase Cloud Music client | 151 | 🟢 | Kotlin |
+| [Mooic](https://github.com/kid-depress/Mooic) | Native Android third-party NetEase Cloud Music client | 153 | 🟢 | Kotlin |
 | [XCMusic](https://github.com/yiktllw/XCMusic) | Third-party NetEase Cloud Music desktop client | 138 | 🟢 | TypeScript |
-| [MoeKoeMusic-Mobile](https://github.com/MoeKoeMusic/MoeKoeMusic-Mobile) | Third-party Kugou Music mobile player | 136 | 🟢 | TypeScript |
+| [MoeKoeMusic-Mobile](https://github.com/MoeKoeMusic/MoeKoeMusic-Mobile) | Third-party Kugou Music mobile player | 137 | 🟢 | TypeScript |
 | [SaltPlayerConverter](https://github.com/Winnie0408/SaltPlayerConverter) | Converts NetEase and QQ Music playlists for Salt Player | 133 | 🟡 | Java |
 | [UnblockNeteaseMusic-Android](https://github.com/xhp443/UnblockNeteaseMusic-Android) | Android app version of UnblockNeteaseMusic | 131 | 🗄️ |  |
 | [NetEaseMusicApi](https://github.com/littlecodersh/NetEaseMusicApi) | Python NetEase Cloud Music API | 130 | 🔴 | Python |
 | [lmplayer](https://github.com/lianchengwu/lmplayer) | Rust third-party Kugou Music client | 117 | 🟢 | HTML |
-| [ncm-api-rs](https://github.com/SPlayer-Dev/ncm-api-rs) | Native Rust implementation of the NetEase Cloud Music API | 72 | 🟢 | Rust |
+| [ncm-api-rs](https://github.com/SPlayer-Dev/ncm-api-rs) | Native Rust implementation of the NetEase Cloud Music API | 73 | 🟢 | Rust |
 
 ## Shopping & Services
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [12306](https://github.com/testerSunshine/12306) | 12306 China Railway ticket grabbing and booking tool (archived) | 33,991 | 🗄️ | Python |
-| [py12306](https://github.com/pjialin/py12306) | 12306 China Railway ticket booking assistant with clustering and multi-account support | 14,964 | 🟢 | Python |
+| [12306](https://github.com/testerSunshine/12306) | 12306 China Railway ticket grabbing and booking tool (archived) | 33,990 | 🗄️ | Python |
+| [py12306](https://github.com/pjialin/py12306) | 12306 China Railway ticket booking assistant with clustering and multi-account support | 14,965 | 🟢 | Python |
 | [jd_sign_bot](https://github.com/ruicky/jd_sign_bot) | JD.com daily sign-in bot | 4,353 | 🗄️ |  |
 | [12306ForMac](https://github.com/fancymax/12306ForMac) | Unofficial China Railway 12306 ticketing client for Mac | 2,897 | 🔴 | Swift |
 | [Coolapk-UWP](https://github.com/Coolapk-UWP/Coolapk-UWP) | 一个基于 UWP 平台的第三方酷安客户端 | 2,700 | 🟢 | C# |
-| [12306-mcp](https://github.com/Joooook/12306-mcp) | MCP server for 12306 train ticket search | 2,479 | 🟢 | JavaScript |
+| [12306-mcp](https://github.com/Joooook/12306-mcp) | MCP server for 12306 train ticket search | 2,484 | 🟢 | JavaScript |
 | [Toutiao third-party client](https://github.com/iMeiji/Toutiao) | Third-party Android client for the Toutiao news app built on its private API | 2,239 | 🔴 | Java |
-| [XianYuApis](https://github.com/cv-cat/XianYuApis) | Reverse-engineered API signing and WebSocket client for the Xianyu (Goofish) second-hand marketplace | 1,782 | 🟢 | JavaScript |
-| [coolapk-desktop](https://github.com/daimiaopeng/coolapk-desktop) | 酷安跨平台桌面版 | 1,684 | 🗄️ | Vue |
-| [bangumi (CMP)](https://github.com/xiaoyvyv/bangumi) | Unofficial Compose Multiplatform client for the Bangumi (bgm.tv) site | 1,196 | 🟢 | Kotlin |
-| [c001apk](https://github.com/TG-Twilight/c001apk) | Lightweight unofficial Android client for Coolapk | 1,139 | 🟢 | Dart |
-| [boss-cli](https://github.com/jackwener/boss-cli) | CLI for the BOSS Zhipin job platform via reverse-engineered APIs | 1,068 | 🟢 | Python |
-| [spider_reverse](https://github.com/0xAllenChen/spider_reverse) | Crawler reverse-engineering case studies including WeChat mini program decompilation | 949 | 🟢 | Python |
+| [XianYuApis](https://github.com/cv-cat/XianYuApis) | Reverse-engineered API signing and WebSocket client for the Xianyu (Goofish) second-hand marketplace | 1,787 | 🟢 | JavaScript |
+| [coolapk-desktop](https://github.com/daimiaopeng/coolapk-desktop) | 酷安跨平台桌面版 | 1,686 | 🗄️ | Vue |
+| [bangumi (CMP)](https://github.com/xiaoyvyv/bangumi) | Unofficial Compose Multiplatform client for the Bangumi (bgm.tv) site | 1,197 | 🟢 | Kotlin |
+| [c001apk](https://github.com/TG-Twilight/c001apk) | Lightweight unofficial Android client for Coolapk | 1,151 | 🟢 | Dart |
+| [boss-cli](https://github.com/jackwener/boss-cli) | CLI for the BOSS Zhipin job platform via reverse-engineered APIs | 1,070 | 🟢 | Python |
+| [spider_reverse](https://github.com/0xAllenChen/spider_reverse) | Crawler reverse-engineering case studies including WeChat mini program decompilation | 950 | 🟢 | Python |
 | [ACAC](https://github.com/xiaye13579/ACAC) | 一个第三方AcFun TV和Pad客户端，A third-party AcFun client for TV & Pad。 | 811 | 🔴 |  |
 | [12306_ticket_helper](https://github.com/iccfish/12306_ticket_helper) | Browser helper for booking tickets on 12306 | 801 | 🔴 | JavaScript |
 | [TSDK](https://github.com/xinlingqudongX/TSDK) | Taobao, Tmall and Alibaba crawler SDK with login support | 750 | 🗄️ | Python |
 | [Coolapk-Lite](https://github.com/Coolapk-UWP/Coolapk-Lite) | 一个基于 UWP 平台的第三方酷安客户端精简版 | 617 | 🟢 | C# |
 | [ithome-lite](https://github.com/F-loat/ithome-lite) | Third-party IT Home news mini program and web client | 526 | 🔴 | Vue |
 | [signature_algorithm](https://github.com/gadfly0x/signature_algorithm) | Collection of reversed request-signing and encryption algorithms of Chinese apps and mini programs | 432 | 🟢 | Python |
-| [TiebaPure](https://github.com/infinityf4p/TiebaPure-iOS) | Unofficial SwiftUI Baidu Tieba client for iOS | 383 | 🟢 | Swift |
-| [TaoBaoApis](https://github.com/cv-cat/TaoBaoApis) | Taobao signing algorithm reverse and API client with websocket automation | 369 | 🟢 | Python |
+| [TiebaPure](https://github.com/infinityf4p/TiebaPure-iOS) | Unofficial SwiftUI Baidu Tieba client for iOS | 384 | 🟢 | Swift |
+| [TaoBaoApis](https://github.com/cv-cat/TaoBaoApis) | Taobao signing algorithm reverse and API client with websocket automation | 370 | 🟢 | Python |
 | [pddSpider](https://github.com/SZFsir/pddSpider) | Pinduoduo crawler for products and reviews | 322 | 🗄️ | Python |
 | [HiPDA NG](https://github.com/GreenSkinMonster/hipda) | Unofficial Android client for the HiPDA forum | 285 | 🔴 | Java |
 | [doubean-public](https://github.com/Bumblebee202111/doubean-public) | Unofficial Douban client for Android | 280 | 🟢 | Kotlin |
@@ -564,8 +564,8 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [unidbg-jd-sign](https://github.com/yongjiu8/unidbg-jd-sign) | JD app API signature generation by emulating the native library with unidbg | 153 | 🔴 | Java |
 | [DuTracker](https://github.com/XuCcc/DuTracker) | Reverse-engineered Dewu (Poizon) app signing with sneaker price tracking | 151 | 🗄️ | Python |
 | [open-nga](https://github.com/mlzzen/open-nga) | Third-party client for the NGA forum (bbs.nga.cn) | 148 | 🟢 | Java |
-| [TiebaPure (Android)](https://github.com/infinityf4p/TiebaPure-Android) | Unofficial Kotlin Compose client for Baidu Tieba | 146 | 🟢 | Kotlin |
-| [JdApis](https://github.com/cv-cat/JdApis) | Reverse-engineered JD.com request signing algorithms and APIs | 139 | 🟢 | Python |
+| [TiebaPure (Android)](https://github.com/infinityf4p/TiebaPure-Android) | Unofficial Kotlin Compose client for Baidu Tieba | 147 | 🟢 | Kotlin |
+| [JdApis](https://github.com/cv-cat/JdApis) | Reverse-engineered JD.com request signing algorithms and APIs | 140 | 🟢 | Python |
 | [yue-spider](https://github.com/3394772548/yue-spider) | Crawlers for the Taobao and Xianyu mobile apps | 139 | 🔴 | Go |
 | [DoubanMApp](https://github.com/TouchFriend/DoubanMApp) | Ad-free Douban iOS client built from iOS reverse analysis | 126 | 🟢 | Objective-C |
 | [xsmth](https://github.com/Maxwin-z/xsmth-newsmth) | Third-party client for the Newsmth (Shuimu) BBS | 124 | 🔴 | Objective-C |
@@ -577,74 +577,74 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) | Binary patcher that blocks message recall in desktop WeChat, QQ and TIM | 39,456 | 🟢 | C# |
-| [WeChatExtension-ForMac](https://github.com/MustangYM/WeChatExtension-ForMac) | macOS WeChat plugin adding features through runtime hooking | 22,493 | 🗄️ | Objective-C |
-| [res-downloader](https://github.com/putyy/res-downloader) | Proxy-based downloader for WeChat Channels, mini programs, Douyin, Kuaishou and Xiaohongshu media | 21,639 | 🟢 | Go |
-| [WeFlow](https://github.com/hicccc77/WeFlow) | Local WeChat chat history exporter and annual-report generator | 16,247 | 🟢 |  |
-| [mirai](https://github.com/mamoe/mirai) | Mirai: Kotlin QQ bot library implementing the Android QQ protocol | 14,757 | 🟡 | Kotlin |
-| [WeChatPlugin-MacOS](https://github.com/TKkk-iOSer/WeChatPlugin-MacOS) | macOS WeChat assistant plugin injected into the client | 14,283 | 🟡 | Objective-C |
-| [WeChatTweak](https://github.com/sunnyyoung/WeChatTweak) | macOS WeChat tweak: anti-recall and multiple instances via binary injection | 13,838 | 🟢 | Swift |
-| [electronic-wechat](https://github.com/zhongyi-tong/electronic-wechat) | Electron WeChat client for macOS and Linux wrapping web WeChat | 13,807 | 🗄️ | JavaScript |
-| [wechat-article-exporter](https://github.com/wechat-article/wechat-article-exporter) | Online batch exporter for WeChat Official Account articles with read and comment data | 13,191 | 🟢 | TypeScript |
-| [NapCatQQ](https://github.com/NapNeko/NapCatQQ) | NapCat: OneBot 11 bot framework built by hooking the NTQQ desktop client | 12,944 | 🟢 |  |
-| [wx_channels_download](https://github.com/ltaoo/wx_channels_download) | Downloader for WeChat Channels (Shipinhao) videos | 10,895 | 🟢 | Go |
-| [go-cqhttp](https://github.com/Mrs4s/go-cqhttp) | Go implementation of the reverse-engineered QQ protocol exposing the OneBot API | 10,589 | 🟢 | Go |
-| [wechatDownload](https://github.com/qiye45/wechatDownload) | Batch downloader for WeChat Official Account articles with comments and collections | 10,154 | 🟢 | HTML |
-| [wewe-rss](https://github.com/cooderl/wewe-rss) | Self-hosted RSS feeds for WeChat Official Accounts via the WeChat Read API | 9,620 | 🗄️ | TypeScript |
-| [WechatExporter](https://github.com/BlueMatthew/WechatExporter) | Exports WeChat chat history from iTunes/iOS backups | 8,643 | 🟢 | C++ |
-| [wxauto](https://github.com/cluic/wxauto) | UI automation library for the Windows WeChat desktop client to send and receive messages | 7,488 | 🟢 | Python |
-| [WeixinBot](https://github.com/Urinx/WeixinBot) | Web WeChat API with a terminal client and bot | 7,425 | 🔴 | Python |
-| [LiteLoaderQQNT](https://github.com/LiteLoaderQQNT/LiteLoaderQQNT) | Plugin loader for the QQNT Electron client | 7,023 | 🗄️ | JavaScript |
+| [RevokeMsgPatcher](https://github.com/huiyadanli/RevokeMsgPatcher) | Binary patcher that blocks message recall in desktop WeChat, QQ and TIM | 39,474 | 🟢 | C# |
+| [WeChatExtension-ForMac](https://github.com/MustangYM/WeChatExtension-ForMac) | macOS WeChat plugin adding features through runtime hooking | 22,491 | 🗄️ | Objective-C |
+| [res-downloader](https://github.com/putyy/res-downloader) | Proxy-based downloader for WeChat Channels, mini programs, Douyin, Kuaishou and Xiaohongshu media | 21,664 | 🟢 | Go |
+| [WeFlow](https://github.com/hicccc77/WeFlow) | Local WeChat chat history exporter and annual-report generator | 16,265 | 🟢 | TypeScript |
+| [mirai](https://github.com/mamoe/mirai) | Mirai: Kotlin QQ bot library implementing the Android QQ protocol | 14,756 | 🟡 | Kotlin |
+| [WeChatPlugin-MacOS](https://github.com/TKkk-iOSer/WeChatPlugin-MacOS) | macOS WeChat assistant plugin injected into the client | 14,282 | 🟡 | Objective-C |
+| [WeChatTweak](https://github.com/sunnyyoung/WeChatTweak) | macOS WeChat tweak: anti-recall and multiple instances via binary injection | 13,837 | 🟢 | Swift |
+| [electronic-wechat](https://github.com/zhongyi-tong/electronic-wechat) | Electron WeChat client for macOS and Linux wrapping web WeChat | 13,806 | 🗄️ | JavaScript |
+| [wechat-article-exporter](https://github.com/wechat-article/wechat-article-exporter) | Online batch exporter for WeChat Official Account articles with read and comment data | 13,197 | 🟢 | TypeScript |
+| [NapCatQQ](https://github.com/NapNeko/NapCatQQ) | NapCat: OneBot 11 bot framework built by hooking the NTQQ desktop client | 12,949 | 🟢 |  |
+| [wx_channels_download](https://github.com/ltaoo/wx_channels_download) | Downloader for WeChat Channels (Shipinhao) videos | 10,923 | 🟢 | Go |
+| [go-cqhttp](https://github.com/Mrs4s/go-cqhttp) | Go implementation of the reverse-engineered QQ protocol exposing the OneBot API | 10,590 | 🟢 | Go |
+| [wechatDownload](https://github.com/qiye45/wechatDownload) | Batch downloader for WeChat Official Account articles with comments and collections | 10,167 | 🟢 | HTML |
+| [wewe-rss](https://github.com/cooderl/wewe-rss) | Self-hosted RSS feeds for WeChat Official Accounts via the WeChat Read API | 9,619 | 🗄️ | TypeScript |
+| [WechatExporter](https://github.com/BlueMatthew/WechatExporter) | Exports WeChat chat history from iTunes/iOS backups | 8,650 | 🟢 | C++ |
+| [wxauto](https://github.com/cluic/wxauto) | UI automation library for the Windows WeChat desktop client to send and receive messages | 7,490 | 🟢 | Python |
+| [WeixinBot](https://github.com/Urinx/WeixinBot) | Web WeChat API with a terminal client and bot | 7,426 | 🔴 | Python |
+| [LiteLoaderQQNT](https://github.com/LiteLoaderQQNT/LiteLoaderQQNT) | Plugin loader for the QQNT Electron client | 7,022 | 🗄️ | JavaScript |
 | [WechatSogou](https://github.com/chyroc/WechatSogou) | WeChat Official Account crawler API based on Sogou WeChat search | 6,412 | 🟢 | Python |
-| [wechatVideoDownload](https://github.com/qiye45/wechatVideoDownload) | Downloader for WeChat Channels videos, live replays and images | 6,121 | 🟢 |  |
-| [weweChat](https://github.com/trazyn/weweChat) | Unofficial WeChat desktop client built on the web WeChat protocol | 5,697 | 🗄️ | JavaScript |
+| [wechatVideoDownload](https://github.com/qiye45/wechatVideoDownload) | Downloader for WeChat Channels videos, live replays and images | 6,128 | 🟢 |  |
+| [weweChat](https://github.com/trazyn/weweChat) | Unofficial WeChat desktop client built on the web WeChat protocol | 5,696 | 🗄️ | JavaScript |
 | [openwechat](https://github.com/eatmoreapple/openwechat) | Go WeChat SDK built on the web/desktop login protocol | 5,455 | 🟡 | Go |
 | [wxBot](https://github.com/liuwons/wxBot) | Python WeChat personal-account bot framework on the web protocol (deprecated) | 5,315 | 🔴 | Python |
-| [we-mp-rss](https://github.com/rachelos/we-mp-rss) | WeChat Official Account subscriber that exports articles to RSS, Markdown and PDF | 5,280 | 🟢 | Python |
-| [WechatRealFriends](https://github.com/StrayMeteor3337/WechatRealFriends) | Checks which WeChat contacts deleted or blocked you via the iPad protocol | 5,158 | 🗄️ | JavaScript |
+| [we-mp-rss](https://github.com/rachelos/we-mp-rss) | WeChat Official Account subscriber that exports articles to RSS, Markdown and PDF | 5,285 | 🟢 | Python |
+| [WechatRealFriends](https://github.com/StrayMeteor3337/WechatRealFriends) | Checks which WeChat contacts deleted or blocked you via the iPad protocol | 5,156 | 🗄️ | JavaScript |
 | [wechat-deleted-friends](https://github.com/0x5e/wechat-deleted-friends) | Finds WeChat friends who deleted you via the web WeChat protocol | 4,769 | 🗄️ | Python |
-| [WeChatVideoDownloader](https://github.com/lecepin/WeChatVideoDownloader) | Desktop downloader for WeChat Channels videos | 4,657 | 🗄️ |  |
-| [SuperWeChatPC](https://github.com/anhkgg/SuperWeChatPC) | WeChat PC client patch with multi-instance, anti-recall, voice backup and an SDK | 4,578 | 🔴 | C++ |
-| [wxapkg](https://github.com/wux1an/wxapkg) | Desktop GUI that unpacks WeChat mini-program .wxapkg packages | 4,437 | 🟢 | Vue |
-| [echotrace](https://github.com/ycccccccy/echotrace) | Local WeChat chat history export and analysis tool | 3,876 | 🟢 |  |
-| [LuckyLilliaBot](https://github.com/LuckyLilliaDev/LuckyLilliaBot) | LLOneBot: NTQQ plugin exposing OneBot 11, Satori and Milky bot protocols | 3,871 | 🟢 | TypeScript |
+| [WeChatVideoDownloader](https://github.com/lecepin/WeChatVideoDownloader) | Desktop downloader for WeChat Channels videos | 4,655 | 🗄️ |  |
+| [SuperWeChatPC](https://github.com/anhkgg/SuperWeChatPC) | WeChat PC client patch with multi-instance, anti-recall, voice backup and an SDK | 4,579 | 🔴 | C++ |
+| [wxapkg](https://github.com/wux1an/wxapkg) | Desktop GUI that unpacks WeChat mini-program .wxapkg packages | 4,439 | 🟢 | Vue |
+| [LuckyLilliaBot](https://github.com/LuckyLilliaDev/LuckyLilliaBot) | LLOneBot: NTQQ plugin exposing OneBot 11, Satori and Milky bot protocols | 3,889 | 🟢 | TypeScript |
+| [echotrace](https://github.com/ycccccccy/echotrace) | Local WeChat chat history export and analysis tool | 3,877 | 🟢 |  |
 | [openshare](https://github.com/100apps/openshare) | Share, login and pay via WeChat, QQ, Weibo and Alipay apps without official SDKs (iOS) | 3,610 | 🟢 | Objective-C |
 | [wechat_articles_spider](https://github.com/wnma3mz/wechat_articles_spider) | Crawler for WeChat Official Account articles | 3,486 | 🟡 | Python |
-| [wechat-backup](https://github.com/greycodee/wechat-backup) | Backs up WeChat chat history to local disk | 3,404 | 🟢 | Go |
+| [wechat-backup](https://github.com/greycodee/wechat-backup) | Backs up WeChat chat history to local disk | 3,403 | 🟢 | Go |
 | [wechat-spider (bowenpay)](https://github.com/bowenpay/wechat-spider) | WeChat Official Account crawler | 3,400 | 🔴 | Python |
-| [Icalingua-plus-plus](https://github.com/Icalingua-plus-plus/Icalingua-plus-plus) | Third-party QQ desktop client built on reverse-engineered protocol libraries | 3,380 | 🟢 | TypeScript |
-| [Lagrange.Core](https://github.com/LagrangeDev/Lagrange.Core) | Pure C# implementation of the NTQQ protocol, derived from Konata.Core | 3,078 | 🟢 | C# |
-| [wx_channel](https://github.com/nobiyou/wx_channel) | WeChat Channels video download tool | 3,046 | 🟢 | Go |
-| [wechat-spider (striver-ing)](https://github.com/striver-ing/wechat-spider) | Crawls all articles, reads, likes and comments of WeChat Official Accounts | 3,004 | 🟢 | Python |
+| [Icalingua-plus-plus](https://github.com/Icalingua-plus-plus/Icalingua-plus-plus) | Third-party QQ desktop client built on reverse-engineered protocol libraries | 3,379 | 🟢 | TypeScript |
+| [Lagrange.Core](https://github.com/LagrangeDev/Lagrange.Core) | Pure C# implementation of the NTQQ protocol, derived from Konata.Core | 3,084 | 🟢 | C# |
+| [wx_channel](https://github.com/nobiyou/wx_channel) | WeChat Channels video download tool | 3,053 | 🟢 | Go |
+| [wechat-spider (striver-ing)](https://github.com/striver-ing/wechat-spider) | Crawls all articles, reads, likes and comments of WeChat Official Accounts | 3,003 | 🟢 | Python |
 | [wechat_web_devtools (Linux)](https://github.com/cytle/wechat_web_devtools) | Linux port of the WeChat mini program developer tools | 2,650 | 🗄️ | HTML |
-| [oicq](https://github.com/takayama-lily/oicq) | Node.js QQ bot library implementing the Android QQ protocol | 2,621 | 🗄️ | TypeScript |
-| [WeChatBridge](https://github.com/freestylefly/WeChatBridge) | macOS tool that forwards WeChat chat history to AI agents and Obsidian | 2,518 | 🟢 | Swift |
+| [oicq](https://github.com/takayama-lily/oicq) | Node.js QQ bot library implementing the Android QQ protocol | 2,620 | 🗄️ | TypeScript |
+| [WeChatBridge](https://github.com/freestylefly/WeChatBridge) | macOS tool that forwards WeChat chat history to AI agents and Obsidian | 2,530 | 🟢 | Swift |
 | [WeChatRedEnvelop](https://github.com/buginux/WeChatRedEnvelop) | iOS WeChat tweak that automatically grabs red envelopes | 2,291 | 🗄️ | Objective-C |
-| [WeChat-Hook (aixed)](https://github.com/aixed/WeChat-Hook) | PC WeChat 3.9/4.x hook exposing send and receive message interfaces | 2,245 | 🟢 | C++ |
-| [wechatbot-webhook](https://github.com/danni-cool/wechatbot-webhook) | HTTP webhook service for sending and receiving personal WeChat messages | 2,162 | 🗄️ | JavaScript |
+| [WeChat-Hook (aixed)](https://github.com/aixed/WeChat-Hook) | PC WeChat 3.9/4.x hook exposing send and receive message interfaces | 2,247 | 🟢 | C++ |
+| [wechatbot-webhook](https://github.com/danni-cool/wechatbot-webhook) | HTTP webhook service for sending and receiving personal WeChat messages | 2,161 | 🗄️ | JavaScript |
 | [wechat-need-web](https://github.com/lqzhgood/wechat-need-web) | Browser extension that re-enables the WeChat web client | 2,152 | 🟢 | TypeScript |
 | [itchat4j](https://github.com/yaphone/itchat4j) | Java library for personal WeChat accounts via the web protocol | 2,105 | 🟡 | Java |
-| [BetterWX-UI](https://github.com/afaa1991/BetterWX-UI) | Patcher adding multi-instance and anti-recall to WeChat, WeCom and DingTalk | 2,091 | 🟢 |  |
-| [wechat-dump](https://github.com/ppwwyyxx/wechat-dump) | Analyzing your wechat message history from android | 2,032 | 🟢 | Python |
+| [BetterWX-UI](https://github.com/afaa1991/BetterWX-UI) | Patcher adding multi-instance and anti-recall to WeChat, WeCom and DingTalk | 2,089 | 🟢 |  |
+| [wechat-dump](https://github.com/ppwwyyxx/wechat-dump) | Analyzing your wechat message history from android | 2,031 | 🟢 | Python |
 | [WechatMagician](https://github.com/Gh0u1L5/WechatMagician) | Xposed module to control and extend WeChat on Android | 1,892 | 🔴 | Kotlin |
 | [wechat4u](https://github.com/nodeWechat/wechat4u) | JavaScript implementation of the WeChat web protocol | 1,859 | 🟡 | JavaScript |
-| [wx_key](https://github.com/ycccccccy/wx_key) | Extracts database and image keys from WeChat 4.0+ desktop | 1,847 | 🟢 |  |
+| [wx_key](https://github.com/ycccccccy/wx_key) | Extracts database and image keys from WeChat 4.0+ desktop | 1,846 | 🟢 |  |
 | [ComWeChatRobot](https://github.com/ljc545w/ComWeChatRobot) | PC WeChat robot via hooking, exposed as a COM interface | 1,804 | 🗄️ | C++ |
 | [WechatSpellbook](https://github.com/Gh0u1L5/WechatSpellbook) | Kotlin WeChat plugin framework on Xposed | 1,729 | 🔴 | Kotlin |
 | [Mojo-Webqq](https://github.com/hexsum/Mojo-Webqq) | Perl client framework for the WebQQ protocol (service shut down in 2019) | 1,698 | 🔴 | Perl |
-| [Wechat2RSS](https://github.com/ttttmr/Wechat2RSS) | Converts WeChat Official Accounts to RSS feeds | 1,675 | 🟢 | Shell |
+| [Wechat2RSS](https://github.com/ttttmr/Wechat2RSS) | Converts WeChat Official Accounts to RSS feeds | 1,674 | 🟢 | Shell |
 | [wechat_spider (lqqyt2423)](https://github.com/lqqyt2423/wechat_spider) | MITM crawler for WeChat Official Account articles, reads, likes and comments | 1,599 | 🟢 | JavaScript |
 | [WeChatExporter (tsycnh)](https://github.com/tsycnh/WeChatExporter) | Exports and views WeChat chat history from iOS backups | 1,523 | 🔴 | JavaScript |
 | [qqbot (xhan)](https://github.com/xhan/qqbot) | QQ bot and command-line client built on the WebQQ protocol | 1,439 | 🔴 | CoffeeScript |
 | [Stapxs QQ Lite](https://github.com/Stapxs/Stapxs-QQ-Lite-2.0) | Third-party QQ web/desktop client built on the OneBot protocol | 1,403 | 🟢 | Vue |
-| [wechat-web-devtools-linux](https://github.com/msojocs/wechat-web-devtools-linux) | Linux port of the WeChat mini program developer tools | 1,367 | 🟢 | Shell |
+| [wechat-web-devtools-linux](https://github.com/msojocs/wechat-web-devtools-linux) | Linux port of the WeChat mini program developer tools | 1,369 | 🟢 | Shell |
 | [Mojo-Weixin](https://github.com/hexsum/Mojo-Weixin) | Perl client framework for personal WeChat accounts via the web protocol | 1,249 | 🔴 | Perl |
-| [MiraiGo](https://github.com/Mrs4s/MiraiGo) | Go port of the Mirai QQ protocol implementation | 1,211 | 🟡 | Go |
+| [MiraiGo](https://github.com/Mrs4s/MiraiGo) | Go port of the Mirai QQ protocol implementation | 1,210 | 🟡 | Go |
 | [smartqq](https://github.com/ScienJus/smartqq) | Java API for the SmartQQ (WebQQ) protocol | 1,132 | 🗄️ | Java |
 | [wxbot](https://github.com/jwping/wxbot) | PC WeChat hook module and bot | 1,103 | 🟡 | Go |
 | [FishChat](https://github.com/yulingtianxia/FishChat) | Hooks WeChat on non-jailbroken iOS devices | 1,101 | 🗄️ |  |
-| [WeChatPYAPI](https://github.com/mrsanshui/WeChatPYAPI) | Python interface to the WeChat PC client via hooks | 1,089 | 🟢 | Python |
-| [qclaw-wechat-client](https://github.com/photon-hq/qclaw-wechat-client) | Reverse-engineered TypeScript client for QClaw's WeChat Access API | 794 | 🗄️ | TypeScript |
+| [WeChatPYAPI](https://github.com/mrsanshui/WeChatPYAPI) | Python interface to the WeChat PC client via hooks | 1,091 | 🟢 | Python |
+| [qclaw-wechat-client](https://github.com/photon-hq/qclaw-wechat-client) | Reverse-engineered TypeScript client for QClaw's WeChat Access API | 793 | 🗄️ | TypeScript |
 | [wxbot](https://github.com/fritx/wxbot) | Personal-account WeChat bot using the web WeChat interface (outdated) | 792 | 🔴 | JavaScript |
 | [puppet-padlocal](https://github.com/wechaty/puppet-padlocal) | Wechaty puppet using the WeChat iPad protocol | 768 | 🔴 | TypeScript |
 | [ItChat-UOS](https://github.com/why2lyj/ItChat-UOS) | Revived ItChat WeChat web-protocol client using the UOS login path | 741 | 🔴 | Python |
@@ -654,7 +654,7 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [wechat_chatter](https://github.com/yincongcyincong/wechat_chatter) | macOS WeChat send/receive messages by reverse engineering the client | 679 | 🟢 | JavaScript |
 | [wechatPc](https://github.com/chengciming/wechatPc) | PC WeChat hook and injection source code | 669 | 🔴 | C++ |
 | [WeChatICU-ForMac](https://github.com/MustangYM/WeChatICU-ForMac) | macOS WeCom patch that blocks message recall and removes chat watermarks | 645 | 🗄️ |  |
-| [ChatGPT-weBot](https://github.com/SnapdragonLee/ChatGPT-weBot) | ChatGPT WeChat bot built on a WeChat hook interface | 640 | 🟡 | Python |
+| [ChatGPT-weBot](https://github.com/SnapdragonLee/ChatGPT-weBot) | ChatGPT WeChat bot built on a WeChat hook interface | 641 | 🟡 | Python |
 | [CPWechatXposed](https://github.com/coder-pig/CPWechatXposed) | Xposed hooks for WeChat and other Android apps | 628 | 🟡 | Kotlin |
 | [wequick](https://github.com/juguang2018/wequick) | WeChat PC hook API for personal accounts | 606 | 🔴 |  |
 | [puppet-xp](https://github.com/wechaty/puppet-xp) | Wechaty puppet for the Windows WeChat client via hooking | 550 | 🟡 | JavaScript |
@@ -664,32 +664,32 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [QQStars](https://github.com/zccrs/QQStars) | Cross-platform Qt QQ client built on the WebQQ protocol | 495 | 🟢 | C++ |
 | [vworkApi](https://github.com/mrsanshui/vworkApi) | REST API built on the WeCom PC client | 495 | 🟢 | C++ |
 | [Sharp-dumpkey](https://github.com/Ormicron/Sharp-dumpkey) | C# tool that extracts the WeChat database key | 483 | 🟡 | C# |
-| [Chronocat](https://github.com/chrononeko/chronocat) | Modular Satori protocol framework that hooks the QQNT client | 420 | 🟡 | TypeScript |
+| [Chronocat](https://github.com/chrononeko/chronocat) | Modular Satori protocol framework that hooks the QQNT client | 421 | 🟡 | TypeScript |
 | [wechat-mp-tools](https://github.com/x554960766/wechat-mp-tools) | Collector for WeChat Official Accounts and downloader for Channels, Douyin, Xiaohongshu and Bilibili | 420 | 🟢 | Python |
-| [wxhook](https://github.com/miloira/wxhook) | Python WeChat bot framework hooking multiple PC WeChat versions | 414 | 🟢 | Python |
+| [wxhook](https://github.com/miloira/wxhook) | Python WeChat bot framework hooking multiple PC WeChat versions | 416 | 🟢 | Python |
 | [wechatircd](https://github.com/MaskRay/wechatircd) | Control web WeChat from an IRC client | 408 | 🔴 | Python |
 | [MiraiAndroid](https://github.com/mzdluo123/MiraiAndroid) | Runs the Mirai QQ protocol console with plugins on Android | 406 | 🗄️ | Kotlin |
-| [qqtools](https://github.com/duan602728596/qqtools) | QQ group tool that monitors SNH48 member lives, Weibo, Douyin and Xiaohongshu | 405 | 🟢 | TypeScript |
+| [qqtools](https://github.com/duan602728596/qqtools) | QQ group tool that monitors SNH48 member lives, Weibo, Douyin and Xiaohongshu | 406 | 🟢 | TypeScript |
 | [wechatBot](https://github.com/stonexer/wechatBot) | Personal WeChat bot platform built on the wechat4u web-protocol library | 402 | 🔴 | Vue |
 | [WechatHook](https://github.com/duqian291902259/WechatHook) | Android WeChat hooking with Xposed and accessibility services | 384 | 🔴 | Java |
 | [QQImpl](https://github.com/EEEEhex/QQImpl) | Reverse-engineered calls into QQ's Mojo IPC and WeChat's XPlugin | 382 | 🟡 | C++ |
 | [DbkeyHook](https://github.com/gzygood/DbkeyHook) | Hook that gets the database key from PC WeChat 4.0.3.39 and later | 369 | 🟢 | C++ |
-| [wechat-ipad-protocol](https://github.com/wechat2ipad/wechat-ipad-protocol) | Implementation of the WeChat iPad protocol (version 861) | 353 | 🟢 |  |
+| [wechat-ipad-protocol](https://github.com/wechat2ipad/wechat-ipad-protocol) | Implementation of the WeChat iPad protocol (version 861) | 354 | 🟢 |  |
 | [weread-exporter (lbq110)](https://github.com/lbq110/weread-exporter) | Exports full WeRead books to Markdown via Playwright + Canvas hook | 348 | 🟢 | Python |
 | [wechat-pc-hook-api](https://github.com/wsbblyy/wechat-pc-hook-api) | WeChat PC hook API | 339 | 🔴 | C |
 | [webqq-core](https://github.com/iqq-team/webqq-core) | Java library for the WebQQ protocol | 330 | 🔴 | Java |
-| [wx-mp-mcp](https://github.com/WhiteNightShadow/wx-mp-mcp) | MCP server that unpacks WeChat mini programs and recovers API signing logic | 323 | 🟢 | JavaScript |
+| [wx-mp-mcp](https://github.com/WhiteNightShadow/wx-mp-mcp) | MCP server that unpacks WeChat mini programs and recovers API signing logic | 326 | 🟢 | JavaScript |
 | [WeChatHook (lyx102)](https://github.com/lyx102/WeChatHook) | WeChat and WeCom PC hook for WeChat 3.9.x | 300 | 🟢 | Python |
 | [ComWeChatBotClient](https://github.com/JustUndertaker/ComWeChatBotClient) | OneBot 12 client for WeChat PC hooks via COM | 299 | 🗄️ | Python |
 | [WeChatApi (mrsanshui)](https://github.com/mrsanshui/WeChatApi) | WeChat PC hook API for Python | 298 | 🟡 | C++ |
 | [wechat-pc-hook-python](https://github.com/holdyeah/wechat-pc-hook-python) | WeChat PC hook with Python bindings | 296 | 🟡 | C |
 | [qqbot (ScienJus)](https://github.com/ScienJus/qqbot) | QQ bot built on the SmartQQ (WebQQ) API | 276 | 🔴 | Ruby |
-| [miniapp-cdp-mcp](https://github.com/zhizhuodemao/miniapp-cdp-mcp) | MCP server for WeChat mini program reverse engineering through Chrome DevTools | 272 | 🟢 | Python |
+| [miniapp-cdp-mcp](https://github.com/zhizhuodemao/miniapp-cdp-mcp) | MCP server for WeChat mini program reverse engineering through Chrome DevTools | 274 | 🟢 | Python |
 | [wxwork_pc_api](https://github.com/linuxxx/wxwork_pc_api) | WeCom (WeChat Work) PC hook bot | 261 | 🟡 |  |
+| [wxappUnpacker](https://github.com/threecha/wxappUnpacker) | Node.js unpacker restoring WeChat mini program .wxapkg resources | 238 | 🟢 | JavaScript |
 | [LagrangeGo](https://github.com/LagrangeDev/LagrangeGo) | Go implementation of the NTQQ PC protocol | 237 | 🟢 | Go |
-| [wxappUnpacker](https://github.com/threecha/wxappUnpacker) | Node.js unpacker restoring WeChat mini program .wxapkg resources | 237 | 🟢 | JavaScript |
 | [Hook_WeChat_FaaS](https://github.com/FourTwooo/Hook_WeChat_FaaS) | Frida scripts that hook WeChat cloud functions | 227 | 🟡 | JavaScript |
-| [wxlivespy](https://github.com/fire4nt/wxlivespy) | Captures danmaku from WeChat Channels live rooms | 223 | 🟡 | TypeScript |
+| [wxlivespy](https://github.com/fire4nt/wxlivespy) | Captures danmaku from WeChat Channels live rooms | 224 | 🟡 | TypeScript |
 | [wechat-user-bot](https://github.com/HalfdogStudio/wechat-user-bot) | Personal WeChat bot using the web WeChat protocol | 211 | 🗄️ | JavaScript |
 | [HookPcWechat](https://github.com/guyueyingmu/HookPcWechat) | Hook API for the WeChat PC client | 207 | 🔴 |  |
 | [LagrangeV2](https://github.com/LagrangeDev/LagrangeV2) | Second-generation Lagrange NTQQ protocol implementation | 205 | 🗄️ | C# |
@@ -707,14 +707,14 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [TXHook](https://github.com/callng/QQHook) | Packet capture tool for the QQ protocol | 150 | 🗄️ | Kotlin |
 | [wechat-finder-dlna](https://github.com/gtoxlili/wechat-finder-dlna) | Poses as a DLNA/AirPlay/Chromecast TV to capture WeChat Channels live stream URLs | 146 | 🟢 | Python |
 | [itchat4go](https://github.com/newflydd/itchat4go) | Go implementation of the web WeChat protocol for personal account bots | 145 | 🔴 | Go |
-| [protocol-versions](https://github.com/RomiChan/protocol-versions) | Tracks the latest QQ client protocol versions and parameters | 140 | 🔴 |  |
+| [protocol-versions](https://github.com/RomiChan/protocol-versions) | Tracks the latest QQ client protocol versions and parameters | 139 | 🔴 |  |
 | [seeWxapkg](https://github.com/Leslie-SSS/seeWxapkg) | Web tool to decompile WeChat mini programs | 137 | 🟢 | Go |
 | [Go-Mirai-Client](https://github.com/ProtobufBot/Go-Mirai-Client) | MiraiGo-based QQ client exposing bot messages over reverse WebSocket | 134 | 🟡 | Go |
 | [lagrange-python](https://github.com/LagrangeDev/lagrange-python) | Python implementation of the NTQQ PC protocol | 134 | 🟢 | Python |
 | [WebQQWeChat](https://github.com/huoshan12345/WebQQWeChat) | .NET implementation of the WebQQ and web WeChat protocols | 133 | 🗄️ | C# |
+| [zhong-wechat-wmpf-debugger](https://github.com/netz888/zhong-wechat-wmpf-debugger) | Opens DevTools debugging for WeChat mini programs on Windows (WMPF) | 131 | 🟢 | Python |
 | [puppet-wechat4u](https://github.com/wechaty/puppet-wechat4u) | Wechaty puppet based on the wechat4u web protocol | 130 | 🟡 | TypeScript |
 | [weChat-python-sdk](https://github.com/vincenting/weChat-python-sdk) | Unofficial WeChat Official Account platform SDK for message push and retrieval | 130 | 🔴 | Python |
-| [zhong-wechat-wmpf-debugger](https://github.com/netz888/zhong-wechat-wmpf-debugger) | Opens DevTools debugging for WeChat mini programs on Windows (WMPF) | 130 | 🟢 | Python |
 | [acidify](https://github.com/LagrangeDev/acidify) | Kotlin Multiplatform implementation of the PC and Android NTQQ protocol | 128 | 🟢 | Kotlin |
 | [WeChat](https://github.com/smokingrain/WeChat) | Java WeChat desktop client built on the web WeChat protocol | 121 | 🟡 | Java |
 | [WeiXin-Private-API](https://github.com/lealife/WeiXin-Private-API) | WeChat Official Account platform private API wrapper | 111 | 🗄️ | PHP |
@@ -728,29 +728,29 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [XHS-Downloader](https://github.com/JoeanAmier/XHS-Downloader) | Xiaohongshu (RedNote) link extractor and post downloader | 13,458 | 🟢 | JavaScript |
-| [weiboSpider](https://github.com/dataabc/weiboSpider) | Sina Weibo crawler for user posts and profile data | 9,758 | 🟢 | Python |
-| [Spider_XHS](https://github.com/cv-cat/Spider_XHS) | Xiaohongshu reverse-engineered crawler: signatures, DMs, live and data collection | 8,624 | 🟢 | Python |
-| [zhihu-plus-plus](https://github.com/zly2006/zhihu-plus-plus) | Zhihu++ \| 知乎++: Ad-free, low cost, AI powered zhihu android 3rd-party client. 去广告、占用低、AI大模型的新时代知乎安卓端体验 | 4,661 | 🟢 | Kotlin |
-| [TiebaLite](https://github.com/HuanCheng65/TiebaLite) | 贴吧 Lite | 4,534 | 🗄️ | Kotlin |
+| [XHS-Downloader](https://github.com/JoeanAmier/XHS-Downloader) | Xiaohongshu (RedNote) link extractor and post downloader | 13,468 | 🟢 | JavaScript |
+| [weiboSpider](https://github.com/dataabc/weiboSpider) | Sina Weibo crawler for user posts and profile data | 9,760 | 🟢 | Python |
+| [Spider_XHS](https://github.com/cv-cat/Spider_XHS) | Xiaohongshu reverse-engineered crawler: signatures, DMs, live and data collection | 8,633 | 🟢 | Python |
+| [zhihu-plus-plus](https://github.com/zly2006/zhihu-plus-plus) | Zhihu++ \| 知乎++: Ad-free, low cost, AI powered zhihu android 3rd-party client. 去广告、占用低、AI大模型的新时代知乎安卓端体验 | 4,673 | 🟢 | Kotlin |
+| [TiebaLite](https://github.com/HuanCheng65/TiebaLite) | 贴吧 Lite | 4,539 | 🗄️ | Kotlin |
 | [Douya](https://github.com/zhanghai/Douya) | Open-source Material Design client for Douban | 4,529 | 🗄️ | Java |
 | [WeiboSpider](https://github.com/nghuyong/WeiboSpider) | Maintained Sina Weibo data collection tool | 4,122 | 🟢 | Python |
 | [SinaSpider](https://github.com/LiuXingMing/SinaSpider) | Sina Weibo crawler built on Scrapy and Redis | 3,281 | 🔴 | Python |
-| [DouBanSpider](https://github.com/lanbing510/DouBanSpider) | Douban Books crawler | 2,791 | 🔴 | Python |
+| [DouBanSpider](https://github.com/lanbing510/DouBanSpider) | Douban Books crawler | 2,792 | 🔴 | Python |
 | [xiaohongshu-cli](https://github.com/jackwener/xiaohongshu-cli) | Xiaohongshu CLI to search, read and interact via reverse-engineered API | 2,754 | 🟢 | Python |
 | [weibo-search](https://github.com/dataabc/weibo-search) | Collects Weibo keyword and topic search results | 2,340 | 🟢 | Python |
 | [zhihu-python](https://github.com/egrcc/zhihu-python) | Python library for fetching Zhihu questions, answers, users and collections | 2,333 | 🔴 | Python |
 | [weibo_terminater](https://github.com/lucasjinreal/weibo_terminater) | Weibo crawler for posts, comments and followers | 2,312 | 🔴 | Python |
 | [AisenWeiBo](https://github.com/wangdan/AisenWeiBo) | Third-party Android client for Sina Weibo | 1,873 | 🟡 | Java |
-| [Hydrogen](https://github.com/zhihulite/Hydrogen) | 一个基于luajvm开发的第三方知乎安卓客户端 | 1,811 | 🟢 | Lua |
+| [Hydrogen](https://github.com/zhihulite/Hydrogen) | 一个基于luajvm开发的第三方知乎安卓客户端 | 1,813 | 🟢 | Lua |
 | [WeiboSuperSpider](https://github.com/Python3Spiders/WeiboSuperSpider) | Weibo crawler toolbox for users, topics, comments and images | 1,708 | 🟢 | Python |
 | [WeiBo (wenmingvs)](https://github.com/wenmingvs/WeiBo) | Third-party Android client for Sina Weibo | 1,596 | 🔴 | Java |
-| [xhscrawl](https://github.com/submato/xhscrawl) | Xiaohongshu x-s signature reverse engineering and crawler | 1,541 | 🟢 |  |
-| [XHS-Spider](https://github.com/xisuo67/XHS-Spider) | Xiaohongshu data collector and image/video batch downloader | 1,456 | 🟢 |  |
-| [social-media-copilot](https://github.com/iszhouhua/social-media-copilot) | Browser extension that collects Xiaohongshu, Douyin and Kuaishou data with an API | 1,408 | 🟢 | TypeScript |
+| [xhscrawl](https://github.com/submato/xhscrawl) | Xiaohongshu x-s signature reverse engineering and crawler | 1,542 | 🟢 |  |
+| [XHS-Spider](https://github.com/xisuo67/XHS-Spider) | Xiaohongshu data collector and image/video batch downloader | 1,457 | 🟢 |  |
+| [social-media-copilot](https://github.com/iszhouhua/social-media-copilot) | Browser extension that collects Xiaohongshu, Douyin and Kuaishou data with an API | 1,409 | 🟢 | TypeScript |
 | [dog-fucked-zhihu](https://github.com/wintercn/dog-fucked-zhihu) | Zhihu account tool to back up answers, remove likes and bulk-edit answers | 1,313 | 🔴 | CSS |
 | [zhihu_spider (LiuRoy)](https://github.com/LiuRoy/zhihu_spider) | Zhihu user crawler | 1,296 | 🔴 | Python |
-| [xhshow](https://github.com/Cloxl/xhshow) | Pure-algorithm reimplementation of Xiaohongshu x-s, x-s-common and related signatures | 1,126 | 🟢 | Python |
+| [xhshow](https://github.com/Cloxl/xhshow) | Pure-algorithm reimplementation of Xiaohongshu x-s, x-s-common and related signatures | 1,125 | 🟢 | Python |
 | [stablog](https://github.com/YaoZeyuan/stablog) | Backs up and exports Weibo posts | 1,085 | 🟢 | JavaScript |
 | [zhihu-py3](https://github.com/7sDream/zhihu-py3) | Unofficial Zhihu Python API (archived; successor zhihu-oauth was DMCA'd) | 1,032 | 🗄️ | Python |
 | [zhihu-api](https://github.com/lzjun567/zhihu-api) | Zhihu API for Humans: unofficial Python client | 990 | 🔴 | Python |
@@ -759,14 +759,14 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [weibo-rss](https://github.com/zgq354/weibo-rss) | Turns Weibo accounts into RSS feeds | 848 | 🟢 | TypeScript |
 | [ScrapyDouban](https://github.com/baabaaox/ScrapyDouban) | Scrapy crawler for Douban Movies and Books | 789 | 🟡 | Python |
 | [LittleCrawler](https://github.com/pbeenigg/LittleCrawler) | Public data crawler for Xiaohongshu, Zhihu and Xianyu | 767 | 🟢 | Python |
-| [zhihu-minus-minus](https://github.com/huamurui/zhihu-minus-minus) | 知乎-- ｜zhihu-- ｜ zhihu-minus-minus｜一款轻量、简洁的第三方知乎客户端 | 738 | 🟢 | TypeScript |
+| [zhihu-minus-minus](https://github.com/huamurui/zhihu-minus-minus) | 知乎-- ｜zhihu-- ｜ zhihu-minus-minus｜一款轻量、简洁的第三方知乎客户端 | 743 | 🟢 | TypeScript |
 | [ZhuanLan](https://github.com/bxbxbai/ZhuanLan) | Unofficial Android client for Zhihu Zhuanlan columns | 721 | 🔴 | Java |
 | [xhs-cli](https://github.com/jackwener/xhs-cli) | Xiaohongshu command-line client for search, reading, likes and comments | 707 | 🟢 | Python |
-| [XHS_Downloader_Android](https://github.com/NEORUAA/XHS_Downloader_Android) | Android downloader for original Xiaohongshu images and videos | 668 | 🟢 | Kotlin |
+| [XHS_Downloader_Android](https://github.com/NEORUAA/XHS_Downloader_Android) | Android downloader for original Xiaohongshu images and videos | 671 | 🟢 | Kotlin |
 | [zhihu-download](https://github.com/chenluda/zhihu-download) | Converts Zhihu column articles to local Markdown files | 645 | 🟡 | Python |
 | [tofu](https://github.com/doufen-org/tofu) | Chrome extension that backs up Douban account data and exports to Excel | 630 | 🟡 | JavaScript |
 | [redbook](https://github.com/lucasygu/redbook) | CLI that reads and posts on Xiaohongshu (RedNote) through its private API | 552 | 🟢 | TypeScript |
-| [Emby.Plugins.Douban](https://github.com/AlifeLine/Emby.Plugins.Douban) | Emby metadata scraper plugin using Douban | 544 | 🟡 | C# |
+| [Emby.Plugins.Douban](https://github.com/AlifeLine/Emby.Plugins.Douban) | Emby metadata scraper plugin using Douban | 543 | 🟡 | C# |
 | [rss (zhu327)](https://github.com/zhu327/rss) | RSS generator for Weibo, WeChat Official Accounts and Zhihu Daily | 540 | 🗄️ | Python |
 | [AntSpider](https://github.com/csuldw/AntSpider) | Crawler for Douban movies, reviews, people and ratings | 503 | 🔴 | Python |
 | [Weibo-archiver](https://github.com/Chilfish/Weibo-archiver) | Userscript that exports and backs up Weibo posts | 494 | 🟢 | TypeScript |
@@ -777,7 +777,7 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [ZhiHuSpider](https://github.com/KKys/ZhiHuSpider) | Java crawler for Zhihu users, images and recommendations | 388 | 🔴 | Java |
 | [xhs_spider](https://github.com/xhs996/xhs_spider) | Xiaohongshu crawler with web and app shield algorithm reimplementation | 373 | 🟢 | Python |
 | [weibo-spider (yuki-lau)](https://github.com/yuki-lau/weibo-spider) | Java Sina Weibo crawler | 352 | 🔴 | Java |
-| [WeiboAlbumDownloader](https://github.com/hupo376787/WeiboAlbumDownloader) | C# downloader for all images, videos and Live Photos of a Weibo account | 351 | 🟢 | C# |
+| [WeiboAlbumDownloader](https://github.com/hupo376787/WeiboAlbumDownloader) | C# downloader for all images, videos and Live Photos of a Weibo account | 352 | 🟢 | C# |
 | [WeiboBlackList](https://github.com/yu961549745/WeiboBlackList) | Bulk-blocks Weibo users | 332 | 🔴 | Python |
 | [python_zhihu](https://github.com/ladingwu/python_zhihu) | Zhihu crawler for answers and images | 308 | 🔴 | Python |
 | [weibo-topic-spider](https://github.com/czy1999/weibo-topic-spider) | Weibo super topic crawler with word frequency and sentiment analysis | 297 | 🔴 | Python |
@@ -786,8 +786,8 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [weiboPicDownloader](https://github.com/yAnXImIN/weiboPicDownloader) | Downloads Weibo images without logging in | 271 | 🟡 | Java |
 | [zhihu-terminal](https://github.com/lizhemingi/zhihu-terminal) | Terminal client for Zhihu | 268 | 🔴 | Python |
 | [zhihu-api](https://github.com/syaning/zhihu-api) | Unofficial Node.js Zhihu API | 265 | 🗄️ | JavaScript |
+| [ZhiHuArchive](https://github.com/L-M-Sherlock/ZhiHuArchive) | Backs up your own Zhihu posts | 260 | 🟢 | HTML |
 | [RedCrack](https://github.com/Cialle/RedCrack) | Pure-Python reimplementation of all Xiaohongshu encrypted request parameters | 255 | 🟢 | Python |
-| [ZhiHuArchive](https://github.com/L-M-Sherlock/ZhiHuArchive) | Backs up your own Zhihu posts | 255 | 🟢 | HTML |
 | [ZhihuSpider (kong36088)](https://github.com/kong36088/ZhihuSpider) | Multithreaded Zhihu user crawler | 246 | 🔴 | Python |
 | [synology_video_station_douban_plugin](https://github.com/jswh/synology_video_station_douban_plugin) | Synology Video Station metadata plugin using Douban | 237 | 🔴 | PHP |
 | [weiboBatchFollow](https://github.com/nondanee/weiboBatchFollow) | Bulk-follows Weibo users to transfer a follow list | 235 | 🔴 |  |
@@ -804,8 +804,8 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [WeiboMsgBackupGUI](https://github.com/CnPaMeng/WeiboMsgBackupGUI) | GUI tool that backs up a Sina Weibo account's posts | 188 | 🔴 | Python |
 | [Zhihu_Zhuanlan_APIs](https://github.com/TonnyL/Zhihu_Zhuanlan_APIs) | Documentation of the Zhihu Zhuanlan (columns) private API | 188 | 🗄️ |  |
 | [doubanapi](https://github.com/kxy000/doubanapi) | Backup of Douban API documentation | 180 | 🔴 |  |
+| [douban-to-imdb](https://github.com/f-is-h/douban-to-imdb) | Exports Douban movie ratings to IMDb and Trakt | 178 | 🟢 | Python |
 | [weibo (cndiandian)](https://github.com/cndiandian/weibo) | Subscribes to Weibo posts and syncs them to Telegram | 178 | 🟡 | Python |
-| [douban-to-imdb](https://github.com/f-is-h/douban-to-imdb) | Exports Douban movie ratings to IMDb and Trakt | 177 | 🟢 | Python |
 | [WeiboImageReverse](https://github.com/fei-ke/WeiboImageReverse) | Chrome extension that finds the poster of a Weibo image from its URL | 176 | 🔴 | JavaScript |
 | [tiny-red-book](https://github.com/SmileSmith/tiny-red-book) | Xiaohongshu data scraper | 174 | 🔴 | JavaScript |
 | [Passer-zhihu](https://github.com/l-passer/Passer-zhihu) | Python Zhihu reader | 172 | 🔴 | Python |
@@ -813,17 +813,17 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [ZhiHu (wangqifan)](https://github.com/wangqifan/ZhiHu) | Zhihu crawler | 171 | 🔴 | C# |
 | [WeiboCrawler](https://github.com/XWang20/WeiboCrawler) | Cookie-free Weibo crawler for users, posts, comments and reposts | 168 | 🔴 | Python |
 | [ZhihuSpider (AlexTan)](https://github.com/AlexTan-b-z/ZhihuSpider) | Distributed Zhihu crawler with Scrapy and Redis | 168 | 🔴 | Python |
+| [WeiBoCrawler](https://github.com/zhouyi207/WeiBoCrawler) | Weibo data collector | 164 | 🟢 | Rust |
 | [douban-group-spider](https://github.com/kaito-kidd/douban-group-spider) | Crawler for Douban group posts | 163 | 🔴 | Python |
-| [WeiBoCrawler](https://github.com/zhouyi207/WeiBoCrawler) | Weibo data collector | 163 | 🟢 | Rust |
 | [zhihu-copy-as-markdown](https://github.com/Howardzhangdqs/zhihu-copy-as-markdown) | Copies Zhihu articles and answers as Markdown | 162 | 🟡 | HTML |
-| [douban-api-rs](https://github.com/cxfksword/douban-api-rs) | Simple Douban API for scraping movie metadata in Jellyfin | 148 | 🗄️ | Rust |
+| [douban-api-rs](https://github.com/cxfksword/douban-api-rs) | Simple Douban API for scraping movie metadata in Jellyfin | 149 | 🗄️ | Rust |
 | [WeiboSpider (CharesFang)](https://github.com/CharesFang/WeiboSpider) | Scrapy-based Sina Weibo crawler | 136 | 🔴 | Python |
 | [doufen](https://github.com/tabris17/doufen) | Backs up Douban account data locally for offline browsing | 133 | 🗄️ | Python |
 | [xhs_simple_crawler](https://github.com/charstal/xhs_simple_crawler) | Simple Xiaohongshu crawler | 131 | 🗄️ | Python |
 | [xhs (2044145178)](https://github.com/2044145178/xhs) | Xiaohongshu API wrapper for crawling | 123 | 🟡 | JavaScript |
 | [zhihu-rss](https://github.com/SimplyY/zhihu-rss) | Unofficial Zhihu client that turns user activity into RSS | 123 | 🔴 | Python |
 | [ANNO](https://github.com/NdYAG/ANNO) | Third-party Douban reading notes client | 101 | 🔴 | JavaScript |
-| [WeiboApis](https://github.com/cv-cat/WeiboApis) | Reverse-engineered Weibo request algorithms | 67 | 🟢 | Python |
-| [ZhihuApis](https://github.com/cv-cat/ZhihuApis) | Reverse-engineered Zhihu request signing algorithms | 61 | 🟢 | JavaScript |
+| [WeiboApis](https://github.com/cv-cat/WeiboApis) | Reverse-engineered Weibo request algorithms | 68 | 🟢 | Python |
+| [ZhihuApis](https://github.com/cv-cat/ZhihuApis) | Reverse-engineered Zhihu request signing algorithms | 62 | 🟢 | JavaScript |
 | [Huzai](https://github.com/Kanezikiiu/Huzai) | Unofficial third-party Android client for the Hupu community | 55 | 🟢 | Kotlin |
 | [zhihuapi-py](https://github.com/syaning/zhihuapi-py) | Unofficial API for Zhihu | 46 | 🗄️ | Python |
