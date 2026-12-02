@@ -1036,5 +1036,17 @@
   "name": "Sonic-Generations-Recomp",
   "removed": "2026-11-30",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Sxip/critters",
+  "name": "critters",
+  "removed": "2026-12-02",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Hattorius/Tradingview-ticker",
+  "name": "Tradingview-ticker",
+  "removed": "2026-12-02",
+  "reason": "not found on GitHub"
  }
 ]
