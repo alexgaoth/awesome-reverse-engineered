@@ -1048,5 +1048,11 @@
   "name": "Tradingview-ticker",
   "removed": "2026-12-02",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/troikoss/speed-re",
+  "name": "Need decomp",
+  "removed": "2026-12-03",
+  "reason": "not found on GitHub"
  }
 ]
