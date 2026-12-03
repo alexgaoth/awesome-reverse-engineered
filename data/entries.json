@@ -142757,6 +142757,27 @@
   "added": "2026-10-11"
  },
  {
+  "name": "King's Valley II",
+  "url": "https://github.com/wagenheimer/kings-valley-2",
+  "desc": "Open-source C# reconstruction of the 1988 Konami MSX puzzle platformer; extracts graphics, stages and audio from the player's own cartridge.",
+  "category": "Game Decompilations & Reimplementations",
+  "subcategory": "Engine Reimplementations",
+  "stars": 3,
+  "archived": false,
+  "pushed": "2026-12-02",
+  "lang": "C#",
+  "license": "MIT",
+  "topics": [
+   "msx",
+   "konami",
+   "monogame",
+   "remake",
+   "game-port",
+   "reverse-engineering"
+  ],
+  "added": "2026-12-02"
+ },
+ {
   "name": "Kinoko",
   "url": "https://github.com/vabold/Kinoko",
   "desc": "Reimplementation of Mario Kart Wii's physics engine in C++",
