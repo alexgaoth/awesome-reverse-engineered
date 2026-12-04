@@ -1054,5 +1054,53 @@
   "name": "Need decomp",
   "removed": "2026-12-03",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/roomi-fields/gemini-notebook-mcp",
+  "name": "notebooklm-mcp (roomi-fields)",
+  "removed": "2026-12-04",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/sal063/AC6_recomp",
+  "name": "Ace Combat 6: Fires of Liberation",
+  "removed": "2026-12-04",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/sal063/Ace-Combat-X-Recompilation",
+  "name": "Ace-Combat-X-Recompilation",
+  "removed": "2026-12-04",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/khasinski/rage-racer-pc",
+  "name": "Rage Racer port",
+  "removed": "2026-12-04",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/mahmoud-mess/tekken6-recomp",
+  "name": "Tekken 6 (tekken6-recomp)",
+  "removed": "2026-12-04",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Ekspym/Tekken6-native-online",
+  "name": "Tekken6-native-online",
+  "removed": "2026-12-04",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Ekspym/tekken6-native-online-source",
+  "name": "tekken6-native-online-source",
+  "removed": "2026-12-04",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/miumiupy98-art/miuread-koreader",
+  "name": "MiuRead",
+  "removed": "2026-12-04",
+  "reason": "not found on GitHub"
  }
 ]
