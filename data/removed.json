@@ -1102,5 +1102,17 @@
   "name": "MiuRead",
   "removed": "2026-12-04",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/LimitedStopSoftware/Creatures-2-Decompilation",
+  "name": "Creatures 2",
+  "removed": "2026-12-05",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/khasinski/rage-racer-decomp",
+  "name": "Rage Racer",
+  "removed": "2026-12-05",
+  "reason": "not found on GitHub"
  }
 ]
