@@ -301804,5 +301804,24 @@
    "reverse-engineering"
   ],
   "added": "2026-11-17"
+ },
+ {
+  "name": "Printing Press Library",
+  "url": "https://github.com/mvanhorn/printing-press-library",
+  "desc": "600+ unofficial API client CLIs in Go, some built from captured web traffic (ESPN, Google Flights)",
+  "category": "Unofficial Web/App API Clients",
+  "subcategory": "Other APIs",
+  "stars": 2185,
+  "archived": false,
+  "pushed": "2026-12-07",
+  "lang": "Go",
+  "license": "Apache-2.0",
+  "topics": [
+   "awesome-cli",
+   "cli",
+   "cli-tools",
+   "mcp-servers"
+  ],
+  "added": "2026-12-07"
  }
 ]
