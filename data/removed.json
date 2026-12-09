@@ -1126,5 +1126,17 @@
   "name": "Sorapointa",
   "removed": "2026-12-06",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/TQZHR/grok2api",
+  "name": "grok2api",
+  "removed": "2026-12-09",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/TQZHR/deepseek2api",
+  "name": "deepseek2api",
+  "removed": "2026-12-09",
+  "reason": "not found on GitHub"
  }
 ]
