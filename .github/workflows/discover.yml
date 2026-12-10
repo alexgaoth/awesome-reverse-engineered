@@ -1,0 +1,74 @@
+name: Weekly discovery
+
+# Searches GitHub for reverse-engineering projects created in the last 60
+# days (scripts/discover.py) and opens a PR that adds up to 40 candidates to
+# data/entries.json for review. It never merges: a maintainer
+# deletes the rows they reject and merges. Rejected repos stay in
+# data/discover-seen.json and are not proposed again.
+#
+# While a discovery PR is open, the run does nothing, so the same repos are
+# not proposed twice.
+#
+# Token: REFRESH_TOKEN if set (PRs are then authored by the owner), else the
+# built-in GITHUB_TOKEN, as in refresh.yml.
+
+on:
+  schedule:
+    - cron: "41 8 * * 0"   # Sundays 08:41 UTC: after the 06:17 nightly refresh, away from the Monday digest
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: discovery
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TOKEN: ${{ secrets.REFRESH_TOKEN || github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.REFRESH_TOKEN || github.token }}
+
+      - name: Skip if a discovery PR is still open
+        id: open
+        env:
+          GH_TOKEN: ${{ env.TOKEN }}
+        run: |
+          n=$(gh pr list --state open --limit 100 --json headRefName \
+                -q '[.[] | select(.headRefName | startswith("bot/discover-"))] | length')
+          echo "open=$n" >> "$GITHUB_OUTPUT"
+          if [ "$n" != "0" ]; then echo "A discovery PR is still open: nothing to do."; fi
+
+      - name: Search GitHub for new projects
+        id: search
+        if: steps.open.outputs.open == '0'
+        env:
+          GITHUB_TOKEN: ${{ env.TOKEN }}
+        run: python3 scripts/discover.py
+
+      - name: Open PR (never merged automatically)
+        if: steps.open.outputs.open == '0'
+        env:
+          GH_TOKEN: ${{ env.TOKEN }}
+        run: |
+          n="${{ steps.search.outputs.proposed }}"
+          if [ -z "$n" ] || [ "$n" = "0" ] || git diff --quiet -- data/entries.json data/discover-seen.json; then
+            echo "No new candidates."
+            exit 0
+          fi
+          branch="bot/discover-$(date -u +%Y%m%d-%H%M)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add data/entries.json data/discover-seen.json
+          git commit -q -m "Discovery $(date -u +%Y-%m-%d): $n candidates for review"
+          git push -q origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "New projects found $(date -u +%Y-%m-%d): $n to review" --body-file discover-summary.md
