@@ -6,8 +6,8 @@ last WINDOW days with at least FLOOR stars. Drops repos that are already in
 data/entries.json, were removed (data/removed.json), were proposed before
 (data/discover-seen.json), are forks or archived, or match the scope filter
 (the README's "Left out on purpose" list), and sets aside AI tools that
-"reverse engineer any video" (OFF_TOPIC). The rest are ranked by stars, boosted
-when a specific query found them, and at most CAP are taken, at most half of
+"reverse engineer any video" (OFF_TOPIC). The rest are ranked by stars (outside
+games, repos a specific query found come first), and at most CAP are taken, at most half of
 them game projects while others wait. They are appended to data/entries.json
 with a category guessed from the most similar existing entries, and their URLs
 are recorded in data/discover-seen.json, so a rejected candidate is not
@@ -45,21 +45,20 @@ QUERIES = [
     "topic:unofficial-api", "topic:private-api", "topic:undocumented-api", "topic:interoperability",
     '"reverse engineered" in:description', '"reverse engineering" in:description',
     "decompilation in:description", "decomp in:description",
-    "recompilation in:description", "reimplementation in:description", '"clean-room" in:description',
+    "recompilation in:description", "reimplementation in:description",
     '"unofficial api" in:description', '"undocumented api" in:description', '"private api" in:description',
     '"unofficial client" in:description', '"local control" in:description',
     '"cloud-free" in:description', '"server emulator" in:description', '"private server" in:description',
 ]
-# Queries whose hits are almost always interoperability work. Broad ones ("reverse engineering", "clean-room")
-# also catch AI tools that use the words loosely, so a hit from a specific query ranks as if it had SPECIFIC_BOOST
-# times the stars.
+# Queries whose hits are almost always interoperability work. Broad ones ("reverse engineering", "recompilation")
+# also catch AI tools and products that use the words loosely, so repos a specific query found are proposed first.
+# ("clean-room" is not searched at all: on 2026-12-10 it found mostly SaaS clones and AI tools.)
 SPECIFIC = {"topic:reverse-engineered", "topic:protocol-reverse-engineering", "topic:decomp", "topic:matching-decompilation",
             "topic:source-port", "topic:unofficial-api", "topic:private-api", "topic:undocumented-api",
             "topic:interoperability", "decomp in:description", '"unofficial api" in:description',
             '"undocumented api" in:description', '"private api" in:description', '"unofficial client" in:description',
             '"local control" in:description', '"server emulator" in:description',
             '"private server" in:description'}
-SPECIFIC_BOOST = 5
 
 # The README's "Left out on purpose" list: exploits and jailbreaks, security or certificate-pinning
 # bypasses, decryption tools, cheats, DRM or paywall removal, CAPTCHA solvers, account bots and
@@ -201,6 +200,8 @@ def main():
     found, hits = {}, collections.defaultdict(list)
     if a.cache and os.path.exists(a.cache):
         found, hits = json.load(open(a.cache))
+        hits = {k: [q for q in v if q in QUERIES] for k, v in hits.items()}  # queries removed since the cache was made
+        found = {k: it for k, it in found.items() if hits[k]}
     else:
         for q in QUERIES:
             n = 0
@@ -216,10 +217,10 @@ def main():
     def found_by(k):  # the query to show: the first specific one, else the first
         return next((q for q in hits[k] if q in SPECIFIC), hits[k][0])
 
-    def rank(it):
+    def rank(it):  # highest stars first; outside games, repos a specific query found come before the rest
         k = norm(it["html_url"])
-        boost = SPECIFIC_BOOST if any(q in SPECIFIC for q in hits[k]) else 1
-        return (-it["stargazers_count"] * boost, it["full_name"].lower())
+        broad = guess[k][0] != GAMES and not any(q in SPECIFIC for q in hits[k])
+        return (broad, -it["stargazers_count"], it["full_name"].lower())
 
     drops = collections.Counter()
     excluded, offtopic, cands = [], [], []
@@ -246,7 +247,7 @@ def main():
     guesser = Guesser(entries)
     guess = {norm(it["html_url"]): guesser.guess(it["name"], it.get("description") or "", it.get("topics") or [])
              for it in cands}
-    # Highest stars first (boosted for specific queries), with at most GAME_SHARE of the slots for game
+    # Highest stars first (outside games, specific-query hits first), with at most GAME_SHARE of the slots for game
     # projects while others are waiting.
     cands.sort(key=rank)
     games = [it for it in cands if guess[norm(it["html_url"])][0] == GAMES]
@@ -271,8 +272,8 @@ def main():
          f"- Found: {len(found):,} repos.",
          "- Dropped: " + (", ".join(f"{n:,} {r}" for r, n in drops.most_common()) or "none") + ".",
          "- Proposed here: none." if not new else
-         f"- Proposed here: {len(new)}, highest stars first (×{SPECIFIC_BOOST} for repos that a specific query found, "
-         f"such as \"unofficial client\" or \"local control\"), at most {a.cap} per run and at most "
+         f"- Proposed here: {len(new)}, highest stars first (outside games, repos that a specific query such as "
+         f"\"unofficial client\" or \"local control\" found come first); at most {a.cap} per run and at most "
          f"{int(a.cap * GAME_SHARE)} game projects while others wait." +
          (f" Another {deferred:,} did not fit; they come back on later runs until they are {a.window} days old."
           if deferred else ""), ""]
