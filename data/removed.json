@@ -1198,5 +1198,11 @@
   "name": "The Terminator: SkyNET (skynet-godot)",
   "removed": "2026-12-12",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://codeberg.org/aryan-sinhala349/kh-com",
+  "name": "kh-com",
+  "removed": "2026-12-13",
+  "reason": "unreachable on 3 runs"
  }
 ]
