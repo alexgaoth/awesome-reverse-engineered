@@ -1204,5 +1204,23 @@
   "name": "kh-com",
   "removed": "2026-12-13",
   "reason": "unreachable on 3 runs"
+ },
+ {
+  "url": "https://github.com/roscoe81/Aircon-Controller",
+  "name": "Aircon-Controller",
+  "removed": "2026-12-15",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Mahooked/wmw-decomp",
+  "name": "Disney's Where's My Water? decomp",
+  "removed": "2026-12-15",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/donyst/fca-unofficial",
+  "name": "fca-unofficial",
+  "removed": "2026-12-15",
+  "reason": "not found on GitHub"
  }
 ]
