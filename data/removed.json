@@ -1222,5 +1222,23 @@
   "name": "fca-unofficial",
   "removed": "2026-12-15",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/HiroStuff/bhair-alpha",
+  "name": "Brawlhalla v0.2.1 alpha decomp",
+  "removed": "2026-12-16",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Primitheus/rumbledecomp",
+  "name": "Rumble Fighter",
+  "removed": "2026-12-16",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/MaxDeadBear/Re-Cherry",
+  "name": "Re-Cherry",
+  "removed": "2026-12-16",
+  "reason": "not found on GitHub"
  }
 ]
