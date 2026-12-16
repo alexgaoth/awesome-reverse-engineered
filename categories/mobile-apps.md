@@ -16,7 +16,7 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [SmartisanMusic-Revived](https://github.com/Mangi-11/SmartisanMusic-Revived) | Revives the discontinued Smartisan Music app via reverse engineering and a modern rewrite | 475 | 🟢 | Kotlin |
+| [SmartisanMusic-Revived](https://github.com/Mangi-11/SmartisanMusic-Revived) | Revives the discontinued Smartisan Music app via reverse engineering and a modern rewrite | 476 | 🟢 | Kotlin |
 | [ViPERFX_RE](https://github.com/AndroidAudioMods/ViPERFX_RE) | Open reimplementation of the ViPER4Android FX audio effect library via reverse engineering | 336 | 🟡 | C |
 | [drona](https://github.com/v-adhithyan/drona) | Reverse-engineered Inshorts Android app with modifications | 15 | 🔴 | Kotlin |
 | [nokia8-evenwell](https://github.com/julKali/nokia8-evenwell) | Decompiled com.evenwell preinstalled packages on Nokia 8 phones revealing data collection | 12 | 🔴 |  |
@@ -26,24 +26,24 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [ipatool](https://github.com/majd/ipatool) | CLI that searches and downloads App Store IPAs using Apple's private store APIs | 12,729 | 🟢 | Go |
-| [YalpStore](https://github.com/yeriomin/YalpStore) | Android app that downloads APKs directly from Google Play | 2,564 | 🔴 | Java |
+| [ipatool](https://github.com/majd/ipatool) | CLI that searches and downloads App Store IPAs using Apple's private store APIs | 12,744 | 🟢 | Go |
+| [YalpStore](https://github.com/yeriomin/YalpStore) | Android app that downloads APKs directly from Google Play | 2,563 | 🔴 | Java |
 | [DLiPA](https://github.com/AhmedBafkir/DLiPA) | iOS app to download and install App Store IPAs, inspired by ipatool | 1,069 | 🟢 |  |
 | [googleplay-api](https://github.com/egirault/googleplay-api) | Unofficial Google Play Python API | 896 | 🗄️ | Python |
-| [raccoon4](https://github.com/onyxbits/raccoon4) | Raccoon: desktop APK downloader for Google Play | 762 | 🟡 | Java |
-| [ipatool-py](https://github.com/NyaMisty/ipatool-py) | Python ipatool for downloading IPAs from the App Store | 734 | 🟢 | Python |
+| [raccoon4](https://github.com/onyxbits/raccoon4) | Raccoon: desktop APK downloader for Google Play | 763 | 🟡 | Java |
+| [ipatool-py](https://github.com/NyaMisty/ipatool-py) | Python ipatool for downloading IPAs from the App Store | 733 | 🟢 | Python |
 | [gplaydl](https://github.com/rehmatworks/gplaydl) | Command-line Google Play APK downloader | 720 | 🟢 | Python |
-| [ipaverse](https://github.com/bahattinkoc/ipaverse) | macOS app to download, re-sign and sideload App Store apps | 701 | 🟢 | Swift |
+| [ipaverse](https://github.com/bahattinkoc/ipaverse) | macOS app to download, re-sign and sideload App Store apps | 700 | 🟢 | Swift |
+| [IPA_Downloader](https://github.com/kda2495/IPA_Downloader) | Script to purchase and download App Store apps, including removed ones | 458 | 🟢 | PowerShell |
 | [IPARanger](https://github.com/0xkuj/IPARanger) | GUI for ipatool on iOS | 457 | 🟢 | Objective-C |
-| [IPA_Downloader](https://github.com/kda2495/IPA_Downloader) | Script to purchase and download App Store apps, including removed ones | 453 | 🟢 | PowerShell |
 | [Raccoon](https://github.com/onyxbits/Raccoon) | Google Play desktop client (legacy Raccoon) | 348 | 🔴 | Java |
 | [apk-downloader](https://github.com/Lekensteyn/apk-downloader) | Chrome extension that downloads APKs from Google Play | 340 | 🟡 | JavaScript |
-| [gplay-apk-downloader](https://github.com/alltechdev/gplay-apk-downloader) | Downloads APK files directly from the Google Play Store | 337 | 🟢 | Python |
-| [ipatool.js](https://github.com/wf021325/ipatool.js) | JavaScript implementation of ipatool | 315 | 🟢 | JavaScript |
+| [gplay-apk-downloader](https://github.com/alltechdev/gplay-apk-downloader) | Downloads APK files directly from the Google Play Store | 338 | 🟢 | Python |
+| [ipatool.js](https://github.com/wf021325/ipatool.js) | JavaScript implementation of ipatool | 316 | 🟢 | JavaScript |
 | [android-market-api-php](https://github.com/vincentkoc/android-market-api-php) | PHP implementation of the Android Market API | 235 | 🗄️ | PHP |
 | [Google-Play-Store-API](https://github.com/thetutlage/Google-Play-Store-API) | Unofficial Google Play Store API | 159 | 🔴 | PHP |
 | [apkd](https://github.com/kiber-io/apkd) | APK downloader for several stores | 136 | 🗄️ | Python |
-| [ipatool-ios](https://github.com/dlevi309/ipatool-ios) | On-device iOS command-line ipatool | 126 | 🟡 | Swift |
+| [ipatool-ios](https://github.com/dlevi309/ipatool-ios) | On-device iOS command-line ipatool | 127 | 🟡 | Swift |
 | [apkmirror-downloader](https://github.com/tanishqmanuja/apkmirror-downloader) | Downloads apps from APKMirror | 98 | 🟢 | TypeScript |
 | [ApplePackage](https://github.com/Lakr233/ApplePackage) | Swift library and CLI reimplementation of ipatool | 91 | 🟢 | Swift |
 | [supermarket](https://github.com/jberkel/supermarket) | Ruby client for the reverse-engineered Android Market (Google Play) API | 89 | 🗄️ | Ruby |
@@ -66,13 +66,13 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [zwift-offline](https://github.com/zoffline/zwift-offline) | Offline server reimplementation for the Zwift cycling app | 1,466 | 🟢 | Python |
+| [zwift-offline](https://github.com/zoffline/zwift-offline) | Offline server reimplementation for the Zwift cycling app | 1,467 | 🟢 | Python |
 | [python-myfitnesspal](https://github.com/coddingtonbear/python-myfitnesspal) | Access MyFitnessPal meal tracking data programmatically | 876 | 🟡 | Python |
 | [peloton-to-garmin](https://github.com/philosowaffle/peloton-to-garmin) | Converts Peloton workouts via the unofficial API and uploads them to Garmin Connect | 360 | 🟢 | C# |
 | [peloton-client-library](https://github.com/geudrik/peloton-client-library) | Python client for parts of the Peloton API | 231 | 🔴 | Python |
 | [nrc-exporter](https://github.com/yasoob/nrc-exporter) | Downloads Nike Run Club runs via its private API and converts to GPX | 165 | 🟢 | Python |
 | [garmin-connect](https://github.com/abrander/garmin-connect) | Go client for the unofficial reverse-engineered Garmin Connect API | 153 | 🗄️ | Go |
-| [cronometer-api-mcp](https://github.com/rwestergren/cronometer-api-mcp) | MCP server for Cronometer nutrition tracking via the mobile REST API | 83 | 🟢 | Python |
+| [cronometer-api-mcp](https://github.com/rwestergren/cronometer-api-mcp) | MCP server for Cronometer nutrition tracking via the mobile REST API | 84 | 🟢 | Python |
 | [yazio-mcp](https://github.com/fliptheweb/yazio-mcp) | Unofficial MCP server for Yazio nutrition data | 81 | 🟢 | TypeScript |
 | [zwift-client](https://github.com/jsmits/zwift-client) | Python client for the Zwift mobile API | 62 | 🟢 | Python |
 | [crono-vision](https://github.com/felixmelanson/crono-vision) | Photo food logging via Cronometer's undocumented mobile API (CLI and serverless) | 31 | 🟢 | Python |
@@ -87,37 +87,37 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [revanced-manager](https://github.com/ReVanced/revanced-manager) | ReVanced Manager: Android app that patches apps with ReVanced patches | 30,447 | 🟢 | Kotlin |
-| [Metrolist](https://github.com/MetrolistGroup/Metrolist) | YouTube Music client for Android using the InnerTube API | 16,221 | 🟢 | Kotlin |
-| [LibreTube](https://github.com/libre-tube/LibreTube) | Alternative YouTube frontend for Android using Piped | 13,180 | 🟢 | Kotlin |
-| [morphe-manager](https://github.com/MorpheApp/morphe-manager) | Morphe: Android app patcher derived from ReVanced | 11,607 | 🟢 | Kotlin |
-| [VancedManager](https://github.com/TeamVanced/VancedManager) | Installer for YouTube Vanced, the patched YouTube client (archived) | 8,105 | 🗄️ | Kotlin |
-| [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module) | Builds ReVanced APKs and Magisk modules daily | 7,781 | 🟢 | Shell |
-| [uYouPlus](https://github.com/qnblackcat/uYouPlus) | Tweaked YouTube app for iOS with background play and no ads | 7,541 | 🗄️ | Logos |
+| [revanced-manager](https://github.com/ReVanced/revanced-manager) | ReVanced Manager: Android app that patches apps with ReVanced patches | 30,454 | 🟢 | Kotlin |
+| [Metrolist](https://github.com/MetrolistGroup/Metrolist) | YouTube Music client for Android using the InnerTube API | 16,265 | 🟢 | Kotlin |
+| [LibreTube](https://github.com/libre-tube/LibreTube) | Alternative YouTube frontend for Android using Piped | 13,182 | 🟢 | Kotlin |
+| [morphe-manager](https://github.com/MorpheApp/morphe-manager) | Morphe: Android app patcher derived from ReVanced | 11,642 | 🟢 | Kotlin |
+| [VancedManager](https://github.com/TeamVanced/VancedManager) | Installer for YouTube Vanced, the patched YouTube client (archived) | 8,104 | 🗄️ | Kotlin |
+| [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module) | Builds ReVanced APKs and Magisk modules daily | 7,782 | 🟢 | Shell |
+| [uYouPlus](https://github.com/qnblackcat/uYouPlus) | Tweaked YouTube app for iOS with background play and no ads | 7,540 | 🗄️ | Logos |
 | [PipePipe](https://github.com/InfinityLoop1308/PipePipe) | NewPipe-based client for YouTube, Bilibili and other services | 7,467 | 🟢 | Shell |
-| [InnerTune](https://github.com/z-huang/InnerTune) | Material 3 YouTube Music client for Android using the InnerTube API | 6,167 | 🟡 | Kotlin |
-| [morphe-patches](https://github.com/MorpheApp/morphe-patches) | Patch collection for the Morphe patcher | 5,625 | 🟢 | Java |
-| [Infinity-For-Reddit](https://github.com/Docile-Alligator/Infinity-For-Reddit) | Infinity: third-party Reddit client for Android | 5,552 | 🟢 | Java |
-| [revanced-patches-template](https://github.com/ReVanced/revanced-patches-template) | Template for writing ReVanced patches | 4,599 | 🟢 | Kotlin |
-| [revanced-patcher](https://github.com/ReVanced/revanced-patcher) | Bytecode patcher library behind ReVanced | 3,570 | 🟢 | Kotlin |
+| [InnerTune](https://github.com/z-huang/InnerTune) | Material 3 YouTube Music client for Android using the InnerTube API | 6,165 | 🟡 | Kotlin |
+| [morphe-patches](https://github.com/MorpheApp/morphe-patches) | Patch collection for the Morphe patcher | 5,641 | 🟢 | Java |
+| [Infinity-For-Reddit](https://github.com/Docile-Alligator/Infinity-For-Reddit) | Infinity: third-party Reddit client for Android | 5,553 | 🟢 | Java |
+| [revanced-patches-template](https://github.com/ReVanced/revanced-patches-template) | Template for writing ReVanced patches | 4,597 | 🟢 | Kotlin |
+| [revanced-patcher](https://github.com/ReVanced/revanced-patcher) | Bytecode patcher library behind ReVanced | 3,573 | 🟢 | Kotlin |
 | [YTMusicUltimate](https://github.com/dayanch96/YTMusicUltimate) | The best tweak for YouTube Music iOS. | 2,743 | 🟢 | C |
-| [bilibili TV 1.6.6 repair](https://github.com/qidian55/bilibilitv1.6.6-repair) | Patched classic Bilibili TV 1.6.6 Android client that works again | 2,647 | 🟢 | Smali |
-| [revanced-patches](https://github.com/inotia00/revanced-patches) | ReVanced Extended patches for YouTube and YouTube Music (archived) | 2,243 | 🗄️ | Java |
-| [ZerotierFix](https://github.com/kaaass/ZerotierFix) | Unofficial ZeroTier Android client patched from the official client | 2,215 | 🟡 | Java |
+| [bilibili TV 1.6.6 repair](https://github.com/qidian55/bilibilitv1.6.6-repair) | Patched classic Bilibili TV 1.6.6 Android client that works again | 2,646 | 🟢 | Smali |
+| [revanced-patches](https://github.com/inotia00/revanced-patches) | ReVanced Extended patches for YouTube and YouTube Music (archived) | 2,242 | 🗄️ | Java |
+| [ZerotierFix](https://github.com/kaaass/ZerotierFix) | Unofficial ZeroTier Android client patched from the official client | 2,216 | 🟡 | Java |
 | [MiPushFramework](https://github.com/MiPushFramework/MiPushFramework) | Standalone framework that lets apps use Xiaomi push without MIUI | 2,201 | 🔴 | Java |
-| [revanced-patches](https://github.com/anddea/revanced-patches) | Third-party ReVanced patch collection | 1,979 | 🟢 | Java |
-| [continuum](https://github.com/cygnusx-1-org/continuum) | Continuation of Infinity for Reddit using user-supplied API keys | 1,833 | 🟢 | Java |
-| [Apollo-Reborn](https://github.com/Apollo-Reborn/Apollo-Reborn) | iOS tweak that revives the Apollo Reddit app with user API keys and unlocked features | 1,649 | 🟢 | Logos |
-| [revanced-cli](https://github.com/ReVanced/revanced-cli) | Command-line tool for applying ReVanced patches to APKs | 1,596 | 🟢 | Kotlin |
+| [revanced-patches](https://github.com/anddea/revanced-patches) | Third-party ReVanced patch collection | 1,981 | 🟢 | Java |
+| [continuum](https://github.com/cygnusx-1-org/continuum) | Continuation of Infinity for Reddit using user-supplied API keys | 1,835 | 🟢 | Java |
+| [Apollo-Reborn](https://github.com/Apollo-Reborn/Apollo-Reborn) | iOS tweak that revives the Apollo Reddit app with user API keys and unlocked features | 1,650 | 🟢 | Logos |
+| [revanced-cli](https://github.com/ReVanced/revanced-cli) | Command-line tool for applying ReVanced patches to APKs | 1,597 | 🟢 | Kotlin |
 | [instafel](https://github.com/mamiiblt/instafel) | Instafel: patched Instagram alpha builds with extra features | 1,295 | 🟢 | Java |
 | [HMSPush](https://github.com/fei-ke/HMSPush) | Xposed module that enables Huawei HMS push on non-Huawei Android devices | 831 | 🟢 | Kotlin |
 | [smartisan-launcher-maintained](https://github.com/rianlu/smartisan-launcher-maintained) | Unofficial maintained Smartisan launcher patched for newer Android | 785 | 🟢 | Smali |
 | [revanced-integrations](https://github.com/ReVanced/revanced-integrations) | Classes merged into patched apps by the ReVanced patcher (archived) | 742 | 🗄️ | Java |
-| [Square](https://github.com/Lelonio/Square) | Unofficial YouTube Music / Spotify client for Android with audio effects | 719 | 🟢 | Kotlin |
+| [Square](https://github.com/Lelonio/Square) | Unofficial YouTube Music / Spotify client for Android with audio effects | 721 | 🟢 | Kotlin |
 | [rvx-builder](https://github.com/inotia00/rvx-builder) | Node.js builder for ReVanced Extended APKs (archived) | 710 | 🗄️ | JavaScript |
 | [ytermusic](https://github.com/ccgauche/ytermusic) | Terminal YouTube Music client | 704 | 🟢 | Rust |
 | [lite](https://github.com/vtosters/lite) | Modified VK Android client | 641 | 🗄️ | Smali |
-| [Smartisan-original-launcher](https://github.com/RANH-F/Smartisan-original-launcher) | Makes the original Smartisan Launcher run again on modern Android | 513 | 🟢 | Smali |
+| [Smartisan-original-launcher](https://github.com/RANH-F/Smartisan-original-launcher) | Makes the original Smartisan Launcher run again on modern Android | 520 | 🟢 | Smali |
 | [RedditFilter](https://github.com/level3tjg/RedditFilter) | iOS tweak that filters unwanted content from the Reddit app | 372 | 🟡 | Logos |
 | [SmartisanWeather-Revived](https://github.com/Mangi-11/SmartisanWeather-Revived) | Reverse-engineered and rewritten Smartisan Weather app with a new weather data source | 312 | 🟢 | Kotlin |
 | [SmartisanOS_APP_Port](https://github.com/People-11/SmartisanOS_APP_Port) | Ports of Smartisan OS apps to other Android devices | 255 | 🟢 |  |
