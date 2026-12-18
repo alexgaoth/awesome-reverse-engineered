@@ -1252,5 +1252,17 @@
   "name": "live-room-watcher",
   "removed": "2026-12-17",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Veradictus/Thief3-Decomp",
+  "name": "Thief: Deadly Shadows",
+  "removed": "2026-12-18",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Jhuyghue/donburi-recomp",
+  "name": "TwinBee Paradise in Donburi Shima",
+  "removed": "2026-12-18",
+  "reason": "not found on GitHub"
  }
 ]
