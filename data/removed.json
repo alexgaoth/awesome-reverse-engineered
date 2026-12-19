@@ -1264,5 +1264,11 @@
   "name": "TwinBee Paradise in Donburi Shima",
   "removed": "2026-12-18",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/NotAn127/SM64-PC-Port-WebGL",
+  "name": "Super Mario 64 (SM64-PC-Port-WebGL)",
+  "removed": "2026-12-19",
+  "reason": "not found on GitHub"
  }
 ]
