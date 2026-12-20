@@ -263717,6 +263717,27 @@
   "added": "2026-10-11"
  },
  {
+  "name": "mmo-chip-a",
+  "url": "https://github.com/flxkrlv/mmo-chip-a",
+  "desc": "Extends MMO-CHIP to analog and mixed-signal ICs, extracting transistor-level netlists from die annotations and generating schematics with NetlistDraw",
+  "category": "RE Tooling",
+  "subcategory": "Binary & Format Analysis",
+  "stars": 2,
+  "archived": false,
+  "pushed": "2026-12-19",
+  "lang": "TypeScript",
+  "license": "MIT",
+  "topics": [
+   "agent-mcp",
+   "ai-agents",
+   "analog-ic",
+   "analog-ic-design",
+   "chip-design",
+   "circuit-analysis"
+  ],
+  "added": "2026-12-20"
+ },
+ {
   "name": "mootool",
   "url": "https://github.com/hack-different/mootool",
   "desc": "MachO's Other Tooling",
