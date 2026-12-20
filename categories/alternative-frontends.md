@@ -1,6 +1,6 @@
 # Alternative Frontends
 
-[← All categories](../README.md#whats-inside) · [Search this category on the website](https://alexgaoth.github.io/awesome-reverse-engineered/#c=alternative-frontends) · 122 projects · [Listed here? Get the badge](../README.md#is-your-project-listed)
+[← All categories](../README.md#whats-inside) · [Search this category on the website](https://alexgaoth.github.io/awesome-reverse-engineered/#c=alternative-frontends) · 121 projects · [Listed here? Get the badge](../README.md#is-your-project-listed)
 
 Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years · 🗄️ archived · ⚪ unknown
 
@@ -17,7 +17,7 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 - [Translation](#translation) (6)
 - [Twitch](#twitch) (5)
 - [Twitter/X](#twitterx) (4)
-- [YouTube](#youtube) (25)
+- [YouTube](#youtube) (24)
 - [YouTube Music](#youtube-music) (2)
 
 ## Articles & Reference Sites
@@ -26,8 +26,8 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 |---|---|--:|:-:|---|
 | [Freetar](https://github.com/kmille/freetar) | Alternative frontend for Ultimate Guitar tabs | 800 | 🟢 | HTML |
 | [Quetre](https://github.com/zyachel/quetre) | Libre frontend for Quora | 503 | 🟡 | JavaScript |
-| [libremdb](https://github.com/zyachel/libremdb) | FOSS alternative frontend for IMDb | 442 | 🟢 | TypeScript |
-| [Dumb](https://github.com/rramiachraf/dumb) | Private alternative frontend for Genius lyrics | 430 | 🟢 | Go |
+| [libremdb](https://github.com/zyachel/libremdb) | FOSS alternative frontend for IMDb | 441 | 🟢 | TypeScript |
+| [Dumb](https://github.com/rramiachraf/dumb) | Private alternative frontend for Genius lyrics | 431 | 🟢 | Go |
 | [AnonymousOverflow](https://github.com/httpjamesm/AnonymousOverflow) | Private Stack Overflow frontend without tracking | 383 | 🟢 | Go |
 | [BiblioReads](https://github.com/nesaku/BiblioReads) | Alternative privacy-focused Goodreads frontend | 364 | 🟢 | JavaScript |
 | [Neuters](https://github.com/HookedBehemoth/neuters) | Lightweight alternative frontend for Reuters | 165 | 🟢 | Rust |
@@ -65,9 +65,9 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [pixiv-viewer](https://github.com/asadahimeka/pixiv-viewer) | Third-party Pixiv viewer web app | 992 | 🟢 | JavaScript |
-| [Binternet](https://github.com/Ahwxorg/Binternet) | Privacy-respecting Pinterest frontend | 312 | 🟢 | PHP |
-| [Pinless](https://github.com/bunk-im/pinless) | Alternative Pinterest frontend | 53 | 🟢 | Go |
+| [pixiv-viewer](https://github.com/asadahimeka/pixiv-viewer) | Third-party Pixiv viewer web app | 994 | 🟢 | JavaScript |
+| [Binternet](https://github.com/Ahwxorg/Binternet) | Privacy-respecting Pinterest frontend | 311 | 🟢 | PHP |
+| [Pinless](https://github.com/bunk-im/pinless) | Alternative Pinterest frontend | 54 | 🟢 | Go |
 | [Omgur](https://github.com/geraldwuhoo/omgur) | Privacy-focused alternative Imgur frontend | 24 | 🟢 | Go |
 | [imgrs](https://github.com/geraldwuhoo/imgrs) | Rust rewrite of the Omgur Imgur frontend | 5 | 🔴 | Rust |
 | [BooruView](https://codeberg.org/jessienyan/booruview) | Alternative frontend for booru image boards |  | ⚪ |  |
@@ -132,13 +132,13 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [searxng](https://github.com/searxng/searxng) | Metasearch engine that scrapes and aggregates results from many search services | 40,652 | 🟢 | Python |
-| [searx](https://github.com/searx/searx) | Privacy-respecting metasearch engine (predecessor of SearXNG) | 13,569 | 🟢 | Python |
-| [Whoogle Search](https://github.com/benbusby/whoogle-search) | Self-hosted ad-free Google search proxy that scrapes results | 11,541 | 🗄️ | Python |
-| [Degoog](https://github.com/degoog-org/degoog) | Search engine frontend that scrapes Google results | 2,695 | 🟢 | TypeScript |
+| [searxng](https://github.com/searxng/searxng) | Metasearch engine that scrapes and aggregates results from many search services | 40,674 | 🟢 | Python |
+| [searx](https://github.com/searx/searx) | Privacy-respecting metasearch engine (predecessor of SearXNG) | 13,571 | 🟢 | Python |
+| [Whoogle Search](https://github.com/benbusby/whoogle-search) | Self-hosted ad-free Google search proxy that scrapes results | 11,540 | 🗄️ | Python |
+| [Degoog](https://github.com/degoog-org/degoog) | Search engine frontend that scrapes Google results | 2,699 | 🟢 | TypeScript |
 | [librex](https://github.com/hnhx/librex) | JavaScript-free privacy meta search engine scraping Google and others (LibreX) | 845 | 🟡 | PHP |
 | [araa-search](https://github.com/Extravi/araa-search) | Self-hosted privacy Google metasearch engine with API (scrapes Google results) | 337 | 🟢 | Python |
-| [LibreY](https://github.com/Ahwxorg/LibreY) | Privacy-respecting metasearch engine scraping Google and others | 337 | 🟢 | PHP |
+| [LibreY](https://github.com/Ahwxorg/LibreY) | Privacy-respecting metasearch engine scraping Google and others | 336 | 🟢 | PHP |
 | [4get](https://git.lolcat.ca/lolcat/4get) | Proxy search engine that scrapes Google, Bing, DDG and more |  | ⚪ |  |
 | [rens](https://git.maid.zone/stuff/rens) | Alternative frontend for Google Lens |  | ⚪ |  |
 
@@ -165,7 +165,7 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [Xtra](https://github.com/crackededed/Xtra) | Twitch player and browser for Android using Twitch's GraphQL API | 2,412 | 🟢 | Kotlin |
+| [Xtra](https://github.com/crackededed/Xtra) | Twitch player and browser for Android using Twitch's GraphQL API | 2,413 | 🟢 | Kotlin |
 | [Twire](https://github.com/twireapp/Twire) | Alternative open-source Twitch client for Android | 1,316 | 🟢 | Kotlin |
 | [SafeTwitch](https://codeberg.org/dragongoose/safetwitch) | Privacy-respecting Twitch frontend |  | ⚪ |  |
 | [safetwitch-backend](https://codeberg.org/SafeTwitch/safetwitch-backend) | SafeTwitch backend that queries Twitch's private GraphQL API |  | ⚪ |  |
@@ -176,7 +176,7 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
 | [Squawker](https://github.com/j-fbriere/squawker) | Maintained fork of Fritter: account-free Twitter client for Android | 1,540 | 🟢 | Dart |
-| [Fritter](https://github.com/jonjomckay/fritter) | Twitter client for Android using the guest/private web API, no account | 1,449 | 🟢 | Dart |
+| [Fritter](https://github.com/jonjomckay/fritter) | Twitter client for Android using the guest/private web API, no account | 1,450 | 🟢 | Dart |
 | [Shitter](https://codeberg.org/shitter/shitter) | Alternative Twitter/X frontend |  | ⚪ |  |
 | [yitter](https://codeberg.org/PrivacyDev/yitter) | Alternative frontend for Twitter/X |  | ⚪ |  |
 
@@ -184,22 +184,22 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [ytfzf](https://github.com/pystardust/ytfzf) | POSIX script to search and play YouTube videos without an API key | 4,173 | 🟡 | Shell |
+| [ytfzf](https://github.com/pystardust/ytfzf) | POSIX script to search and play YouTube videos without an API key | 4,174 | 🟡 | Shell |
 | [yattee](https://github.com/yattee/yattee) | YouTube frontend for iOS, tvOS and macOS built on Invidious and Piped | 3,880 | 🟢 | Swift |
-| [SkyTube](https://github.com/SkyTubeTeam/SkyTube) | Open-source YouTube app for Android using NewPipeExtractor | 2,843 | 🟢 | Java |
+| [SkyTube](https://github.com/SkyTubeTeam/SkyTube) | Open-source YouTube app for Android using NewPipeExtractor | 2,844 | 🟢 | Java |
 | [ViewTube](https://github.com/ViewTube/viewtube) | Privacy-friendly YouTube frontend that scrapes YouTube directly | 1,482 | 🟢 | TypeScript |
 | [youtube-viewer](https://github.com/trizen/youtube-viewer) | Lightweight YouTube client for Linux (CLI and GTK) | 1,322 | 🟢 | Perl |
-| [Materialious](https://github.com/Materialious/Materialious) | Material Design YouTube client built on the Invidious API | 1,267 | 🟢 | TypeScript |
+| [Materialious](https://github.com/Materialious/Materialious) | Material Design YouTube client built on the Invidious API | 1,268 | 🟢 | TypeScript |
 | [my-yt](https://github.com/christian-fei/my-yt) | Clean, minimal self-hosted YouTube frontend | 1,159 | 🟢 | JavaScript |
 | [Beatbump](https://github.com/snuffyDev/Beatbump) | Alternative YouTube Music frontend in SvelteKit using the internal API | 1,124 | 🗄️ | TypeScript |
-| [OpenTubeX](https://github.com/OpenTubeX/OpenTubeX) | Alternative YouTube frontend | 866 | 🟢 | JavaScript |
-| [FreeTube PWA (FreeTubeCordova)](https://github.com/MarmadileManteater/FreeTubeAndroid) | Android/PWA build of FreeTube, a private YouTube client | 804 | 🟢 | Vue |
+| [OpenTubeX](https://github.com/OpenTubeX/OpenTubeX) | Alternative YouTube frontend | 879 | 🟢 | JavaScript |
+| [FreeTube PWA (FreeTubeCordova)](https://github.com/MarmadileManteater/FreeTubeAndroid) | Android/PWA build of FreeTube, a private YouTube client | 805 | 🟢 | Vue |
 | [youtube-local](https://github.com/user234683/youtube-local) | Browser-based YouTube client that fetches pages directly, no Google JS | 790 | 🟢 | JavaScript |
 | [TypeType](https://github.com/TypeType-Video/TypeType) | Privacy-respecting frontend for watching YouTube, Bilibili and NicoNico | 665 | 🟢 | Shell |
 | [yt2009](https://github.com/ftde0/yt2009) | Recreation of the 2009 YouTube frontend backed by live YouTube data | 596 | 🟢 | JavaScript |
 | [pipe-viewer](https://github.com/trizen/pipe-viewer) | Lightweight YouTube client that scrapes YouTube without an API key | 521 | 🟢 | Perl |
 | [ytify](https://github.com/n-ce/ytify) | Lightweight YouTube Music/YouTube audio streaming frontend | 473 | 🟢 | TypeScript |
-| [invidious-companion](https://github.com/iv-org/invidious-companion) | Invidious companion service handling YouTube video streams via youtube.js | 223 | 🟢 | TypeScript |
+| [invidious-companion](https://github.com/iv-org/invidious-companion) | Invidious companion service handling YouTube video streams via youtube.js | 224 | 🟢 | TypeScript |
 | [Piped-Material](https://github.com/mmjee/Piped-Material) | Material Design frontend for the Piped YouTube proxy | 170 | 🟢 | Vue |
 | [LightTube](https://github.com/lighttube-org/LightTube) | Lightweight, privacy-respecting YouTube frontend using InnerTube | 138 | 🗄️ | C# |
 | [invuedious](https://github.com/bocchilorenzo/invuedious) | Vue.js alternative frontend for Invidious instances | 51 | 🟡 | Vue |
@@ -207,7 +207,6 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [CloudTube](https://git.sr.ht/~cadence/cloudtube) | Alternative YouTube front-end using Invidious as a backend |  | ⚪ |  |
 | [Hyperpipe](https://codeberg.org/Hyperpipe/Hyperpipe) | Privacy-respecting YouTube Music frontend backed by Piped |  | ⚪ |  |
 | [Poke](https://codeberg.org/ashleyirispuppy/poke) | Privacy-respecting YouTube frontend that also proxies weather and translation services |  | ⚪ |  |
-| [Tubo](https://github.com/migalmoreno/tubo) | Streaming frontend for YouTube, SoundCloud and more built on NewPipeExtractor | 0 | 🟢 | Clojure |
 | [yt-local](https://git.sr.ht/~heckyel/yt-local) | Fork of youtube-local: anonymous YouTube client without JavaScript |  | ⚪ |  |
 
 ## YouTube Music

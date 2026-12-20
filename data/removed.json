@@ -1270,5 +1270,17 @@
   "name": "Super Mario 64 (SM64-PC-Port-WebGL)",
   "removed": "2026-12-19",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/migalmoreno/tubo",
+  "name": "Tubo",
+  "removed": "2026-12-20",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/fionera/gof2hd-decomp",
+  "name": "Galaxy on Fire 2 HD decomp",
+  "removed": "2026-12-20",
+  "reason": "not found on GitHub"
  }
 ]
