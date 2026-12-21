@@ -1282,5 +1282,11 @@
   "name": "Galaxy on Fire 2 HD decomp",
   "removed": "2026-12-20",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/zwaetschge/ACGC-Android-Port",
+  "name": "Animal Crossing (ACGC-Android-Port)",
+  "removed": "2026-12-21",
+  "reason": "not found on GitHub"
  }
 ]
