@@ -17,13 +17,13 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [NoLongerEvil Thermostat](https://github.com/codykociemba/NoLongerEvil-Thermostat) | Custom firmware and server that keep Nest v1/v2 thermostats working after Google ends support | 1,995 | 🟢 | JavaScript |
-| [Legacy Update](https://github.com/LegacyUpdate/LegacyUpdate) | Restores Windows Update and activation for legacy Windows versions after shutdown | 1,418 | 🟢 | C++ |
+| [NoLongerEvil Thermostat](https://github.com/codykociemba/NoLongerEvil-Thermostat) | Custom firmware and server that keep Nest v1/v2 thermostats working after Google ends support | 1,999 | 🟢 | JavaScript |
+| [Legacy Update](https://github.com/LegacyUpdate/LegacyUpdate) | Restores Windows Update and activation for legacy Windows versions after shutdown | 1,420 | 🟢 | C++ |
 | [DeskThing](https://github.com/ItsRiprod/DeskThing) | Turns the discontinued Spotify Car Thing into a desktop display for many apps | 1,209 | 🟢 | TypeScript |
 | [node-dash-button](https://github.com/hortinstein/node-dash-button) | Node module that emits events when an Amazon Dash button is pressed | 942 | 🔴 | JavaScript |
 | [fang](https://github.com/vacuula/fang) | Local control of Neato robot vacuums, from the Vacuula project | 881 | 🟢 | TypeScript |
 | [wire-pod](https://github.com/kercre123/wire-pod) | Free local server that replaces the cloud services of the Anki Vector robot | 862 | 🟢 | Go |
-| [amazon-dash](https://github.com/Nekmo/amazon-dash) | Repurposes Amazon Dash buttons to run custom actions | 851 | 🔴 | Python |
+| [amazon-dash](https://github.com/Nekmo/amazon-dash) | Repurposes Amazon Dash buttons to run custom actions | 850 | 🔴 | Python |
 | [mobile-app](https://github.com/pebble-dev/mobile-app) | Cobble, an iOS and Android companion app for Pebble watches on Rebble | 662 | 🗄️ | Kotlin |
 | [snap-camera-server](https://github.com/ptrumpis/snap-camera-server) | Self-hosted server for Snap Camera after its 2023 shutdown | 594 | 🟢 | JavaScript |
 | [StadiaWireless](https://github.com/helloparthshah/StadiaWireless) | Uses the Google Stadia controller wirelessly on PC | 456 | 🔴 | Python |
@@ -31,14 +31,14 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [nocturne](https://github.com/usenocturne/nocturne) | Custom firmware for the discontinued Spotify Car Thing | 427 | 🟢 | Rust |
 | [harmony-api](https://github.com/maddox/harmony-api) | Local HTTP/MQTT server to control Logitech Harmony hubs without the cloud | 399 | 🔴 | JavaScript |
 | [Amazon_Dash_Button](https://github.com/dekuNukem/Amazon_Dash_Button) | Teardown with components and pinouts of the Amazon Dash button | 363 | 🔴 | C |
-| [vacuula](https://github.com/vacuula/vacuula) | Custom server that revives Neato robot vacuums after the cloud shutdown | 343 | 🟢 | TypeScript |
+| [vacuula](https://github.com/vacuula/vacuula) | Custom server that revives Neato robot vacuums after the cloud shutdown | 344 | 🟢 | TypeScript |
 | [Sachesi](https://github.com/xsacha/Sachesi) | Firmware extractor, searcher and installer for BlackBerry 10 | 270 | 🔴 | C |
 | [superbird-debian-kiosk](https://github.com/bishopdynamics/superbird-debian-kiosk) | Debian Chromium kiosk image for the discontinued Spotify Car Thing | 270 | 🟡 | JavaScript |
 | [superbird-bulkcmd](https://github.com/frederic/superbird-bulkcmd) | Resources to access the U-Boot shell of the Spotify Car Thing over USB | 265 | 🔴 | Shell |
 | [PyCozmo](https://github.com/zayfod/pycozmo) | Pure-Python library and alternative SDK for the Anki Cozmo robot, from protocol RE | 252 | 🟢 | Python |
 | [immortal](https://github.com/starbrightlab/immortal) | Launcher, photo frame and app store that revive discontinued Meta Portal devices | 235 | 🟢 | Kotlin |
-| [OpenNeato](https://github.com/renjfk/OpenNeato) | Open-source replacement for Neato's discontinued cloud and mobile app | 232 | 🟢 | C++ |
-| [logitech-harmony-ir-archive](https://github.com/pickysysadmin/logitech-harmony-ir-archive) | Archive of IR codes and protocol formats used by Logitech Harmony remotes | 220 | 🟢 | HTML |
+| [OpenNeato](https://github.com/renjfk/OpenNeato) | Open-source replacement for Neato's discontinued cloud and mobile app | 233 | 🟢 | C++ |
+| [logitech-harmony-ir-archive](https://github.com/pickysysadmin/logitech-harmony-ir-archive) | Archive of IR codes and protocol formats used by Logitech Harmony remotes | 221 | 🟢 | HTML |
 | [Slinger](https://github.com/GerryDazoo/Slinger) | Reuses Slingbox hardware for remote TV viewing after Sling's servers shut down | 203 | 🟡 | Python |
 | [superbird-tool](https://github.com/bishopdynamics/superbird-tool) | Cross-platform toolkit to flash and modify the Spotify Car Thing (superbird) | 201 | 🟡 | Python |
 | [EyeFiServer](https://github.com/tachang/EyeFiServer) | Open-source Eye-Fi server in Python | 189 | 🔴 | Python |
@@ -360,8 +360,8 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [nex-protocols-go](https://github.com/PretendoNetwork/nex-protocols-go) | Go implementations of Nintendo NEX protocol definitions for replacement game servers | 38 | 🟢 | Go |
 | [dwc-docker](https://github.com/TheForcer/dwc-docker) | Docker deployment of the DWC Nintendo Wi-Fi Connection server emulator | 36 | 🔴 | Python |
 | [Pretendo Super Mario Maker](https://github.com/PretendoNetwork/super-mario-maker) | Reimplemented NEX game server for Super Mario Maker on Wii U | 34 | 🟢 | Go |
+| [WiiLink ForecastChannel](https://github.com/WiiLink24/ForecastChannel) | File generator that recreates Wii Forecast Channel data feeds | 34 | 🟢 | Go |
 | [REON](https://github.com/REONTeam/reon) | Server that revives the Japanese Mobile Adapter GB online services | 33 | 🟢 | PHP |
-| [WiiLink ForecastChannel](https://github.com/WiiLink24/ForecastChannel) | File generator that recreates Wii Forecast Channel data feeds | 33 | 🟢 | Go |
 | [Shiny2-and-a-Half](https://github.com/Gannio/Shiny2-and-a-Half) | Fake Pokemon GTS server for DS games with AltWFC support | 32 | 🔴 | C# |
 | [wfc-patcher-wii](https://github.com/WiiLink24/wfc-patcher-wii) | Runtime patcher that points Wii games at WiiLink WFC instead of dead Nintendo WFC | 32 | 🟢 | C++ |
 | [WiiMart](https://github.com/WiiMart/WiiMart) | Revival of the Wii Shop Channel | 31 | 🟢 | Java |
@@ -430,7 +430,7 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [RiiConnect24-Mail-Patcher-Windows](https://github.com/RiiConnect24/RiiConnect24-Mail-Patcher-Windows) | Patches the Wii nwc24msg.cfg so Wii Mail works with RiiConnect24 | 7 | 🔴 | Batchfile |
 | [steel-diver-sub-wars](https://github.com/PretendoNetwork/steel-diver-sub-wars) | Pretendo NEX game server for Steel Diver: Sub Wars on 3DS | 7 | 🟡 | Go |
 | [super-smash-bros-wiiu](https://github.com/PretendoNetwork/super-smash-bros-wiiu) | Pretendo NEX game server for Super Smash Bros. for Wii U | 7 | 🟢 | Go |
-| [wfchotspot](https://github.com/camthesaxman/wfchotspot) | Script to create a Wi-Fi hotspot that Nintendo DS and Wii can use for WFC revivals | 7 | 🟡 | Shell |
+| [wfchotspot](https://github.com/camthesaxman/wfchotspot) | Script to create a Wi-Fi hotspot that Nintendo DS and Wii can use for WFC revivals | 7 | 🔴 | Shell |
 | [DeSmuMEaltWFC](https://github.com/caela/DeSmuMEaltWFC) | DeSmuME build adapted for online play through the AltWFC server | 6 | 🔴 | C++ |
 | [dwc-utils](https://github.com/aplumafreak500/dwc-utils) | PHP utilities to compute Nintendo WFC, Wiimmfi and AltWFC friend codes and profile IDs | 6 | 🔴 | PHP |
 | [fbf-3ds-servers](https://github.com/FreakyBigFoot/fbf-3ds-servers) | Self-hosted community servers that bring back 3DS online multiplayer for several games | 6 | 🟢 | Go |
@@ -503,8 +503,8 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [Habitat (NeoHabitat)](https://github.com/frandallfarmer/neohabitat) | Revival server for Lucasfilm's Habitat online world (Commodore 64) | 252 | 🟢 | JavaScript |
 | [Downlord's FAF client](https://github.com/FAForever/downlords-faf-client) | Client for Forged Alliance Forever, the community online service for Supreme Commander | 221 | 🟢 | Java |
 | [Project Cartographer](https://github.com/pnill/cartographer) | Restores Halo 2 PC (Vista) online multiplayer after Games for Windows Live shutdown | 200 | 🟢 | C |
+| [Mystic-Paradox](https://github.com/pranav158/Mystic-Paradox) | Dauntless revival that rebuilds its backend and multiplayer services | 174 | 🟢 | TypeScript |
 | [ZoneInternetGamesServer](https://github.com/provigz/ZoneInternetGamesServer) | Server reviving the Windows 7 and XP Internet Games | 173 | 🟢 | C++ |
-| [Mystic-Paradox](https://github.com/pranav158/Mystic-Paradox) | Dauntless revival that rebuilds its backend and multiplayer services | 170 | 🟢 | TypeScript |
 | [r1delta](https://github.com/r1delta/r1delta) | Custom server framework that brings back dedicated servers for Titanfall 1 | 170 | 🟢 | C++ |
 | [MariesWonderland](https://github.com/BillyCool/MariesWonderland) | Server for NieR Reincarnation | 149 | 🟢 | C# |
 | [stmsrvemu](https://github.com/real-pmein1/stmsrvemu) | Emulator for early Steam servers | 138 | 🟢 | Python |
@@ -549,9 +549,9 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [Drone-Racing-League-Community-Server](https://github.com/Mr-milky-way/Drone-Racing-League-Community-Server) | Community server for the Drone Racing League Simulator after its servers shut down | 21 | 🟢 | JavaScript |
 | [PragmaBackend](https://github.com/SpectreRevival/PragmaBackend) | Metagame backend server for the Spectre Divide revival | 21 | 🟢 | C# |
 | [swat4master](https://github.com/sergeii/swat4master) | Drop-in GameSpy master server replacement for SWAT 4 | 21 | 🟢 | Go |
+| [Angels-Online-Preservation](https://github.com/SoulOfKarma/Angels-Online-Preservation) | Protocol documentation and local server for Angels Online after its shutdown | 20 | 🟢 | HTML |
 | [dummy-dplayx](https://github.com/CnCNet/dummy-dplayx) | Dummy dplayx.dll so old DirectPlay games run without DirectPlay installed | 20 | 🔴 | C |
 | [PowerServer](https://github.com/Poweruser/PowerServer) | Substitute for GameSpy's master server for classic PC games | 20 | 🔴 | Java |
-| [Angels-Online-Preservation](https://github.com/SoulOfKarma/Angels-Online-Preservation) | Protocol documentation and local server for Angels Online after its shutdown | 19 | 🟢 | HTML |
 | [girl-alone-revival](https://github.com/timschneeb/girl-alone-revival) | Patches and replacement server that bring back the discontinued game Girl Alone | 19 | 🟡 | C |
 | [mhf-iel](https://github.com/rockisch/mhf-iel) | Monster Hunter Frontier ZZ launcher that works without Internet Explorer | 18 | 🟡 | Rust |
 | [CnCNet tunnel server](https://github.com/CnCNet/cncnet-server) | Tunnel server for CnCNet, the revived online service for classic Westwood C&C games | 17 | 🔴 | C# |
@@ -587,7 +587,7 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [cncnet-tunnel](https://github.com/CnCNet/cncnet-tunnel) | CnCNet 5 tunneling service for online C&C games after Westwood Online closed | 8 | 🔴 | Java |
 | [OpenSpy Saints Row 2 patch](https://github.com/openspy/sr2_proxy) | Restores Saints Row 2 PC multiplayer via OpenSpy after GameSpy's shutdown | 8 | 🔴 | C++ |
 | [City-of-Heroes-Account-Portal](https://github.com/auroris/City-of-Heroes-Account-Portal) | Account management portal for City of Heroes private servers | 7 | 🗄️ | PHP |
-| [MHPatcher](https://github.com/Crypto137/MHPatcher) | Patcher for Marvel Heroes client executables to use MHServerEmu | 7 | 🟡 | C# |
+| [MHPatcher](https://github.com/Crypto137/MHPatcher) | Patcher for Marvel Heroes client executables to use MHServerEmu | 7 | 🗄️ | C# |
 | [OpenFUT20-Local](https://github.com/Xinput224/OpenFUT20-Local) | Local offline server for FIFA 20 Ultimate Team | 7 | 🟢 | Python |
 | [we-r-of-milo](https://github.com/InvoxiPlayGames/we-r-of-milo) | Holmes server implementation for Harmonix Milo-engine games | 7 | 🟢 | C# |
 | [AsheronsFall](https://github.com/LPC-language/AsheronsFall) | Asheron's Call emulator written in LPC | 6 | 🟢 |  |
@@ -676,7 +676,7 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [xrevive](https://github.com/Teraflopping/xrevive) | Launcher for Xbox recompiled games with replacement Xbox Live online services | 650 | 🟢 |  |
+| [xrevive](https://github.com/Teraflopping/xrevive) | Launcher for Xbox recompiled games with replacement Xbox Live online services | 651 | 🟢 |  |
 | [Halo_Sunrise_Plugin_2.0](https://github.com/Byrom90/Halo_Sunrise_Plugin_2.0) | Dashlaunch plugin that re-enables Halo 3 matchmaking on Xbox 360 through custom servers | 62 | 🗄️ | C |
 | [FH2MP](https://github.com/Charelene/FH2MP) | Unofficial online server for Forza Horizon 2 (Xbox One build) on PC | 58 | 🟢 | Go |
 | [xblunblock](https://github.com/insignia-live/xblunblock) | Disables Xbox Live blocking code in original Xbox BIOSes for Insignia | 34 | 🔴 | C++ |
