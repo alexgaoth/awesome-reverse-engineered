@@ -1294,5 +1294,29 @@
   "name": "PakWorkbench (Arma Reforger)",
   "removed": "2026-12-22",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/dspl1236/MMI3G-Toolkit",
+  "name": "MMI3G-Toolkit",
+  "removed": "2026-12-23",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/dspl1236/PCM-Forge",
+  "name": "PCM-Forge",
+  "removed": "2026-12-23",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/bbum/bench",
+  "name": "ow",
+  "removed": "2026-12-23",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/celsowm/vf3-decomp",
+  "name": "Virtua Fighter 3tb decomp",
+  "removed": "2026-12-23",
+  "reason": "not found on GitHub"
  }
 ]
