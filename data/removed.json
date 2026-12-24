@@ -1318,5 +1318,17 @@
   "name": "Virtua Fighter 3tb decomp",
   "removed": "2026-12-23",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/WhiteNightShadow/wx-mp-mcp",
+  "name": "wx-mp-mcp",
+  "removed": "2026-12-24",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/mafia2online/m2sdk",
+  "name": "m2sdk (Mafia II)",
+  "removed": "2026-12-24",
+  "reason": "not found on GitHub"
  }
 ]
