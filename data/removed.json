@@ -1348,5 +1348,23 @@
   "name": "SARecomp",
   "removed": "2026-12-25",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/yoshidonoshi/yids-decomp",
+  "name": "Yoshi's Island DS decomp",
+  "removed": "2026-12-27",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Wyrelade/Digimon-World-2-Decomp",
+  "name": "Digimon World 2",
+  "removed": "2026-12-27",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Wyrelade/DW2-PC",
+  "name": "Digimon World 2 port",
+  "removed": "2026-12-27",
+  "reason": "not found on GitHub"
  }
 ]
