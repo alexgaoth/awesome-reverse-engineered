@@ -149418,6 +149418,21 @@
   "added": "2026-10-11"
  },
  {
+  "name": "ShogoKai",
+  "url": "https://github.com/Dinth/shogokai",
+  "desc": "Clean-room engine for Shogo: Mobile Armor Division, built on Godot; uses original game data",
+  "category": "Game Decompilations & Reimplementations",
+  "subcategory": "Engine Reimplementations",
+  "platform": "PC / DOS / Windows",
+  "stars": 0,
+  "archived": false,
+  "pushed": "2026-12-27",
+  "lang": "GDScript",
+  "license": "AGPL-3.0",
+  "topics": [],
+  "added": "2026-12-27"
+ },
+ {
   "name": "si78c",
   "url": "https://github.com/loadzero/si78c",
   "desc": "Memory-accurate C reimplementation of the Space Invaders arcade ROM",
