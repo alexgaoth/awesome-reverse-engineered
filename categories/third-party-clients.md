@@ -13,33 +13,33 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [zapfast](https://github.com/crmne/zapfast) | Fast native WhatsApp client in Rust and egui built on a reverse-engineered protocol library | 6,636 | 🟢 | Rust |
+| [zapfast](https://github.com/crmne/zapfast) | Fast native WhatsApp client in Rust and egui built on a reverse-engineered protocol library | 6,765 | 🟢 | Rust |
 | [slack-term](https://github.com/jpbruinsslot/slack-term) | Slack client for the terminal | 6,610 | 🟡 | Go |
 | [Teams for Linux](https://github.com/IsmaelMartinez/teams-for-linux) | Unofficial Microsoft Teams desktop client for Linux (Electron) | 5,326 | 🟢 | JavaScript |
-| [Aliucord](https://github.com/Aliucord/Aliucord) | Mod for the Discord Android app with plugin support | 4,961 | 🟢 | Kotlin |
+| [Aliucord](https://github.com/Aliucord/Aliucord) | Mod for the Discord Android app with plugin support | 4,962 | 🟢 | Kotlin |
 | [dingtalk (desktop)](https://github.com/nashaofu/dingtalk) | Unofficial DingTalk desktop client for Windows, Linux and macOS built on the web version | 2,792 | 🗄️ | JavaScript |
 | [Swiftcord](https://github.com/SwiftcordApp/Swiftcord) | Fully native Discord client for macOS built in Swift | 2,752 | 🟢 |  |
 | [wee-slack](https://github.com/wee-slack/wee-slack) | WeeChat script for Slack with threads, reactions and read-marker sync | 2,621 | 🟢 | Python |
 | [sclack](https://github.com/haskellcamargo/sclack) | CLI/TUI client for Slack | 2,476 | 🔴 | Python |
 | [abaddon](https://github.com/uowuo/abaddon) | Alternative Discord client in C++/GTK3 with voice support | 2,230 | 🟢 | C++ |
 | [nchat](https://github.com/d99kris/nchat) | Terminal messaging client for Telegram, WhatsApp (whatsmeow) and Signal | 2,074 | 🟢 | C++ |
-| [Bunny](https://github.com/bunny-mod/Bunny) | Client modification for the Discord mobile app | 1,744 | 🗄️ | TypeScript |
+| [Bunny](https://github.com/bunny-mod/Bunny) | Client modification for the Discord mobile app | 1,743 | 🗄️ | TypeScript |
 | [cordless](https://github.com/Bios-Marcel/cordless) | Discord terminal client (archived) | 1,692 | 🗄️ | Go |
 | [Vendetta](https://github.com/vendetta-mod/Vendetta) | Mod for Discord's mobile apps (React Native) | 1,466 | 🗄️ | TypeScript |
 | [emacs-slack](https://github.com/emacs-slack/emacs-slack) | Slack client for Emacs | 1,238 | 🟢 | Emacs Lisp |
-| [powercord](https://github.com/powercord-org/powercord) | Lightweight Discord client mod focused on simplicity and performance | 1,188 | 🔴 | JavaScript |
+| [powercord](https://github.com/powercord-org/powercord) | Lightweight Discord client mod focused on simplicity and performance | 1,187 | 🔴 | JavaScript |
 | [whatscli](https://github.com/normen/whatscli) | Command-line WhatsApp client built on reverse-engineered WhatsApp Web protocol | 1,116 | 🟢 | Go |
-| [endcord](https://github.com/donacord/donacord) | Feature-rich Discord TUI client | 1,060 | 🟢 | Python |
+| [endcord](https://github.com/donacord/donacord) | Feature-rich Discord TUI client | 1,062 | 🟢 | Python |
 | [GoofCord](https://github.com/Milkshiift/GoofCord) | Configurable, privacy-minded third-party Discord client | 1,026 | 🟢 | TypeScript |
 | [fb-messenger-cli](https://github.com/Alex-Rose/fb-messenger-cli) | Console Facebook Messenger client using reverse-engineered web endpoints | 765 | 🗄️ | JavaScript |
-| [shelter](https://github.com/uwu/shelter) | Discord client mod designed to survive Discord client updates | 667 | 🟢 | TypeScript |
+| [shelter](https://github.com/uwu/shelter) | Discord client mod designed to survive Discord client updates | 668 | 🟢 | TypeScript |
 | [gtkcord3](https://github.com/diamondburned/gtkcord3) | GTK3 Discord client in Go (predecessor of Dissent) | 612 | 🗄️ | Go |
 | [GitterMobile](https://github.com/apiko-dev/GitterMobile) | Unofficial Gitter.im chat client for iOS and Android (React Native) | 604 | 🔴 | JavaScript |
 | [Jared](https://github.com/ZekeSnider/Jared) | Extensible iMessage chat bot for macOS written in Swift | 581 | 🔴 | Swift |
 | [Discline](https://github.com/mitchweaver/Discline) | Terminal Discord client in Python | 565 | 🗄️ | Python |
 | [discord-lite](https://github.com/dosdude1/discord-lite) | Ultra-lightweight native Discord client for vintage and modern Mac OS | 565 | 🟡 | Objective-C |
-| [slk](https://github.com/gammons/slk) | Fast Slack TUI client | 544 | 🟢 | Go |
-| [Aerochat](https://github.com/not-nullptr/Aerochat) | Native Windows Live Messenger 2009-themed Discord client | 541 | 🗄️ | C# |
+| [slk](https://github.com/gammons/slk) | Fast Slack TUI client | 545 | 🟢 | Go |
+| [Aerochat](https://github.com/not-nullptr/Aerochat) | Native Windows Live Messenger 2009-themed Discord client | 540 | 🗄️ | C# |
 | [Unofficial ProtonMail Desktop](https://github.com/unofficial-protonmail-desktop/application) | Unofficial Electron desktop client for ProtonMail | 527 | 🗄️ | JavaScript |
 | [discord-j2me](https://github.com/gtrxAC/discord-j2me) | Discord client for Java ME (MIDP) feature phones | 455 | 🟢 | Java |
 | [Messer](https://github.com/mjkaufer/Messer) | Command-line messaging for Facebook Messenger | 449 | 🔴 | JavaScript |
@@ -91,46 +91,46 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [spotify-tui](https://github.com/Rigellute/spotify-tui) | Spotify for the terminal in Rust, built on the Spotify Web API | 19,447 | 🟡 | Rust |
-| [nuclear](https://github.com/nukeop/nuclear) | Streaming music player that resolves tracks from YouTube, SoundCloud and other free sources | 19,228 | 🟢 | TypeScript |
-| [SimpMusic](https://github.com/maxrave-dev/SimpMusic) | Cross-platform music app using YouTube Music's private API as its backend | 15,235 | 🟢 | Kotlin |
-| [ArchiveTune](https://github.com/rukamori/ArchiveTune) | Android music player with local files and YouTube Music streaming | 9,750 | 🟢 | Kotlin |
+| [spotify-tui](https://github.com/Rigellute/spotify-tui) | Spotify for the terminal in Rust, built on the Spotify Web API | 19,449 | 🟡 | Rust |
+| [nuclear](https://github.com/nukeop/nuclear) | Streaming music player that resolves tracks from YouTube, SoundCloud and other free sources | 19,232 | 🟢 | TypeScript |
+| [SimpMusic](https://github.com/maxrave-dev/SimpMusic) | Cross-platform music app using YouTube Music's private API as its backend | 15,279 | 🟢 | Kotlin |
+| [ArchiveTune](https://github.com/rukamori/ArchiveTune) | Android music player with local files and YouTube Music streaming | 9,770 | 🟢 | Kotlin |
 | [ViMusic](https://github.com/vfsfitvnm/ViMusic) | Android app streaming music from YouTube Music via the InnerTube API | 9,463 | 🗄️ | Kotlin |
-| [BitChord](https://github.com/TeamBitChord/BitChord) | YouTube Music client with Apple Music-inspired design | 9,298 | 🟢 | Kotlin |
-| [LastWave-Native](https://github.com/Clash-Projects/LastWave-Native) | YouTube Music client with smart playlist generation and synced lyrics | 8,077 | 🟢 | Kotlin |
-| [namida](https://github.com/namidaco/namida) | Flutter music and video player with built-in YouTube support via scraping | 7,252 | 🟢 | Dart |
-| [ytmdesktop](https://github.com/ytmdesktop/ytmdesktop) | Desktop app for YouTube Music with remote control and Discord presence integrations | 6,898 | 🟢 | TypeScript |
-| [OuterTune](https://github.com/OuterTune/OuterTune) | Material 3 Android player with local files and YouTube Music (InnerTune fork) | 5,497 | 🟢 | Kotlin |
-| [harmonoid](https://github.com/harmonoid/harmonoid) | Cross-platform music player with library management and YouTube Music streaming | 4,857 | 🟢 | Dart |
-| [Musify](https://github.com/gokadzev/Musify) | Android music streaming app backed by YouTube without an official API key | 4,626 | 🟢 | Dart |
-| [vivi-music](https://github.com/vivizzz007/vivi-music) | Material 3 YouTube Music client for Android using the InnerTube API | 4,495 | 🟢 | Kotlin |
-| [Echo-Music](https://github.com/EchoMusicApp/Echo-Music) | YouTube Music client for Android | 3,469 | 🟢 | Kotlin |
+| [BitChord](https://github.com/TeamBitChord/BitChord) | YouTube Music client with Apple Music-inspired design | 9,386 | 🟢 | Kotlin |
+| [LastWave-Native](https://github.com/Clash-Projects/LastWave-Native) | YouTube Music client with smart playlist generation and synced lyrics | 8,242 | 🟢 | Kotlin |
+| [namida](https://github.com/namidaco/namida) | Flutter music and video player with built-in YouTube support via scraping | 7,258 | 🟢 | Dart |
+| [ytmdesktop](https://github.com/ytmdesktop/ytmdesktop) | Desktop app for YouTube Music with remote control and Discord presence integrations | 6,899 | 🟢 | TypeScript |
+| [OuterTune](https://github.com/OuterTune/OuterTune) | Material 3 Android player with local files and YouTube Music (InnerTune fork) | 5,499 | 🟢 | Kotlin |
+| [harmonoid](https://github.com/harmonoid/harmonoid) | Cross-platform music player with library management and YouTube Music streaming | 4,856 | 🟢 | Dart |
+| [Musify](https://github.com/gokadzev/Musify) | Android music streaming app backed by YouTube without an official API key | 4,627 | 🟢 | Dart |
+| [vivi-music](https://github.com/vivizzz007/vivi-music) | Material 3 YouTube Music client for Android using the InnerTube API | 4,510 | 🟢 | Kotlin |
+| [Echo-Music](https://github.com/EchoMusicApp/Echo-Music) | YouTube Music client for Android | 3,490 | 🟢 | Kotlin |
 | [Harmony-Music](https://github.com/anandnet/Harmony-Music) | Cross-platform Flutter app streaming YouTube Music via its internal API | 3,084 | 🟡 | Dart |
-| [limusic](https://github.com/SimoHypers/limusic) | Native desktop YouTube Music client (Tauri + Rust) with libmpv playback | 2,623 | 🟢 | Rust |
-| [muffon](https://github.com/staniel359/muffon) | Multi-source desktop music streaming client (YouTube, SoundCloud, Bandcamp, Deezer and more) | 2,281 | 🟢 | Vue |
-| [spotatui](https://github.com/LargeModGames/spotatui) | Terminal music player in Rust with native Spotify streaming via librespot (spotify-tui successor) | 1,951 | 🟢 | Rust |
+| [limusic](https://github.com/SimoHypers/limusic) | Native desktop YouTube Music client (Tauri + Rust) with libmpv playback | 2,640 | 🟢 | Rust |
+| [muffon](https://github.com/staniel359/muffon) | Multi-source desktop music streaming client (YouTube, SoundCloud, Bandcamp, Deezer and more) | 2,280 | 🟢 | Vue |
+| [spotatui](https://github.com/LargeModGames/spotatui) | Terminal music player in Rust with native Spotify streaming via librespot (spotify-tui successor) | 1,953 | 🟢 | Rust |
 | [spotify-qt](https://github.com/kraxarn/spotify-qt) | Lightweight Qt Spotify client using librespot/spotifyd for playback | 1,497 | 🟢 | C++ |
 | [spmp](https://github.com/sayaka-sh/spmp) | Customisable YouTube Music client in Compose Multiplatform (succeeded by Kanon) | 1,457 | 🟢 | Kotlin |
-| [yandex-music-app](https://github.com/juvirez/yandex-music-app) | Unofficial Yandex Music desktop app for macOS | 1,429 | 🔴 | JavaScript |
+| [yandex-music-app](https://github.com/juvirez/yandex-music-app) | Unofficial Yandex Music desktop app for macOS | 1,428 | 🔴 | JavaScript |
 | [Kreate](https://github.com/knighthat/Kreate) | Multilingual YouTube Music frontend for Android focused on performance | 1,189 | 🟢 | Kotlin |
-| [ytmdesktop2](https://github.com/Venipa/ytmdesktop2) | Unofficial YouTube Music desktop app with Discord RPC and Last.fm support | 1,177 | 🟢 | TypeScript |
-| [refreezer](https://github.com/DJDoubleD/refreezer) | Alternative Deezer streaming client for Android, based on Freezer | 1,076 | 🟡 | Dart |
+| [ytmdesktop2](https://github.com/Venipa/ytmdesktop2) | Unofficial YouTube Music desktop app with Discord RPC and Last.fm support | 1,179 | 🟢 | TypeScript |
+| [refreezer](https://github.com/DJDoubleD/refreezer) | Alternative Deezer streaming client for Android, based on Freezer | 1,077 | 🟡 | Dart |
 | [retro-ipod-spotify-client](https://github.com/dupontgu/retro-ipod-spotify-client) | Software for sPot, a 4th-gen click-wheel iPod turned into a full Spotify client | 1,052 | 🔴 | Python |
 | [mopidy-spotify](https://github.com/mopidy/mopidy-spotify) | Mopidy extension for playing music from Spotify | 985 | 🟢 | Python |
-| [Mob](https://github.com/zenghongtu/Mob) | Desktop Ximalaya client for macOS, Windows and Linux | 951 | 🗄️ | TypeScript |
+| [Mob](https://github.com/zenghongtu/Mob) | Desktop Ximalaya client for macOS, Windows and Linux | 950 | 🗄️ | TypeScript |
 | [gyawun_music](https://github.com/sheikhhaziq/gyawun_music) | Ad-free YouTube Music client for Android built with Flutter | 818 | 🟢 | Dart |
 | [Muzza](https://github.com/Maloy-Android/Muzza) | Material 3 YouTube Music client for Android | 724 | 🟢 | Kotlin |
 | [high-tide](https://github.com/Nokse22/high-tide) | Libadwaita TIDAL client for Linux built on the unofficial tidalapi library | 703 | 🟢 | Python |
 | [SoundCloud-Desktop](https://github.com/zxcloli666/SoundCloud-Desktop) | Unofficial SoundCloud desktop client | 669 | 🟢 | Rust |
-| [cspot](https://github.com/feelfreelinux/cspot) | Spotify Connect player for embedded devices such as ESP32 (C++ librespot port) | 652 | 🟡 | C++ |
+| [cspot](https://github.com/feelfreelinux/cspot) | Spotify Connect player for embedded devices such as ESP32 (C++ librespot port) | 653 | 🟡 | C++ |
 | [deezer-linux](https://github.com/aunetx/deezer-linux) | Linux port of the Deezer desktop app | 651 | 🟢 | CSS |
 | [TidaLuna](https://github.com/Inrixia/TidaLuna) | Client mod for the TIDAL desktop app, successor to Neptune | 636 | 🟢 | TypeScript |
-| [Luoo.qy](https://github.com/elliothux/Luoo.qy) | Third-party desktop client for the Luoo indie music community | 536 | 🗄️ | TypeScript |
+| [Luoo.qy](https://github.com/elliothux/Luoo.qy) | Third-party desktop client for the Luoo indie music community | 537 | 🗄️ | TypeScript |
 | [pithos](https://github.com/pithos/pithos) | Pandora Radio desktop client for Linux using the private Pandora API | 519 | 🟢 | Python |
 | [lazyspotify](https://github.com/dubeyKartikay/lazyspotify) | Terminal Spotify client for macOS and Linux | 456 | 🟢 | Go |
-| [Petal](https://github.com/ilime/Petal) | Desktop client for Douban FM | 455 | 🔴 | JavaScript |
+| [Petal](https://github.com/ilime/Petal) | Desktop client for Douban FM | 454 | 🔴 | JavaScript |
 | [spotify-connect-web](https://github.com/Fornoth/spotify-connect-web) | Web interface and Spotify Connect receiver built on the embedded Spotify library | 435 | 🔴 | Python |
-| [riff](https://github.com/Riff-Developers/riff) | Native Spotify client for the GNOME desktop built on librespot | 429 | 🟢 | Rust |
+| [riff](https://github.com/Riff-Developers/riff) | Native Spotify client for the GNOME desktop built on librespot | 430 | 🟢 | Rust |
 | [Yaamp](https://github.com/umnik1/yaamp) | Winamp-style audio player with built-in Yandex Music streaming | 389 | 🟢 | TypeScript |
 | [jetispot](https://github.com/iTaysonLab/jetispot) | Experimental unofficial Spotify Android client on librespot-java and Jetpack Compose | 381 | 🗄️ | Kotlin |
 | [YTubic](https://github.com/NUber-dev/YTubic) | YouTube Music desktop client for Windows, macOS and Linux | 342 | 🟢 | TypeScript |
@@ -140,7 +140,7 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [Outify](https://github.com/iTomKo/Outify) | Third-party Android Spotify client with Material 3 using librespot (Rust) | 242 | 🟢 | Kotlin |
 | [Drip](https://github.com/Spsden/Drip) | YouTube Music client for desktop | 222 | 🔴 | Dart |
 | [tune](https://github.com/fully-forged/tune) | Streamlined terminal Spotify client and browser in Elixir | 213 | 🗄️ | Elixir |
-| [Spotifly](https://github.com/ralph/Spotifly) | Native Spotify client for macOS | 196 | 🟢 | Swift |
+| [Spotifly](https://github.com/ralph/Spotifly) | Native Spotify client for macOS | 197 | 🟢 | Swift |
 | [hiresTI](https://github.com/yelanxin/hiresTI) | High-fidelity TIDAL client for Linux with USB passthrough and bit-perfect playback | 190 | 🟢 | Python |
 | [rhythmbox-plugin-yandex-music](https://github.com/feschukov/rhythmbox-plugin-yandex-music) | Rhythmbox plugin for Yandex Music | 189 | 🗄️ | Python |
 | [Saturn-PC](https://github.com/Sheathed/Saturn-PC) | Electron-based Deezer desktop client derived from Freezer | 135 | 🗄️ | Vue |
@@ -158,8 +158,8 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [orange](https://github.com/keshavbhatt/orange) | SoundCloud client for the Linux desktop | 70 | 🗄️ | Shell |
 | [openspotify](https://github.com/noahwilliamsson/openspotify) | Early open-source reimplementation of libspotify's Spotify protocol (abandoned 2010) | 66 | 🔴 | C |
 | [youtune](https://github.com/kvnp/youtune) | YouTube Music client for Android, iOS and web | 64 | 🟢 | TypeScript |
+| [Zenith Player](https://github.com/tonieninja/zenith-player) | Desktop YouTube Music client for Windows, Linux and macOS (Tauri + Rust) built on YouTube's InnerTube API, with synced lyrics and its own audio engine | 54 | 🟢 | Rust |
 | [plugin.audio.tidal2](https://github.com/arnesongit/plugin.audio.tidal2) | TIDAL music streaming add-on for Kodi | 53 | 🟢 | Python |
-| [Zenith Player](https://github.com/tonieninja/zenith-player) | Desktop YouTube Music client for Windows, Linux and macOS (Tauri + Rust) built on YouTube's InnerTube API, with synced lyrics and its own audio engine | 48 | 🟢 | Rust |
 | [DeezerKodi](https://github.com/kubatek94/DeezerKodi) | Deezer client add-on for Kodi | 47 | 🔴 | Python |
 | [spotify-tv](https://github.com/sregg/spotify-tv) | Unofficial Spotify app for Android TV | 47 | 🔴 | Java |
 | [librespot-android](https://github.com/devgianlu/librespot-android) | Demo app running librespot-java on Android | 46 | 🔴 | C |
@@ -177,14 +177,14 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [OldTwitter](https://github.com/dimdenGD/OldTwitter) | Extension restoring the 2015/2018 Twitter layout over Twitter's internal API | 2,791 | 🟢 | JavaScript |
+| [OldTwitter](https://github.com/dimdenGD/OldTwitter) | Extension restoring the 2015/2018 Twitter layout over Twitter's internal API | 2,792 | 🟢 | JavaScript |
 | [OldTweetDeck](https://github.com/dimdenGD/OldTweetDeck) | Brings back old TweetDeck by driving Twitter's internal API | 2,466 | 🟢 | JavaScript |
 | [instagram-cli](https://github.com/supreme-gg-gg/instagram-cli) | Instagram CLI and TUI client for DMs and feeds via the private API | 2,230 | 🟢 | TypeScript |
 | [Monkey](https://github.com/coderyi/Monkey) | Unofficial GitHub client for iOS that shows rankings of developers and repositories | 1,773 | 🔴 | Objective-C |
-| [DioHub](https://github.com/namanshergill/diohub) | Unofficial GitHub mobile client for Android and iOS, built with Flutter | 1,006 | 🟢 | Dart |
+| [DioHub](https://github.com/namanshergill/diohub) | Unofficial GitHub mobile client for Android and iOS, built with Flutter | 1,005 | 🟢 | Dart |
 | [geddit-app](https://github.com/kaangiray26/geddit-app) | Android Reddit client using Reddit's public JSON feed instead of the API | 921 | 🟡 | Vue |
 | [Elephant](https://github.com/Freelander/Elephant) | Unofficial Android client for the PHPHub community | 905 | 🔴 | Java |
-| [MoeList](https://github.com/axiel7/MoeList) | Unofficial Android client for MyAnimeList | 660 | 🗄️ | Kotlin |
+| [MoeList](https://github.com/axiel7/MoeList) | Unofficial Android client for MyAnimeList | 659 | 🗄️ | Kotlin |
 | [AniHyou](https://github.com/axiel7/AniHyou-android) | Unofficial Android client for AniList | 648 | 🟢 | Kotlin |
 | [Otraku](https://github.com/lotusprey/otraku) | Unofficial AniList client for Android and iOS, built with Flutter | 461 | 🟢 | Dart |
 | [ModernDeck](https://github.com/dangeredwolf/ModernDeck) | Desktop Twitter client built as a deep modification of TweetDeck | 315 | 🗄️ | TypeScript |
@@ -197,42 +197,42 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
 | [yewtube](https://github.com/mps-youtube/yewtube) | Terminal YouTube player and downloader that needs no YouTube API key | 8,825 | 🟢 | Python |
-| [Flow](https://github.com/Flow-Tube/Flow) | YouTube and YouTube Music client for Android with local recommendations | 4,336 | 🟢 | Kotlin |
-| [TwitchDownloader](https://github.com/lay295/TwitchDownloader) | Twitch VOD/clip downloader with chat download, render and replay | 4,212 | 🟢 | C# |
-| [TwitchDropsMiner](https://github.com/DevilXD/TwitchDropsMiner) | AFK-mines Twitch drops via the private GQL API with automatic claiming | 3,535 | 🟢 | Python |
-| [streamlink-twitch-gui](https://github.com/streamlink/streamlink-twitch-gui) | Multi-platform Twitch.tv browser that plays streams through Streamlink | 2,882 | 🟢 | JavaScript |
+| [Flow](https://github.com/Flow-Tube/Flow) | YouTube and YouTube Music client for Android with local recommendations | 4,355 | 🟢 | Kotlin |
+| [TwitchDownloader](https://github.com/lay295/TwitchDownloader) | Twitch VOD/clip downloader with chat download, render and replay | 4,215 | 🟢 | C# |
+| [TwitchDropsMiner](https://github.com/DevilXD/TwitchDropsMiner) | AFK-mines Twitch drops via the private GQL API with automatic claiming | 3,536 | 🟢 | Python |
+| [streamlink-twitch-gui](https://github.com/streamlink/streamlink-twitch-gui) | Multi-platform Twitch.tv browser that plays streams through Streamlink | 2,881 | 🟢 | JavaScript |
 | [TwitchLeecher](https://github.com/Franiac/TwitchLeecher) | Twitch broadcast downloader for Windows | 2,783 | 🟡 | C# |
-| [chatterino2](https://github.com/Chatterino/chatterino2) | Native desktop chat client for Twitch | 2,631 | 🟢 | C++ |
+| [chatterino2](https://github.com/Chatterino/chatterino2) | Native desktop chat client for Twitch | 2,630 | 🟢 | C++ |
 | [yt-x](https://github.com/Benexl/yt-x) | POSIX script to browse YouTube and other yt-dlp sites from fzf or rofi | 1,696 | 🗄️ | Shell |
-| [plx-native](https://github.com/plyn-tv/plyn) | Unofficial native Plex client for LG webOS TVs | 1,371 | 🟢 | Rust |
+| [plx-native](https://github.com/plyn-tv/plyn) | Unofficial native Plex client for LG webOS TVs | 1,376 | 🟢 | Rust |
 | [Twitch-Channel-Points-Miner-v2](https://github.com/Tkd-Alex/Twitch-Channel-Points-Miner-v2) | Script that watches Twitch streams via private APIs to earn channel points | 1,276 | 🟢 | Python |
 | [clipious](https://github.com/lamarios/clipious) | Android client for Invidious instances (YouTube without Google) | 1,257 | 🗄️ | Dart |
 | [youtube-tui](https://github.com/Siriusmart/youtube-tui) | YouTube terminal UI written in Rust, no API key required | 1,214 | 🟢 | Rust |
 | [chat-downloader](https://github.com/xenova/chat-downloader) | Retrieve chat messages from YouTube, Twitch and others livestreams without authentication | 1,203 | 🟡 | Python |
 | [frosty](https://github.com/tommyxchow/frosty) | Mobile Twitch client for iOS and Android with 7TV, BTTV and FFZ emote support | 1,094 | 🟢 | Dart |
 | [plugin.video.youtube](https://github.com/anxdpanic/plugin.video.youtube) | Kodi add-on for watching YouTube content | 1,003 | 🟢 | Python |
-| [chatty](https://github.com/chatty/chatty) | Twitch chat client written in Java | 896 | 🟢 | Java |
+| [chatty](https://github.com/chatty/chatty) | Twitch chat client written in Java | 897 | 🟢 | Java |
 | [playlet](https://github.com/iBicha/playlet) | Unofficial privacy-focused YouTube client for Roku | 849 | 🟢 | BrighterScript |
 | [twitch-dl](https://github.com/ihabunek/twitch-dl) | CLI for downloading Twitch VODs and clips via Twitch's GraphQL API | 759 | 🟢 | Python |
 | [TwitchLink](https://github.com/devhotteok/TwitchLink) | GUI downloader and recorder for Twitch streams, videos and clips | 726 | 🟢 | Python |
-| [SmartTwitchTV](https://github.com/fgl27/SmartTwitchTV) | Twitch client for Android TV and web-based systems | 711 | 🟢 | JavaScript |
+| [SmartTwitchTV](https://github.com/fgl27/SmartTwitchTV) | Twitch client for Android TV and web-based systems | 712 | 🟢 | JavaScript |
 | [twitch-tui](https://github.com/Xithrius/twitch-tui) | Twitch chat in the terminal | 639 | 🟢 | Rust |
-| [Flow-Desktop](https://github.com/Flow-Tube/Flow-Desktop) | YouTube and YouTube Music client for desktop built with Rust | 459 | 🟢 | TypeScript |
+| [Flow-Desktop](https://github.com/Flow-Tube/Flow-Desktop) | YouTube and YouTube Music client for desktop built with Rust | 461 | 🟢 | TypeScript |
 | [gnome-twitch](https://github.com/vinszent/gnome-twitch) | GNOME desktop client for watching Twitch | 438 | 🗄️ | C |
 | [minitube](https://github.com/flaviotordini/minitube) | Native desktop YouTube app (Qt) that works without a Google account | 397 | 🟡 | C++ |
 | [DankChat](https://github.com/flex3r/DankChat) | Android Twitch chat client with third-party emote support | 382 | 🟢 | Kotlin |
-| [youtube-webos-cobalt-adfree](https://github.com/RF1705/youtube-webos-cobalt-adfree) | Unofficial Cobalt-based YouTube client for webOS with SponsorBlock | 354 | 🟢 | JavaScript |
+| [youtube-webos-cobalt-adfree](https://github.com/RF1705/youtube-webos-cobalt-adfree) | Unofficial Cobalt-based YouTube client for webOS with SponsorBlock | 355 | 🟢 | JavaScript |
 | [orion](https://github.com/alamminsalo/orion) | Cross-platform Twitch.tv desktop client in Qt/QML | 309 | 🗄️ | C++ |
 | [Twitch-Drops-Bot](https://github.com/TychoTheTaco/Twitch-Drops-Bot) | Node.js bot that watches Twitch streams and claims drop rewards automatically | 288 | 🔴 | TypeScript |
 | [smarttv-twitch](https://github.com/fgl27/smarttv-twitch) | Twitch client for Samsung Smart TVs (Tizen) | 225 | 🟢 | JavaScript |
-| [ReactTube](https://github.com/Duell10111/ReactTube) | YouTube player for Apple TV using internal YouTube APIs | 207 | 🟢 | TypeScript |
+| [ReactTube](https://github.com/Duell10111/ReactTube) | YouTube player for Apple TV using internal YouTube APIs | 208 | 🟢 | TypeScript |
 | [invidtui](https://github.com/darkhz/invidtui) | TUI-based Invidious client for YouTube | 205 | 🟡 | Go |
-| [crunchyroll-tizen](https://github.com/jhassan8/crunchyroll-tizen) | Unofficial Crunchyroll app for Samsung Tizen TVs | 198 | 🟢 | JavaScript |
+| [crunchyroll-tizen](https://github.com/jhassan8/crunchyroll-tizen) | Unofficial Crunchyroll app for Samsung Tizen TVs | 199 | 🟢 | JavaScript |
 | [Pocket-Plays-for-Twitch](https://github.com/SebastianRask/Pocket-Plays-for-Twitch) | Open-source Twitch client for Android | 67 | 🔴 | Java |
 | [FlexTube](https://github.com/flexxxxer/FlexTube) | Alternative YouTube frontend for Android inspired by LibreTube | 60 | 🟢 | Shell |
 | [3Danmu](https://github.com/OakRoller/3Danmu) | Unofficial Bilibili client for the Nintendo 3DS with hardware decoding and danmaku | 59 | 🟢 | C |
 | [xcloud-cgtv](https://github.com/mistertest/xcloud-cgtv) | Unofficial Xbox Cloud Gaming client for Chromecast with Google TV | 37 | 🔴 | Java |
-| [KickTalk](https://github.com/KickTalkOrg/KickTalk) | Desktop chat client for Kick.com built with Electron | 35 | 🟢 | JavaScript |
+| [KickTalk](https://github.com/KickTalkOrg/KickTalk) | Desktop chat client for Kick.com built with Electron | 34 | 🟢 | JavaScript |
 | [Grayjay](https://gitlab.futo.org/videostreaming/grayjay) | FUTO's multi-platform video app with plugin sources for YouTube, Twitch, Rumble and more |  | ⚪ |  |
 | [Pipeline](https://gitlab.com/schmiddi-on-mobile/pipeline) | GTK app to watch YouTube and PeerTube via Piped/Invidious without a Google account |  | ⚪ |  |
 | [PlasmaTube](https://invent.kde.org/multimedia/plasmatube) | KDE Kirigami YouTube client using Invidious/Piped and yt-dlp |  | ⚪ |  |
