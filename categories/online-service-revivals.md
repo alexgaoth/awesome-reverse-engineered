@@ -17,9 +17,9 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 
 | Project | What it does | ★ | Health | Lang |
 |---|---|--:|:-:|---|
-| [NoLongerEvil Thermostat](https://github.com/codykociemba/NoLongerEvil-Thermostat) | Custom firmware and server that keep Nest v1/v2 thermostats working after Google ends support | 2,004 | 🟢 | JavaScript |
+| [NoLongerEvil Thermostat](https://github.com/codykociemba/NoLongerEvil-Thermostat) | Custom firmware and server that keep Nest v1/v2 thermostats working after Google ends support | 2,005 | 🟢 | JavaScript |
 | [Legacy Update](https://github.com/LegacyUpdate/LegacyUpdate) | Restores Windows Update and activation for legacy Windows versions after shutdown | 1,422 | 🟢 | C++ |
-| [DeskThing](https://github.com/ItsRiprod/DeskThing) | Turns the discontinued Spotify Car Thing into a desktop display for many apps | 1,212 | 🟢 | TypeScript |
+| [DeskThing](https://github.com/ItsRiprod/DeskThing) | Turns the discontinued Spotify Car Thing into a desktop display for many apps | 1,213 | 🟢 | TypeScript |
 | [node-dash-button](https://github.com/hortinstein/node-dash-button) | Node module that emits events when an Amazon Dash button is pressed | 941 | 🔴 | JavaScript |
 | [fang](https://github.com/vacuula/fang) | Local control of Neato robot vacuums, from the Vacuula project | 885 | 🟢 | TypeScript |
 | [wire-pod](https://github.com/kercre123/wire-pod) | Free local server that replaces the cloud services of the Anki Vector robot | 863 | 🟢 | Go |
@@ -31,13 +31,13 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [nocturne](https://github.com/usenocturne/nocturne) | Custom firmware for the discontinued Spotify Car Thing | 428 | 🟢 | Rust |
 | [harmony-api](https://github.com/maddox/harmony-api) | Local HTTP/MQTT server to control Logitech Harmony hubs without the cloud | 399 | 🔴 | JavaScript |
 | [Amazon_Dash_Button](https://github.com/dekuNukem/Amazon_Dash_Button) | Teardown with components and pinouts of the Amazon Dash button | 363 | 🔴 | C |
-| [vacuula](https://github.com/vacuula/vacuula) | Custom server that revives Neato robot vacuums after the cloud shutdown | 360 | 🟢 | TypeScript |
+| [vacuula](https://github.com/vacuula/vacuula) | Custom server that revives Neato robot vacuums after the cloud shutdown | 362 | 🟢 | TypeScript |
 | [Sachesi](https://github.com/xsacha/Sachesi) | Firmware extractor, searcher and installer for BlackBerry 10 | 271 | 🔴 | C |
 | [superbird-debian-kiosk](https://github.com/bishopdynamics/superbird-debian-kiosk) | Debian Chromium kiosk image for the discontinued Spotify Car Thing | 271 | 🟡 | JavaScript |
 | [superbird-bulkcmd](https://github.com/frederic/superbird-bulkcmd) | Resources to access the U-Boot shell of the Spotify Car Thing over USB | 265 | 🔴 | Shell |
 | [PyCozmo](https://github.com/zayfod/pycozmo) | Pure-Python library and alternative SDK for the Anki Cozmo robot, from protocol RE | 252 | 🟢 | Python |
-| [immortal](https://github.com/starbrightlab/immortal) | Launcher, photo frame and app store that revive discontinued Meta Portal devices | 241 | 🟢 | Kotlin |
-| [OpenNeato](https://github.com/renjfk/OpenNeato) | Open-source replacement for Neato's discontinued cloud and mobile app | 238 | 🟢 | C++ |
+| [immortal](https://github.com/starbrightlab/immortal) | Launcher, photo frame and app store that revive discontinued Meta Portal devices | 243 | 🟢 | Kotlin |
+| [OpenNeato](https://github.com/renjfk/OpenNeato) | Open-source replacement for Neato's discontinued cloud and mobile app | 239 | 🟢 | C++ |
 | [logitech-harmony-ir-archive](https://github.com/pickysysadmin/logitech-harmony-ir-archive) | Archive of IR codes and protocol formats used by Logitech Harmony remotes | 226 | 🟢 | HTML |
 | [Slinger](https://github.com/GerryDazoo/Slinger) | Reuses Slingbox hardware for remote TV viewing after Sling's servers shut down | 203 | 🟡 | Python |
 | [superbird-tool](https://github.com/bishopdynamics/superbird-tool) | Cross-platform toolkit to flash and modify the Spotify Car Thing (superbird) | 201 | 🟡 | Python |
@@ -61,8 +61,8 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [WirePod](https://github.com/kercre123/WirePod) | Cross-platform builds of wire-pod, the local server for Anki Vector | 90 | 🟢 | C |
 | [petnet-feeder-service](https://github.com/feedernet/petnet-feeder-service) | Local replacement service for the Petnet SmartFeeder v2 after Petnet's shutdown | 85 | 🟢 | Python |
 | [Bildschirmtext revival](https://github.com/bildschirmtext/bildschirmtext) | Server that revives Germany's BTX videotex service for original decoders and clients | 81 | 🟡 | Python |
+| [YouTubeLegacy](https://github.com/PoomSmart/YouTubeLegacy) | Makes old iOS YouTube app versions work again | 81 | 🟢 | Objective-C |
 | [pynitel](https://github.com/cquest/pynitel) | Python library to write Minitel videotex servers for real French Minitel terminals | 79 | 🔴 | Python |
-| [YouTubeLegacy](https://github.com/PoomSmart/YouTubeLegacy) | Makes old iOS YouTube app versions work again | 79 | 🟢 | Objective-C |
 | [ZuneModdingHelper](https://github.com/ZuneDev/ZuneModdingHelper) | Tool that applies community mods to the Zune desktop software | 77 | 🟡 | C# |
 | [asterisk-Softmodem](https://github.com/proquar/asterisk-Softmodem) | V.23 softmodem for Asterisk so real BTX/Minitel terminals can dial revived services | 76 | 🔴 | C |
 | [TC1-NG](https://github.com/HuaZao/TC1-NG) | iOS client for Phicomm TC1, DC1, A1 and M1 devices after Phicomm's cloud shut down | 72 | 🔴 | Swift |
@@ -95,8 +95,8 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [stouyapi](https://github.com/cweiske/stouyapi) | Static API server that keeps the OUYA console store working after its 2019 shutdown | 35 | 🟢 | JavaScript |
 | [Escape Pod extension](https://github.com/digital-dream-labs/escape-pod-extension) | Extension SDK for Escape Pod, the local server for the Anki Vector robot | 33 | 🔴 | C# |
 | [temp-unbrick](https://github.com/ThingLabsOSS/temp-unbrick) | Method to temporarily unbrick the Spotify Car Thing | 33 | 🟡 | Shell |
+| [nixos-superbird](https://github.com/JoeyEamigh/nixos-superbird) | NixOS for the Spotify Car Thing | 32 | 🟢 | Nix |
 | [nabgcc](https://github.com/RedoXyde/nabgcc) | Nabaztag:tag firmware ported to GCC | 31 | 🟢 | C |
-| [nixos-superbird](https://github.com/JoeyEamigh/nixos-superbird) | NixOS for the Spotify Car Thing | 31 | 🟢 | Nix |
 | [superbird-buildroot](https://github.com/frederic/superbird-buildroot) | Buildroot environment for the Spotify Car Thing (superbird) | 31 | 🔴 |  |
 | [homeassistant-bose-soundtouch-bridge](https://github.com/sandervg/homeassistant-bose-soundtouch-bridge) | Revives physical preset buttons on Bose SoundTouch speakers after the cloud shutdown | 30 | 🟢 | Python |
 | [PlayThing](https://github.com/tatujan/PlayThing) | Android 9 on the Spotify Car Thing as a wired Apple CarPlay receiver | 30 | 🟢 | Java |
@@ -275,11 +275,11 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 |---|---|--:|:-:|---|
 | [OpenFusion](https://github.com/OpenFusionProject/OpenFusion) | Server emulator for Cartoon Network's FusionFall MMO | 425 | 🟢 | C++ |
 | [qqpet_automation](https://github.com/xuemian168/qqpet_automation) | macOS port of QQ Pet nostalgia server via reverse analysis and Ruffle | 294 | 🟢 | JavaScript |
+| [Club Penguin (Waddle Forever)](https://github.com/nhaar/Waddle-Forever) | Single-player archive and local server for Club Penguin (Flash) | 232 | 🟢 | TypeScript |
 | [Havana](https://github.com/Quackster/Havana) | Java server that revives 2009-era Habbo Hotel v31 | 232 | 🟢 | Java |
-| [Club Penguin (Waddle Forever)](https://github.com/nhaar/Waddle-Forever) | Single-player archive and local server for Club Penguin (Flash) | 231 | 🟢 | TypeScript |
 | [Wand](https://github.com/solero/wand) | Docker setup that bundles the Houdini Club Penguin private server and its services | 132 | 🟢 | Shell |
-| [MoleWorld-5.5.0-touchHLE-offline](https://github.com/moleworld-dev/MoleWorld-5.5.0-touchHLE-offline) | Offline port of Mole Manor mobile 5.5.0 via touchHLE | 106 | 🟢 | Rust |
-| [sodoff](https://github.com/SoDOff-Project/sodoff) | School of Dragons server emulator | 103 | 🟢 | C# |
+| [MoleWorld-5.5.0-touchHLE-offline](https://github.com/moleworld-dev/MoleWorld-5.5.0-touchHLE-offline) | Offline port of Mole Manor mobile 5.5.0 via touchHLE | 107 | 🟢 | Rust |
+| [sodoff](https://github.com/SoDOff-Project/sodoff) | School of Dragons server emulator | 104 | 🟢 | C# |
 | [MQReawakened](https://github.com/FeroxFoxxo/MQReawakened) | Open source emulation of the Monkey Quest server backend | 100 | 🟢 | C# |
 | [classic-dungeon-blitz](https://github.com/db-preservation-contributors/classic-dungeon-blitz) | Fan revival of the Dungeon Blitz Flash game | 80 | 🟢 | TypeScript |
 | [Timeline](https://github.com/Times-0/Timeline) | Club Penguin private server emulator in Python | 74 | 🔴 | Python |
@@ -352,7 +352,7 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [HokakuCTR](https://github.com/PretendoNetwork/HokakuCTR) | On-console 3DS dumper of NEX RMC traffic, used to reverse engineer game server protocols | 46 | 🟡 | C++ |
 | [WiiLink food-server](https://github.com/WiiLink24/food-server) | Revived backend for the Japanese Wii Demae (food delivery) Channel | 45 | 🟢 | Python |
 | [libmobile](https://github.com/REONTeam/libmobile) | Implementation of the Game Boy Mobile Adapter GB protocol for custom servers | 44 | 🟢 | C |
-| [Archiverse](https://github.com/PretendoNetwork/archiverse) | Large archive and browser of Miiverse posts saved before shutdown | 41 | 🟢 | TypeScript |
+| [Archiverse](https://github.com/PretendoNetwork/archiverse) | Large archive and browser of Miiverse posts saved before shutdown | 42 | 🟢 | TypeScript |
 | [Pretendo friends](https://github.com/PretendoNetwork/friends) | Reimplemented Nintendo Network friends server for Wii U and 3DS | 41 | 🟢 | Go |
 | [Pretendo Mario Kart 7](https://github.com/PretendoNetwork/mario-kart-7) | Reimplemented NEX game server for Mario Kart 7 on 3DS | 41 | 🟡 | Go |
 | [RiiConnect24 Mail-Go](https://github.com/RiiConnect24/Mail-Go) | Go server the Wii uses to send and receive WiiConnect24 mail | 41 | 🗄️ | Go |
@@ -503,14 +503,14 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [Habitat (NeoHabitat)](https://github.com/frandallfarmer/neohabitat) | Revival server for Lucasfilm's Habitat online world (Commodore 64) | 252 | 🟢 | JavaScript |
 | [Downlord's FAF client](https://github.com/FAForever/downlords-faf-client) | Client for Forged Alliance Forever, the community online service for Supreme Commander | 221 | 🟢 | Java |
 | [Project Cartographer](https://github.com/pnill/cartographer) | Restores Halo 2 PC (Vista) online multiplayer after Games for Windows Live shutdown | 200 | 🟢 | C |
-| [Mystic-Paradox](https://github.com/pranav158/Mystic-Paradox) | Dauntless revival that rebuilds its backend and multiplayer services | 181 | 🟢 | TypeScript |
+| [Mystic-Paradox](https://github.com/pranav158/Mystic-Paradox) | Dauntless revival that rebuilds its backend and multiplayer services | 184 | 🟢 | TypeScript |
 | [ZoneInternetGamesServer](https://github.com/provigz/ZoneInternetGamesServer) | Server reviving the Windows 7 and XP Internet Games | 174 | 🟢 | C++ |
 | [r1delta](https://github.com/r1delta/r1delta) | Custom server framework that brings back dedicated servers for Titanfall 1 | 172 | 🟢 | C++ |
 | [MariesWonderland](https://github.com/BillyCool/MariesWonderland) | Server for NieR Reincarnation | 149 | 🟢 | C# |
 | [stmsrvemu](https://github.com/real-pmein1/stmsrvemu) | Emulator for early Steam servers | 138 | 🟢 | Python |
 | [nfsuserver](https://github.com/HarpyWar/nfsuserver) | Server emulator for Need for Speed: Underground online play | 131 | 🟡 | C++ |
 | [NPPS4](https://github.com/DarkEnergyProcessor/NPPS4) | Private server for Love Live! School Idol Festival (SIF1) | 131 | 🟢 | Python |
-| [Refresh](https://github.com/LittleBigRefresh/Refresh) | Custom server for LittleBigPlanet games | 129 | 🟢 | C# |
+| [Refresh](https://github.com/LittleBigRefresh/Refresh) | Custom server for LittleBigPlanet games | 130 | 🟢 | C# |
 | [ggposrv](https://github.com/poliva/ggposrv) | Unofficial GGPO matchmaking server reimplementation | 128 | 🔴 | Python |
 | [ME3PSE](https://github.com/PrivateServerEmulator/ME3PSE) | Mass Effect 3 private server emulator | 91 | 🔴 | C# |
 | [UT4MasterServer](https://github.com/timiimit/UT4MasterServer) | Reimplementation of Epic's master server for Unreal Tournament pre-alpha | 78 | 🟢 | C# |
@@ -646,13 +646,13 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [pso_patcher](https://github.com/Sylverant/pso_patcher) | Run-time patching disc for Phantasy Star Online and other online Dreamcast games | 23 | 🔴 | C |
 | [mgops](https://github.com/curi0us/mgops) | Metal Gear Online 1 private server for PS2 | 22 | 🔴 | Java |
 | [psobb](https://github.com/waytim/psobb) | Tethealla server for Phantasy Star Online: Blue Burst | 17 | 🔴 |  |
-| [Aselia](https://github.com/Solybum/Aselia) | Phantasy Star Online: Blue Burst private server | 16 | 🔴 |  |
 | [libsylverant](https://github.com/Sylverant/libsylverant) | Support library for the Sylverant Phantasy Star Online server | 16 | 🟡 | C |
+| [Aselia](https://github.com/Solybum/Aselia) | Phantasy Star Online: Blue Burst private server | 15 | 🔴 |  |
 | [Sylverant login_server](https://github.com/Sylverant/login_server) | Login server for Phantasy Star Online on Dreamcast, GameCube and PC | 14 | 🟢 | C |
 | [shipgate](https://github.com/Sylverant/shipgate) | Central shipgate server for Sylverant Phantasy Star Online ship servers | 13 | 🔴 | C |
 | [bba-mode-for-dreampi](https://github.com/scrivanidc/bba-mode-for-dreampi) | Shares a Raspberry Pi's connection with Dreamcast Broadband Adapter devices | 12 | 🟢 | Shell |
 | [Booma.Server](https://github.com/HelloKitty/Booma.Server) | Phantasy Star Online: Blue Burst server emulator built on Booma | 12 | 🔴 | C# |
-| [RetroDNS](https://github.com/PSRewired/RetroDNS) | DNS proxy for reaching revived PS2 online game servers | 12 | 🟢 | C# |
+| [RetroDNS](https://github.com/PSRewired/RetroDNS) | DNS proxy for reaching revived PS2 online game servers | 12 | 🟡 | C# |
 | [CapcomDirectServer](https://github.com/filipmaj1/CapcomDirectServer) | Server emulator for Capcom's KDDI servers used by Japanese Dreamcast games | 11 | 🔴 | C# |
 | [clank-dnas](https://github.com/hashsploit/clank-dnas) | DNAS server container for PS2 online revival | 11 | 🔴 | Dockerfile |
 | [voot](https://github.com/quad/voot) | Drivers and servers to play Virtual-On: Oratorio Tangram (Dreamcast) online | 10 | 🗄️ | C |
@@ -660,9 +660,9 @@ Health: 🟢 pushed in the last year · 🟡 1 to 3 years · 🔴 over 3 years �
 | [psemu](https://github.com/psforever/psemu) | C++ rewrite of the PSForever PlanetSide 1 server | 9 | 🔴 | C++ |
 | [aemu-servers](https://github.com/a-blondel/aemu-servers) | Docker wrapper for PSP ad-hoc (aemu) online play servers | 8 | 🟢 | HTML |
 | [pso_dns](https://github.com/Sylverant/pso_dns) | Small DNS server for private game servers such as Sylverant PSO | 8 | 🔴 | C |
+| [psuseed](https://github.com/HybridEidolon/psuseed) | dinput8 wrapper with fixes for Phantasy Star Universe on the Clementine server | 8 | 🔴 | Rust |
 | [Robo](https://github.com/jtjanecek/robo) | Python Medius implementation for Ratchet & Clank: Up Your Arsenal online play | 8 | 🔴 | Python |
 | [dnasrep-go](https://github.com/NoTjugotre/dnasrep-go) | Single-binary Go version of DNASrep, a PS2 DNAS replacement server | 7 | 🟢 | Go |
-| [psuseed](https://github.com/HybridEidolon/psuseed) | dinput8 wrapper with fixes for Phantasy Star Universe on the Clementine server | 7 | 🔴 | Rust |
 | [GameLauncher](https://github.com/psforever/GameLauncher) | PlanetSide 1 launcher with login for PSForever servers | 6 | 🔴 | C# |
 | [patch_server](https://github.com/Sylverant/patch_server) | Patch server for the Phantasy Star Online series | 6 | 🔴 | C |
 | [horizon-deadlocked-patch](https://github.com/Horizon-Private-Server/horizon-deadlocked-patch) | Client patches for Ratchet: Deadlocked PS2 players on the Horizon private server | 5 | 🟢 | C |

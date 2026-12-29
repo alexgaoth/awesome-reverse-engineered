@@ -1366,5 +1366,35 @@
   "name": "Digimon World 2 port",
   "removed": "2026-12-27",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/darthcloud/cube64-dx",
+  "name": "cube64-dx",
+  "removed": "2026-12-29",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/ozyz/awds-decomp",
+  "name": "Advance Wars: Dual Strike decomp",
+  "removed": "2026-12-29",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/linkssy2/DarkwatchDarkerEdition",
+  "name": "Darkwatch (DarkwatchDarkerEdition)",
+  "removed": "2026-12-29",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/linkssy2/RoadRash64Recompiled",
+  "name": "RoadRash64Recompiled",
+  "removed": "2026-12-29",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/linkssy2/UrbanChaosRiotResponseBurnerEdition",
+  "name": "UrbanChaosRiotResponseBurnerEdition",
+  "removed": "2026-12-29",
+  "reason": "not found on GitHub"
  }
 ]
