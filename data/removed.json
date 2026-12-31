@@ -1408,5 +1408,23 @@
   "name": "guardian",
   "removed": "2026-12-30",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/opengalaxies/OpenGalaxies",
+  "name": "OpenGalaxies",
+  "removed": "2026-12-31",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/noobone123/TypeForge",
+  "name": "TypeForge",
+  "removed": "2026-12-31",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://forgejo.sny.sh/sun/Tent",
+  "name": "Tent",
+  "removed": "2026-12-31",
+  "reason": "unreachable on 3 runs"
  }
 ]
