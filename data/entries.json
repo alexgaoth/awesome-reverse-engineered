@@ -242138,6 +242138,20 @@
   "added": "2026-10-11"
  },
  {
+  "name": "ma-provider-raat",
+  "url": "https://github.com/marcelveldt/ma-provider-raat",
+  "desc": "Experimental Music Assistant player provider that uses Roon’s partially reverse-engineered RAAT protocol to stream audio to compatible devices.",
+  "category": "Network & Wire Protocols",
+  "subcategory": "Casting & TV Remotes",
+  "stars": 2,
+  "archived": false,
+  "pushed": "2026-12-27",
+  "lang": "Python",
+  "license": "Apache-2.0",
+  "topics": [],
+  "added": "2027-01-01"
+ },
+ {
   "name": "miraclecast",
   "url": "https://github.com/albfan/miraclecast",
   "desc": "Miracast (Wi-Fi Display) sink and source implementation for Linux",
