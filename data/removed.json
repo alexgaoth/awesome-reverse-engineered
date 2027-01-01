@@ -1426,5 +1426,29 @@
   "name": "Tent",
   "removed": "2026-12-31",
   "reason": "unreachable on 3 runs"
+ },
+ {
+  "url": "https://github.com/openaudible/openaudible",
+  "name": "openaudible",
+  "removed": "2027-01-01",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://codeberg.org/Fjuro/Pomeranc",
+  "name": "Pomeranc",
+  "removed": "2027-01-01",
+  "reason": "unreachable on 3 runs"
+ },
+ {
+  "url": "https://codeberg.org/modrepository/gamedefs",
+  "name": "gamedefs",
+  "removed": "2027-01-01",
+  "reason": "unreachable on 3 runs"
+ },
+ {
+  "url": "https://codeberg.org/glowiak/jminequest",
+  "name": "jminequest",
+  "removed": "2027-01-01",
+  "reason": "unreachable on 3 runs"
  }
 ]
