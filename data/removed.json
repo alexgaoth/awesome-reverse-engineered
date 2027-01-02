@@ -1450,5 +1450,11 @@
   "name": "jminequest",
   "removed": "2027-01-01",
   "reason": "unreachable on 3 runs"
+ },
+ {
+  "url": "https://github.com/memphi2/ha-bticino-c300x",
+  "name": "ha-bticino-c300x",
+  "removed": "2027-01-02",
+  "reason": "not found on GitHub"
  }
 ]
