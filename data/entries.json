@@ -121536,7 +121536,7 @@
  {
   "name": "techo5",
   "url": "https://github.com/HuskerMinion/techo5",
-  "desc": "Open Alpine Linux firmware for Amazon Echo Show 5 (gen 1/2): no Alexa, local Home Assistant voice satellite",
+  "desc": "Open Alpine Linux firmware for Amazon Echo Show 5 (1st and 2nd gen), Echo Show 8 (1st and 2nd gen), Echo Spot, Skylight Calendar 15, and Lenovo Smart Clock: no Alexa, local Home Assistant voice satellite",
   "category": "Firmware & Embedded",
   "subcategory": "Custom Firmware",
   "stars": 2593,
@@ -121557,7 +121557,7 @@
  {
   "name": "techo5-dot",
   "url": "https://github.com/HuskerMinion/techo5-dot",
-  "desc": "Linux firmware for Amazon Echo Dot 2nd gen replacing Fire OS, as a local Home Assistant voice satellite",
+  "desc": "Linux firmware for Amazon Echo Dot (2nd through 5th gen), Echo (2nd and 4th gen), Echo Input, and Echo Pop, replacing Fire OS for use as a local Home Assistant voice satellite",
   "category": "Firmware & Embedded",
   "subcategory": "Custom Firmware",
   "stars": 815,
